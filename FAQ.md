@@ -143,4 +143,4 @@ Leela Chess Zero uses a winrate score in the range [0,1]. Winrate is actually an
 
 # Neural Net Training
 
-See [[Neural Net Training]]
+The self-play games your client creates are used by the central server to improve the neural net. See [[Neural Net Training]] for more details.
