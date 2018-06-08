@@ -12,7 +12,7 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 
 ## Running the GPU client
 * _There is currently a problem with the installed drivers in the Virtual Machine. Until it is fixed the procedure is modified a bit from the previous one. The new steps are:_ 
-* First [download a copy of the notebook](https://cdn.discordapp.com/attachments/425419483016855563/452464446296555541/384_111_Leela_K80_v2.ipynb)
+* First [download a copy of the notebook]( https://cdn.discordapp.com/attachments/427066771627966466/453538065487626242/384_111_Leela_K80_v2_1.ipynb)
 * Sign in to your Google account and [open Google Colab](https://colab.research.google.com/notebooks/welcome.ipynb).
 
   ![Screenshot of the Notebook](https://i.imgur.com/WFpn2FO.jpg)
