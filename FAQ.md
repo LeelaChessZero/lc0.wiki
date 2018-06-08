@@ -8,6 +8,12 @@ See [[Getting Started]] and follow the instructions for running the engine. See 
 
 ***
 
+# lc0.exe vs lczero.exe
+
+See [[lc0 transition]] for more details. We are transitioning to a completely rewritten engine (lc0.exe), from the original (lczero.exe). The main reason is for speed, up to 10X faster for Nvidia GPUs.
+
+***
+
 # Current strength of Leela Chess Zero
 
 ## The [Elo chart](http://lczero.org) seems inflated.
