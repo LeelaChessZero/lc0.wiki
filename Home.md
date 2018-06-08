@@ -5,8 +5,8 @@ Welcome to the Leela Chess Zero wiki!
   * [See recent test match games](http://lczero.org/matches) - Click on the first row, first column, then pick a game. These games are played between recent versions of the engine to measure progress. They are blitz games played with 800 playouts (around 1 second) per move.
   * [See recent self-play training games](http://lczero.org) - Scroll to "Active Users", pick someone, then pick a game. These games are how Leela Chess Zero trains herself. They are played with extra randomness turned on so it can discover new good (and bad) moves. This means the quality of these games is lower than the match games.
   * [[Running Leela Chess Zero in a Chess GUI]]
-  * [[Run-Leela-Chess-Zero-clients-on-Google-Cloud-(10-minute-guide)]]
-  * [[Run-Leela-Chess-Zero-client-on-a-Tesla-K80-GPU-for-free-(Google-Colaboratory)]]  
+  * [[Run Leela Chess Zero clients on Google Cloud (10 minute guide)|Run-Leela-Chess-Zero-clients-on-Google-Cloud-(10-minute-guide)]]
+  * [[Run Leela Chess Zero client on a Tesla K80 GPU for free (Google Colaboratory)|Run-Leela-Chess-Zero-client-on-a-Tesla-K80-GPU-for-free-(Google-Colaboratory)]]  
 * [[Running Leela Chess Zero on Intel CPUs (Haswell or later)]]
   * [[Script-for-testing-new-nets-versus-old-nets-on-Google-Colab]]
   * [[Running Leela Chess Zero as a Lichess Bot]]
