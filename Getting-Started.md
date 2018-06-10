@@ -1,3 +1,5 @@
+Note: We are in the middle of transitioning to a new engine, lc0. See [[lc0-transition]]. 
+
 * To help the LCZero project get stronger by running self-play training games on your own computer, see [Downloading the client and engine](#downloading-the-client-and-engine), and then [Running the client for training](#running-the-client-for-training). The LCZero project depends on users like you donating their CPU and GPU time to improve! 
 
 * For a midrange or above GPU, you will need to execute the client twice to fully utilize. A 1080 Ti requires 3. For CPU contributors, you have to execute client once for each core you want to use, so a quad core would use 4 (but maybe less if also contributing with GPU in parallel and hyperthreading isn't enough to maintain your game rate).
