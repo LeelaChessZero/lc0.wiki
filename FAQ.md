@@ -6,13 +6,15 @@ See [[Getting Started]] and follow the instructions for running self-play traini
 ## How do I just run the engine?
 See [[Getting Started]] and follow the instructions for running the engine. See also [[Running Leela Chess Zero in a Chess GUI]] for instruction on various popular GUIs.
 
-***
-
 # lc0.exe vs lczero.exe
 
 See [[lc0 transition]] for more details. We are transitioning to a completely rewritten engine (lc0.exe), from the original (lczero.exe). The main reason is for speed, up to 10X faster for Nvidia GPUs.
 
-***
+# How can I follow project status and plans?
+
+* [Discord chat](https://discord.gg/pKujYxD) #annoucements and #dev-log have the most detailed updates. 
+* [[Project History]] also has some summaries.
+* Our github [projects](https://github.com/orgs/LeelaChessZero/projects/1) page shows plans for current and future work.
 
 # Current strength of Leela Chess Zero
 
