@@ -9,6 +9,7 @@ See [[Getting Started (lc0)]] for instructions on installing the new engine.
   * We are getting test results about bootstrapping a net to recover from bugs. This could be useful if we need to do it again to fix more bugs, or change network architecture, etc.
   * For the short term (e.g. TCEC Season 13), main server may still produce the strongest net.
   * The current plan is to do a full restart from random net when the new server is ready.
+  * Some users may feel the value of these tests and short term gains on the main server are not great enough. If so, please wait for the transition to be complete and join us again for the next run using the new lc0 client.
 
 ## Status 
 * 2018-07-07: lc0.exe is officially ready for use in match play (e.g. playing vs other engines, doing game analysis, etc). Testing of the client for self play games is underway [here](http://testserver.lczero.org), but there are still bugs being worked on. In the meantime most users should continue using the old client + lczero.exe. 
