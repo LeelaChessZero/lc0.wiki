@@ -1,3 +1,7 @@
+* The summary below mostly covers the main training pipeline. We are also preparing a [[transition|lc0 transition]] to a completely rewritten engine (lc0.exe). The main reason is for speed, up to 10X faster for Nvidia GPUs. 
+* For details of future plans, see our [projects](https://github.com/orgs/LeelaChessZero/projects/1) page.
+* For more detailed status updates, see our [Discord chat](https://discord.gg/pKujYxD) #annoucements and #dev-log.
+
 # Summary of major changes and milestones.
 
 * 2018-06-10, ID 396: Switch main training pipeline to use scs-ben's bootstrapped net to try to shortcut fixing [rule50 issues](https://github.com/glinscott/leela-chess/issues/602). Elo dropped for awhile because of this transition, but tests show the rule50 issues are mostly gone.
