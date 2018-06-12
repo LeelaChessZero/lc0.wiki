@@ -2,5 +2,14 @@ We are transitioning to a completely rewritten engine (lc0.exe), from the origin
 
 See [[Getting Started (lc0)]] for instructions on installing the new engine.
 
-Status 2018-07-07: lc0.exe is officially ready for use in match play (e.g. playing vs other engines, doing game analysis, etc). Testing of the client for self play games is underway [here](http://testserver.lczero.org), but there are still bugs being worked on. In the meantime most users should continue using the old client + lczero.exe. 
+## Main server vs test server
+* The [main server](http://lczero.org) is still using the old lczero.exe client. The [test server](http://testserver.lczero.org) is using the new client. Most users should still use the main server, because the test server is still buggy, and we cannot support all users on it yet.
+* We recently updated the main server with a bootstrapped net to try to fix a bug with rule50.
+* About the usefulness of continuing your client on the main server:
+  * We are getting test results about bootstrapping a net to recover from bugs. This could be useful if we need to do it again to fix more bugs, or change network architecture, etc.
+  * For the short term (e.g. TCEC Season 13), main server may still produce the strongest net.
+  * The current plan is to do a full restart from random net when the new server is ready.
+
+## Status 
+* 2018-07-07: lc0.exe is officially ready for use in match play (e.g. playing vs other engines, doing game analysis, etc). Testing of the client for self play games is underway [here](http://testserver.lczero.org), but there are still bugs being worked on. In the meantime most users should continue using the old client + lczero.exe. 
 
