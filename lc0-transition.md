@@ -24,5 +24,5 @@ See [[Getting Started (lc0)]] for instructions on installing the new engine.
   * puct = 1.2(?)
   * ID1 trained from 10K steps of random games
   * Several server side errors happened that required restarts of the training
-* 2018-07-07: lc0.exe is officially ready for use in match play (e.g. playing vs other engines, doing game analysis, etc). Testing of the client for self play games is underway [here](http://testserver.lczero.org), but there are still bugs being worked on. In the meantime most users should continue using the old client + lczero.exe. 
+* 2018-06-07: lc0.exe is officially ready for GPU use in match play (e.g. playing vs other engines, doing game analysis, etc). Testing of the client for self play games is underway [here](http://testserver.lczero.org), but there are still bugs being worked on. In the meantime most users should continue using the old client + lczero.exe (especially CPU users, lc0 CPU support coming soon™). 
 
