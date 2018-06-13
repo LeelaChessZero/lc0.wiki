@@ -12,5 +12,17 @@ See [[Getting Started (lc0)]] for instructions on installing the new engine.
   * Some users may feel the value of these tests and short term gains on the main server are not great enough. If so, please wait for the transition to be complete and join us again for the next run using the new lc0 client.
 
 ## Status 
+* Test run 1 (ID1-ID27)
+  * puct = 1.2(?)
+  * ID1 trained from 10K steps of random games
+  * Several server side errors happened that required restarts of the training
+* Test run 2 (ID31-ID76)
+  * puct = 2.0
+  * ID31 trained from 10K steps of random games
+  * By mistake the first few IDs continued training on random games
+  * Several server side errors happened that required restarts of the training
+* Test run 3 (ID200-?)
+  * puct = 1.7
+  * ID200 trained from 2.5K steps of random games (Elo on chart shifted down to negative to align with test run 1).
 * 2018-07-07: lc0.exe is officially ready for use in match play (e.g. playing vs other engines, doing game analysis, etc). Testing of the client for self play games is underway [here](http://testserver.lczero.org), but there are still bugs being worked on. In the meantime most users should continue using the old client + lczero.exe. 
 
