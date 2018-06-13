@@ -19,7 +19,7 @@ See [[Getting Started (lc0)]] for instructions on installing the new engine.
 * Test run 2 (ID31-ID76)
   * puct = 2.0
   * ID31 trained from 10K steps of random games
-  * By mistake the first few IDs continued training on random games
+  * By mistake the first few IDs continued training on random games (? This is why the Elo graph goes negative for awhile)
   * Several server side errors happened that required restarts of the training
 * Test run 3 (ID200-?)
   * puct = 1.7
