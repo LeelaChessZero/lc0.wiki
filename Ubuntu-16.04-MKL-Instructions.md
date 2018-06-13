@@ -1,3 +1,5 @@
+Note: These instructions apply to the lczero.exe client, not lc0.exe. See [[lc0-transition]]
+
 # Option 1 (Sanity): Use Docker
 * `sudo apt install docker.io`
 * `sudo docker pull rcostheta/leelachesszero-mkl`
