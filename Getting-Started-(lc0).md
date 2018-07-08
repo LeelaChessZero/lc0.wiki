@@ -6,9 +6,12 @@ We are [transitioning](https://github.com/LeelaChessZero/lc0/wiki/lc0-transition
 
 ## Downloading the ~~client and~~ engine
 
-* Windows users can download the latest lc0 engine from https://crem.xyz/lc0. 
-  * lc0-win-YYYYMMDD-cuda92-cudnn714-*.7z 
 * Mac/Linux must compile (instructions TODO -- the README.md in github might be enough?).
+* Windows users can download the latest lc0 engine from https://crem.xyz/lc0. 
+  * Nvidia GPU: lc0-win-YYYYMMDD-cuda92-cudnn714-*.7z 
+  * Other GPU: lc0-cl-MMDD.zip
+  * CPU: ~~lc0-blas-MMDD.zip~~ For now this build is broken, use the lc0-cl build above instead, it will work for CPU also(?)
+  * [[Changelog|https://crem.xyz/lc0/changelog.txt]]
 * If you have an Nvidia GPU, you can download CUDA and CUDNN to get up to 10X better performance.
   * Download CUDA 9.2 base installer: https://developer.nvidia.com/cuda-downloads
   * You do not have to execute the installer. Instead, open the CUDA base installer with 7-Zip and extract the following .dll files:
