@@ -37,7 +37,7 @@ e2e4 N: 329 (+ 4) (P:38.12%) (Q: -0.2325) (U: 0.2394) (Q+U: 0.0069) (V: 0.0160)
  |      |    |      |           |          U from PUCT formula,
  |      |    |      |           |          see below.
  |      |    |      |           Average value of V in a subtree
- |      |    |      Probability of this move, from NN, but if Dirichlet
+ |      |    |      Policy prior for this move, from NN, but if Dirichlet
  |      |    |      node is on, it's also added here, 0%..100%
  |      |   How many visits are processed by other threads when this is printed.
  |     Number of visits. The move with maximum visits is chosen for play.
