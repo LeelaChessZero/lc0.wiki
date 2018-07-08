@@ -11,7 +11,7 @@ We are [transitioning](https://github.com/LeelaChessZero/lc0/wiki/lc0-transition
 * Mac/Linux must compile (instructions TODO -- the README.md in github might be enough?).
 * If you have an Nvidia GPU, you can download CUDA and CUDNN to get up to 10X better performance.
   * Download CUDA 9.2 base installer: https://developer.nvidia.com/cuda-downloads
-  * Open the CUDA base installer with 7-Zip and extract the following .dll files:
+  * You do not have to execute the installer. Instead, open the CUDA base installer with 7-Zip and extract the following .dll files:
     * cuda_9.2.88_win10.exe\cublas\bin\cublas64_92.dll
     * cuda_9.2.88_win10.exe\cudart\bin\cudart64_92.dll
   * Download cuDNN v7.1.4 library: https://developer.nvidia.com/cudnn
@@ -19,7 +19,43 @@ We are [transitioning](https://github.com/LeelaChessZero/lc0/wiki/lc0-transition
   * Open the cuDNN library with 7-Zip and extract the following .dll files:
     * cudnn-9.2-windows10-x64-v7.1.zip\cuda\bin\cudnn64_7.dll
   * Place all the above .dll files into the same directory with lc0.exe.
-
+* Download the latest network from http://lczero.org/networks
+  * e.g. weights_476.txt.gz
+  * Place in the same directory with lc0.exe
+* For easier debug, verify install by running from command line (cmd.exe)
+  * cd to directory with lc0.exe
+  * run `lc0.exe --debuglog=log.txt` (it will automatically find and use the most recent weights file in that directory)
+  * Example expected output:
+```
+       _
+|   _ | |
+|_ |_ |_| built Jul  8 2018
+```
+  * Type `go nodes 100`
+  * Example expected output:
+```
+go nodes 100
+Found network file: C:\Users\aolsen\Desktop\Engines\lc0-win-20180708-cuda92-cudnn714/weights_476.txt.gz
+Creating backend [cudnn]...
+info depth 2 seldepth 2 time 28 nodes 2 score cp 21 hashfull 0 nps 71 pv c2c4 g8f6
+info depth 2 seldepth 3 time 39 nodes 4 score cp 19 hashfull 0 nps 102 pv c2c4 e7e5 g2g3
+info depth 2 seldepth 4 time 56 nodes 15 score cp 20 hashfull 0 nps 267 pv c2c4 c7c5 g1f3 g8f6
+info depth 2 seldepth 5 time 73 nodes 34 score cp 20 hashfull 0 nps 465 pv c2c4 c7c5 g1f3 g8f6 b1c3
+info depth 2 seldepth 6 time 92 nodes 73 score cp 20 hashfull 0 nps 793 pv c2c4 c7c5 g1f3 g8f6 b1c3 e7e6
+info depth 2 seldepth 7 time 111 nodes 121 score cp 20 hashfull 0 nps 1090 pv c2c4 c7c5 g1f3 g8f6 b1c3 b8c6 d2d4
+info depth 2 seldepth 7 time 114 nodes 121 score cp 20 hashfull 0 nps 1061 pv c2c4 c7c5 g1f3 g8f6 b1c3 b8c6 d2d4
+bestmove c2c4
+```
+  * type `quit` to exit the program.
+* Common problems
+  * lc0.exe exits without printing anything
+    * Double check you have cublas64_92.dll, cudart64_92.dll, and cudnn64_7.dll in the same directory as lc0.exe
+  * `CUDA driver version is insufficient for CUDA runtime version`
+    * You need 397.44 or newer. Download latest from nvidia's website.
+  * `error Network weights file not found`
+    * Download the latest weights from http://lczero.org/networks and place in the same directory as lc0.exe.
+    * OR: point to the weights using `--weights=c:\path\to\weights_476.txt.gz`
+  * If there are other problems, please upload `log.txt` to the discord chat #help channel.
 
 
 ## Support
