@@ -3,7 +3,7 @@
 ### tl;dr lczero on CPU settings
 We suggest the following settings for TCEC Season 13:
 
-In the likely case that no GPU is available, the MKL-enabled `lczero` v0.10 binary previously used in S12 will be suitable for use in S13.
+In the likely case that no GPU is available, the MKL-enabled `lczero` v0.10 release [binary](https://github.com/glinscott/leela-chess/releases/download/v0.10rc1/lczero10_mkl_bmi2_and_popcnt.zip) previously used in S12 will be suitable for use in S13.
 
 These settings will at any time be suitable for use in bonus matches or league matches. Although they are generally suitable, we reserve the right to tweak the individual parameters up until such time as S13 actually begins, so we respectfully request that TCEC periodically check this particular page for updated settings.
 
@@ -33,7 +33,7 @@ Given the following series of circumstances:
 
 ...we thus propose the following settings for TCEC Season 13:
 
-In the likely case that no GPU is available, the MKL-enable `lczero` v0.10 binary previously used in S12 will be suitable for use in S13. (See above.)
+In the likely case that no GPU is available, the MKL-enabled `lczero` v0.10 release [binary](https://github.com/glinscott/leela-chess/releases/download/v0.10rc1/lczero10_mkl_bmi2_and_popcnt.zip) previously used in S12 will be suitable for use in S13. (See above.)
 
 If a GPU somehow becomes available, we will invest a bit more effort into creating an appropriate `lc0` binary for use.
 
