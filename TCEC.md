@@ -20,7 +20,7 @@ For a variety of reasons, including (but not limited to) publicity and active ma
 
 These are the latest settings we prefer TCEC to use:
 
-`./lczero -t 43 -w weights_474.txt.gz --puct 1.7 --fpu_reduction 0.45 --softmax_temp 2.2`
+`./lczero -t 43 -w weights_474.txt.gz --puct 1.5 --fpu_reduction 0.28 --softmax_temp 1.7`
 
 ### lc0 on GPU settings
 
