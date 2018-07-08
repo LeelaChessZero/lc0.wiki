@@ -9,7 +9,7 @@ Given the following series of circumstances:
 
 ...we thus propose the following settings for TCEC Season 13:
 
-In the likely case that no GPU is available, the latest release binary of `lczero` will be suitable for use in S13.
+In the likely case that no GPU is available, the MKL-enable `lczero` binary previously used in S12 will be suitable for use in S13.
 
 If a GPU somehow becomes available, we will invest a bit more effort into creating an appropriate `lc0` binary for use.
 
