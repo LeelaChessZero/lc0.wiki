@@ -20,11 +20,17 @@ For a variety of reasons, including (but not limited to) publicity and active ma
 
 These are the latest settings we prefer TCEC to use:
 
-`./lczero -t 43 -w weights_474.txt.gz --puct 1.5 --fpu_reduction 0.28 --softmax_temp 1.7`
+`./lczero -w weights_474.txt.gz --softmax_temp 1.7`
 
-Together with the following UCI option:
+Together with the following UCI options:
 
-`setoption name SlowMover value 110`
+```
+setoption name Threads value 43
+setoption name SlowMover value 110
+setoption name Puct value 1.5
+setoption name FPU Reduction value 0.28
+``
+
 
 ### lc0 on GPU settings
 
