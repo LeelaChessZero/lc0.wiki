@@ -9,20 +9,18 @@ These settings will at any time be suitable for use in bonus matches or league m
 
 For a variety of reasons, including (but not limited to) publicity and active maintenance, we will choose some net from the recent main pipeline (46x/47x and above). In theory, any such net will be suitable, but we will keep updated a particular choice that appears to be locally better than its neighbors.
 
-These are the latest settings we prefer TCEC to use:
-
-`./lczero.exe -w weights_474.txt.gz --softmax_temp 1.7`
-
-(474 available [here](http://lczero.org/get_network?sha=5e9bea675528e2ab596bf18b96002eb32cea1a2a1052da9f9279dca722d05b03))
-
-Together with the following UCI options:
+These are the latest command line options and UCI settings we prefer TCEC to use:
 
 ```
+./lczero.exe -w weights_474.txt.gz --softmax_temp 1.7
+
 setoption name Threads value 43
 setoption name SlowMover value 110
 setoption name Puct value 1.5
 setoption name FPU Reduction value 0.28
 ```
+
+(Latest main nets available here: http://lczero.org/networks)
 
 ### Context
 
