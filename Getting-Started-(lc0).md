@@ -107,12 +107,32 @@ TBD: If you have multiple GPUs, you can use these with e.g. `--backend=?? --back
 
 TBD: lc0 does not support Syzygy EGTB yet.
 
-Running `lc0.exe --help` will display all the command line flags and their corresponding UCI options.
-
-```
-  -l,  --debuglog=STRING              Do debug logging into file.
-   ^    ^                             ^- UCI option name
-   |    |- long command flag name
-   |- short command flag name
-```
-
+| Option | Function | Available settings|
+| --- | --- | --- |
+|-h,  --help|Show help and exit.||
+|-w,  --weights=STRING|Network weights file path.  |default: autodiscover|
+|-t,  --threads=1..128|Number of worker threads.  |default: 2  min: 1  max: 128|
+|--nncache=0..999999999|NNCache size.|default: 200000  min: 0  max: 999999999|
+|--backend=CHOICE|NN backend to use.|default: cudnn values: cudnn, cudnn-fp16, opencl, blas, check, random, multiplexing|
+|--backend-opts=STRING|NN backend parameters.|
+|--slowmover=0..100|Scale thinking time.|default: 1.93  min: 0  max: 100|
+|--move-overhead=0..10000|Move time overhead in milliseconds.|default: 100  min: 0  max: 10000|
+|--time-curve-peak=-1e+03..1e+03| Time weight curve peak ply.|default: 26  min: -1e+03  max: 1e+03|
+|--time-curve-left-width=0..1e+03| Time weight curve width left of peak.|default: 67  min: 0  max: 1e+03|
+|--time-curve-right-width=0..1e+03| Time weight curve width right of peak.|default: 76  min: 0  max: 1e+03|
+|--minibatch-size=1..1024|Minibatch size for NN inference.|default: 256  min: 1  max: 1024|
+|--max-prefetch=0..1024|Max prefetch nodes, per NN call.|default: 32  min: 0  max: 1024|
+|--cpuct=0..100|Cpuct MCTS option.|default: 3.4  min: 0  max: 100|
+|--temperature=0..100|Initial temperature.|default: 0  min: 0  max: 100|
+|--tempdecay-moves=0..100|Moves with temperature decay.  |default: 0  min: 0  max: 100|
+|-n,  --[no-]noise|Add Dirichlet noise at root node.|default: false|
+|--[no-]verbose-move-stats|Display verbose move stats.|default: false|
+|--[no-]smart-pruning|Enable smart pruning.  |default: true|
+|--virtual-loss-bug=-100..100|Virtual loss bug.|default: 0  min: -100  max: 100|
+|--fpu-reduction=-100..100|First Play Urgency Reduction.|default: 0.9  min: -100  max: 100|
+|--cache-history-length=0..7|Length of history to include in cache.  |default: 7  min: 0  max: 7|
+|--policy-softmax-temp=0.1..10 | Policy softmax temperature.|default: 2.2  min: 0.1  max: 10|
+|--allowed-node-collisions=0..1024 | Allowed node collisions, per batch.  |default: 32  min: 0  max: 1024|
+|--backpropagate-gamma=0..100|Backpropagation gamma.|default: 1  min: 0  max: 100) |
+|--backpropagate-beta=-100..100| Backpropagation beta.|default: 1  min: -100  max: 100|
+|-l,  --debuglog=STRING|Do debug logging into file.| default: Off|
