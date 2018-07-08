@@ -101,7 +101,7 @@ Most of the options should be left default. Here are some common ones you might 
 --weights, --threads, --backend, --backend-opts, --verbose-move-stats
 
 There are also some settings that have different recommended values for different weight files.
-See [clop tuning] for details.
+See [[clop tuning]] for details.
 
 ```
   -h,  --help                         Show help and exit.
