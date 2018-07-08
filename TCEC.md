@@ -20,8 +20,8 @@ For a variety of reasons, including (but not limited to) publicity and active ma
 
 These are the latest settings we prefer TCEC to use:
 
-`./lczero -t 43 -w weights_474.txt.gz --puct 1.0 --fpu_reduction 0.5 --softmax_temp 1.7`
+`./lczero -t 43 -w weights_474.txt.gz --puct 1.7 --fpu_reduction 0.45 --softmax_temp 2.2`
 
 ### lc0 on GPU settings
 
-TBD if/when a GPU becomes available.
+TBD if/when a GPU becomes available. Default settings should be quite good for TCEC. Batchsize could be increased from 256 default to 512.
