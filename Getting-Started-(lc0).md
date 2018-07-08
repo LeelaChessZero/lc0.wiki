@@ -25,3 +25,25 @@ We are [transitioning](https://github.com/LeelaChessZero/lc0/wiki/lc0-transition
 ## Support
 
 Join the [discord](https://discord.gg/pKujYxD) for quick help, it is usually very active.
+
+## Debug output
+
+```
+e2e4 N: 329 (+ 4) (P:38.12%) (Q: -0.2325) (U: 0.2394) (Q+U: 0.0069) (V: 0.0160) 
+ ^      ^    ^      ^           ^          ^            ^            ^
+ |      |    |      |           |          |            |            Expected outcome for this position, 
+ |      |    |      |           |          |            |            directly from NN, -1..1
+ |      |    |      |           |          |          Q+U, see below   
+ |      |    |      |           |          U from PUCT formula,
+ |      |    |      |           |          see below.
+ |      |    |      |           Average value of V in a subtree
+ |      |    |      Probability of this move, from NN, but if Dirichlet
+ |      |    |      node is on, it's also added here, 0%..100%
+ |      |   How many visits are processed by other threads when this is printed.
+ |     Number of visits. The move with maximum visits is chosen for play.
+Move
+
+* U = P * Cpuct * sqrt(sum of N of all moves) / (N + 1)
+  CPuct is a search parameter, can be changed with a command line flag.
+* The move with largest Q+U will be visited next
+```
