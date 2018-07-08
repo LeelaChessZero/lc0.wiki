@@ -9,7 +9,7 @@ These settings will at any time be suitable for use in bonus matches or league m
 
 For a variety of reasons, including (but not limited to) publicity and active maintenance, we will choose some net from the recent main pipeline (46x/47x and above). In theory, any such net will be suitable, but we will keep updated a particular choice that appears to be locally better than its neighbors.
 
-These are the latest command line options and UCI settings we prefer TCEC to use:
+These are the latest command line options and UCI settings we prefer TCEC to use (in addition to the Syzygy TableBase which is already configured):
 
 ```
 ./lczero.exe -w weights_474.txt.gz --softmax_temp 1.7
