@@ -103,6 +103,10 @@ Most of the options should be left default. Here are some common ones you might 
 There are also some settings that have different recommended values for different weight files.
 See [[clop tuning]] for details.
 
+TBD: If you have multiple GPUs, you can use these with e.g. `--backend=?? --backend-opts=??`
+
+TBD: lc0 does not support Syzygy EGTB yet.
+
 ```
   -h,  --help                         Show help and exit.
 
