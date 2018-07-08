@@ -22,6 +22,10 @@ These are the latest settings we prefer TCEC to use:
 
 `./lczero -t 43 -w weights_474.txt.gz --puct 1.5 --fpu_reduction 0.28 --softmax_temp 1.7`
 
+Together with the following UCI option:
+
+`setoption name SlowMover value 110`
+
 ### lc0 on GPU settings
 
 TBD if/when a GPU becomes available. Default settings should be quite good for TCEC. Batchsize could be increased from 256 default to 512.
