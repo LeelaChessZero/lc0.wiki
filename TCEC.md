@@ -12,7 +12,7 @@ For a variety of reasons, including (but not limited to) publicity and active ma
 These are the latest command line options and UCI settings we prefer TCEC to use (in addition to the Syzygy TableBase which is already configured):
 
 ```
-./lczero.exe -w weights_474.txt.gz --softmax_temp 1.7
+./lczero.exe -w weights_475.txt.gz --softmax_temp 1.7
 
 setoption name Threads value 43
 setoption name SlowMover value 110
