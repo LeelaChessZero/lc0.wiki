@@ -13,7 +13,7 @@ We are [transitioning](https://github.com/LeelaChessZero/lc0/wiki/lc0-transition
   * CPU: ~~lc0-blas-MMDD.zip~~ For now this build is broken, use the lc0-cl build above instead, it will work for CPU also(?)
   * [[Changelog|https://crem.xyz/lc0/changelog.txt]]
 * If you have an Nvidia GPU, you can download CUDA and CUDNN to get up to 10X better performance.
-  * Download CUDA 9.2 base installer: https://developer.nvidia.com/cuda-downloads
+  * Download CUDA 9.2 `exe (local)` base installer: https://developer.nvidia.com/cuda-downloads
   * You do not have to execute the installer. Instead, open the CUDA base installer with 7-Zip and extract the following .dll files:
     * cuda_9.2.88_win10.exe\cublas\bin\cublas64_92.dll
     * cuda_9.2.88_win10.exe\cudart\bin\cudart64_92.dll
