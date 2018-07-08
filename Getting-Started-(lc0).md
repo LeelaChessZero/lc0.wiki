@@ -27,7 +27,9 @@ We are [transitioning](https://github.com/LeelaChessZero/lc0/wiki/lc0-transition
   * Place in the same directory with lc0.exe
 * For easier debug, verify install by running from command line (cmd.exe)
   * cd to directory with lc0.exe
-  * run `lc0.exe --debuglog=log.txt` (it will automatically find and use the most recent weights file in that directory)
+  * run `lc0.exe --debuglog=log.txt`
+    * Most recent weights file in that directory will be used automatically.
+    * Add `--weights=c:\path\to\weights_476.txt.gz` to specify manually.
   * Example expected output:
 ```
        _
@@ -67,6 +69,9 @@ Join the [discord](https://discord.gg/pKujYxD) for quick help, it is usually ver
 
 ## Debug output
 
+Enable debug output with `--verbose-move-stats`
+
+Example:
 ```
 e2e4 N: 329 (+ 4) (P:38.12%) (Q: -0.2325) (U: 0.2394) (Q+U: 0.0069) (V: 0.0160) 
  ^      ^    ^      ^           ^          ^            ^            ^
