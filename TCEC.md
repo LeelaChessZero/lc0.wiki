@@ -18,6 +18,7 @@ setoption name Threads value 43
 setoption name SlowMover value 110
 setoption name Puct value 1.5
 setoption name FPU Reduction value 0.28
+setoption name SyzygyPath value C:/Syzygy/
 ```
 
 (Latest main nets available here: http://lczero.org/networks)
