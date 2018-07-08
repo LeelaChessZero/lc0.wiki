@@ -28,4 +28,4 @@ Together with the following UCI option:
 
 ### lc0 on GPU settings
 
-TBD if/when a GPU becomes available. Default settings should be quite good for TCEC. Batchsize could be increased from 256 default to 512.
+TBD if/when a GPU becomes available (including such things as specifying backends). Default search settings should be  good for TCEC. Batchsize could be increased from 256 default to 512.
