@@ -11,7 +11,9 @@ For a variety of reasons, including (but not limited to) publicity and active ma
 
 These are the latest settings we prefer TCEC to use:
 
-`./lczero -w [weights_474.txt.gz](http://lczero.org/get_network?sha=5e9bea675528e2ab596bf18b96002eb32cea1a2a1052da9f9279dca722d05b03) --softmax_temp 1.7`
+`./lczero -w weights_474.txt.gz --softmax_temp 1.7`
+
+(474 available [here](http://lczero.org/get_network?sha=5e9bea675528e2ab596bf18b96002eb32cea1a2a1052da9f9279dca722d05b03))
 
 Together with the following UCI options:
 
