@@ -12,12 +12,12 @@ For a variety of reasons, including (but not limited to) publicity and active ma
 These are the latest command line options and UCI settings we prefer TCEC to use (in addition to the Syzygy TableBase which is already configured):
 
 ```
-./lczero.exe -w weights_475.txt.gz --softmax_temp 1.7
+./lczero.exe -w weights_475.txt.gz --softmax_temp 1.67
 
 setoption name Threads value 43
 setoption name SlowMover value 110
 setoption name Puct value 1.5
-setoption name FPU Reduction value 0.28
+setoption name FPU Reduction value 0.27
 setoption name SyzygyPath value C:/Syzygy/
 ```
 
