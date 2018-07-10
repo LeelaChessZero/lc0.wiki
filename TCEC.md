@@ -45,3 +45,12 @@ TBD if/when a GPU becomes available (including such things as specifying backend
 
 # Bonus games 7-10-2018
 TheAnswer volunteered 2x1080 ti via ssh access and uploaded kb3 and id481 which was the latest at the time I think. And 482 came out shortly after but seemed worse in most of aloril's tests. We made a kb3.sh and a 481.sh which would load lc0 with the appropriate tunes and `./lc0 --backend=multiplexing '--backend-opts=a(backend=cudnn,threads=2,gpu=0),b(backend=cudnn,threads=2,gpu=1)' -t 4` (kb1 and default respectively with increased move overhead to help with latency). It is hoped that he is using this way of starting it instead of lc0 so he has appropriate settings. When asked KM said he is using uci defaults.
+
+KB3 results
+
+kb1 tune
+```Score of lc020180622 kb3 kb1 tune vs andscacs 0.93 16CPU: 7 - 3 - 20 [0.567]
+Elo difference: 46.60 +/- 72.07```
+```
+Score of lc0 timePR 20block-kb3 vs andscacs 0.93 16CPU: 14 - 5 - 29 [0.594]
+Elo difference: 65.92 +/- 61.80```
