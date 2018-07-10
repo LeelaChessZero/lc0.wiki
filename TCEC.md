@@ -89,12 +89,14 @@ Rank Name                          Elo     +/-   Games   Score   Draws
 1 lc0 timePR id389              -37      89      28   44.6%   53.6%
 2 lc0 timePR id386              -73      74      24   39.6%   70.8%
 ```
+
 ```
 Rank Name                          Elo     +/-   Games   Score   Draws
 0 andscacs 0.93 16CPU           -11      62      63   48.4%   49.2%
 1 lc0 timePR id389 bs256         11      87      31   51.6%   51.6%
 2 lc0 timePR id389               11      90      32   51.6%   46.9%
 ```
+
 # Some more results for kb3 
 From 3 identical gaunlets with kb3(20x256) net as also ID390(15x192) and ID462(15x192), after 50 games for all kb3 seems to do very well but error bars are very big for any conclusions.
 Gaunlets will go up to 100 or 200 games each one.
