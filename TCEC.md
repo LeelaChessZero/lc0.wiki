@@ -58,3 +58,48 @@ Elo difference: 46.60 +/- 72.07
 Score of lc0 timePR 20block-kb3 vs andscacs 0.93 16CPU: 14 - 5 - 29 [0.594]
 Elo difference: 65.92 +/- 61.80
 ```
+
+# Some more results for kb3 
+From 3 identical gaunlets with kb3(20x256) net as also ID390(15x192) and ID462(15x192), after 50 games for all kb3 seems to do very well but error bars are very big for any conclusions.
+Gaunlets will go up to 100 or 200 games each one.
+
+**Lc0 ID462** with latest best jjosh's CLOPed settings for this 450-460 series
+```
+  Program     CCRL Elo   Error(cl 95%)          Games         Score 
+Lc0 ID462     3304.5      ±71             50 (+21,=22,-7)     64.0 %
+
+   vs.                 :  games (  +,  =, -),   (%) :    Diff,    SD, CFS (%)
+   Fire 7.1            :     10 (  3,  3, 4),  45.0 :   -36.5,  36.4,   15.7
+   Andscacs 0.93       :     10 (  5,  5, 0),  75.0 :   +97.5,  36.4,   99.6
+   Gull 3              :     10 (  3,  6, 1),  60.0 :  +111.5,  36.4,   99.9
+   Texel 1.07          :     10 (  3,  5, 2),  55.0 :  +143.5,  36.4,  100.0
+   Laser 1.5           :     10 (  7,  3, 0),  85.0 :  +207.5,  36.4,  100.0
+
+```
+
+
+**Lc0 ID390** with default CLOPed settings for this
+```
+  Program     CCRL Elo   Error(cl 95%)          Games         Score 
+Lc0 ID390     3321.0      ±69.8           50 (+24,=18,-8)     66.0 %
+ 
+   vs.                 :  games (  +,  =, -),    (%) :    Diff,    SD,   CFS (%)
+   Fire 7.1            :     10 (  1,  4, 5),   30.0 :   -20.0,   35.6,   28.7
+   Andscacs 0.93       :     10 (  7,  3, 0),   85.0 :  +114.0,   35.6,   99.9
+   Gull 3              :     10 (  4,  4, 2),   60.0 :  +128.0,   35.6,  100.0
+   Texel 1.07          :     10 (  8,  2, 0),   90.0 :  +160.0,   35.6,  100.0
+   Laser 1.5           :     10 (  4,  5, 1),   65.0 :  +224.0,   35.6,  100.0
+```
+
+**Lc0 kb3 b20** net with jjosh's CLOPed settings for it
+```
+  Program     CCRL Elo   Error(cl 95%)          Games         Score 
+Lc0 kb3 20b    3361.9     ±68.0            50 (+26,=19,-5)    71.0 %
+
+   vs.                   :  games (  +,  =, -),   (%) :    Diff,    SD, CFS (%)
+   Fire 7.1              :     10 (  2,  5, 3),  45.0 :   +20.9,  34.7,   72.7
+   Andscacs 0.93         :     10 (  5,  5, 0),  75.0 :  +154.9,  34.7,  100.0
+   Gull 3                :     10 (  4,  6, 0),  70.0 :  +168.9,  34.7,  100.0
+   Texel 1.07            :     10 (  8,  1, 1),  85.0 :  +200.9,  34.7,  100.0
+   Laser 1.5             :     10 (  7,  2, 1),  80.0 :  +264.9,  34.7,  100.0
+```
