@@ -42,3 +42,6 @@ If a GPU somehow becomes available, we will invest a bit more effort into creati
 ### lc0 on GPU settings
 
 TBD if/when a GPU becomes available (including such things as specifying backends). Default search settings should be  good for TCEC. Batchsize could be increased from 256 default to 512. We are working on getting some basic instructions operational shortly.
+
+# Bonus games 7-10-2018
+TheAnswer volunteered 2x1080 ti via ssh access and uploaded kb3 and id481 which was the latest at the time I think. And 482 came out shortly after but seemed worse in most of aloril's tests. We made a kb3.sh and a 481.sh which would load lc0 with the appropriate tunes and `./lc0 --backend=multiplexing '--backend-opts=a(backend=cudnn,threads=2,gpu=0),b(backend=cudnn,threads=2,gpu=1)' -t 4` (kb1 and default respectively with increased move overhead to help with latency). It is hoped that he is using this way of starting it instead of lc0 so he has appropriate settings.
