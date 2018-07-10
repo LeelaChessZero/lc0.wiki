@@ -58,6 +58,11 @@ Elo difference: 46.60 +/- 72.07
 Score of lc0 timePR 20block-kb3 vs andscacs 0.93 16CPU: 14 - 5 - 29 [0.594]
 Elo difference: 65.92 +/- 61.80
 ```
+```
+kb3 w/ 457 tune
+Score of andscacs 0.93 16CPU vs lc020180622 kb3 w/ 457 tune: 4 - 6 - 11 [0.452]
+Elo difference: -33.19 +/- 105.57 (note reversed, because for someone reasons wouldn't start other way, so negative means leela won)
+```
 
 # Some more results for kb3 
 From 3 identical gaunlets with kb3(20x256) net as also ID390(15x192) and ID462(15x192), after 50 games for all kb3 seems to do very well but error bars are very big for any conclusions.
