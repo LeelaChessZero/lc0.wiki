@@ -71,10 +71,11 @@ default tune
 Score of lc020180622 457 vs andscacs 0.93 16CPU: 9 - 8 - 11 [0.518]
 Elo difference: 12.41 +/- 103.09
 ```
-``
+```
 Score of lc020180622 457 tune vs andscacs 0.93 16CPU: 9 - 8 - 13 [0.517]
 Elo difference: 11.59 +/- 95.83
 ```
+
 # Some more results for kb3 
 From 3 identical gaunlets with kb3(20x256) net as also ID390(15x192) and ID462(15x192), after 50 games for all kb3 seems to do very well but error bars are very big for any conclusions.
 Gaunlets will go up to 100 or 200 games each one.
