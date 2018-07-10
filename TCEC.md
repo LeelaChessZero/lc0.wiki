@@ -83,10 +83,6 @@ Elo difference: -102.11 +/- 134.34
 3xx results (and best 3xx is about equal to best 4xx as evidenced by today's ~2 +-20 match and many other matches I have seen posted in discord)
 
 ```
-Score of lc020180622 457 kb1 tune vs andscacs 0.93 16CPU: 0 - 2 - 5 [0.357]
-Elo difference: -102.11 +/- 134.34
-```
-```
 Rank Name                          Elo     +/-   Games   Score   Draws
 0 andscacs 0.93 16CPU            54      59      52   57.7%   61.5%
 1 lc0 timePR id389              -37      89      28   44.6%   53.6%
