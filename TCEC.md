@@ -49,8 +49,10 @@ TheAnswer volunteered 2x1080 ti via ssh access and uploaded kb3 and id481 which 
 KB3 results
 
 kb1 tune
-```Score of lc020180622 kb3 kb1 tune vs andscacs 0.93 16CPU: 7 - 3 - 20 [0.567]
+```
+Score of lc020180622 kb3 kb1 tune vs andscacs 0.93 16CPU: 7 - 3 - 20 [0.567]
 Elo difference: 46.60 +/- 72.07```
 ```
 Score of lc0 timePR 20block-kb3 vs andscacs 0.93 16CPU: 14 - 5 - 29 [0.594]
-Elo difference: 65.92 +/- 61.80```
+Elo difference: 65.92 +/- 61.80
+```
