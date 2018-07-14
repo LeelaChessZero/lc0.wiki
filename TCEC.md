@@ -7,8 +7,6 @@ In the likely case that no GPU is available, the MKL-enabled `lczero` v0.10 rele
 
 These settings will at any time be suitable for use in bonus matches or league matches. Although they are generally suitable, we reserve the right to tweak the individual parameters up until such time as S13 actually begins, so we respectfully request that TCEC periodically check this particular page for updated settings.
 
-For a variety of reasons, including (but not limited to) publicity and active maintenance, we will choose some net from the recent main pipeline (46x/47x and above). In theory, any such net will be suitable, but we will keep updated a particular choice that appears to be locally better than its neighbors.
-
 These are the latest command line options and UCI settings we prefer TCEC to use (in addition to the Syzygy TableBase which is already configured):
 
 ```
@@ -34,10 +32,13 @@ Given the following series of circumstances:
 
 ...we thus propose the following settings for TCEC Season 13:
 
+For a variety of reasons, including (but not limited to) publicity and active maintenance, we will choose some net from the recent main pipeline (46x/47x and above). In theory, any such net will be suitable, but we will keep updated a particular choice that appears to be locally better than its neighbors.
+
 In the likely case that no GPU is available, the MKL-enabled `lczero` v0.10 release [binary](https://github.com/glinscott/leela-chess/releases/download/v0.10rc1/lczero10_mkl_bmi2_and_popcnt.zip) previously used in S12 will be suitable for use in S13. (See above.)
 
 If a GPU somehow becomes available, we will invest a bit more effort into creating an appropriate `lc0` binary for use.
 
+To re-emphasize point number 4): the developers don't really care all that much if S13 has a GPU or not. We are focused on making a much stronger entry into S14, when it will be more important to have a GPU.
 
 ### lc0 on GPU settings
 
