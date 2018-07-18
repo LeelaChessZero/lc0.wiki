@@ -40,7 +40,7 @@ Note: We are in the middle of transitioning to a new engine, lc0. See [[lc0-tran
 
 ### Linux
 
-* Get the latest version of `client_linux`: [Download it](https://github.com/glinscott/leela-chess/releases) or [build it yourself](https://github.com/glinscott/leela-chess/blob/master/go/src/client/).
+* Get the latest version of `client_linux`: [Download it](https://github.com/glinscott/leela-chess/releases) or [build it yourself](https://github.com/LeelaChessZero/lczero-client).
 
 * Next, you'll have to compile lczero. To do this you will need git.  
 `sudo apt-get install git-all`
