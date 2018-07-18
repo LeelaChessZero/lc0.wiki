@@ -21,7 +21,7 @@ Note: We are in the middle of transitioning to a new engine, lc0. See [[lc0-tran
 * Next, you'll have to compile lczero. To do this you will need [git](https://git-scm.com/downloads) and [homebrew](https://brew.sh/).
 
 * First, clone the repo  
-`git clone https://github.com/glinscott/leela-chess.git`
+`git clone https://github.com/LeelaChessZero/lczero.git`
 * then cd into the sources  
 `cd leela-chess/src`
 * The GPU version is bugged for now on mac, so you'll have to compile using cpu only. To do this open "config.h".  
