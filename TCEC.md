@@ -1,6 +1,27 @@
 # Season 13
 
-### tl;dr lczero on CPU settings
+### Context
+
+Given the following series of circumstances:
+
+1) The LCZ project and dev team are focused on promoting the test pipeline to become the main pipeline
+2) S13 appears likely to not have a GPU
+3) `lc0` has known performance/optimization problems on CPU, and such problems are not an immediate concern for 1)
+4) The test pipeline in the future is likely to produce significantly stronger and higher ceiling networks than the original/current run has to date, and so S13 will not be representative of future Leela performance regardless of how much effort we spend optimizing current engines, nets, and settings
+
+...we thus propose the following settings for TCEC Season 13:
+
+For a variety of reasons, including (but not limited to) publicity and active maintenance, we will choose some net from the recent main pipeline (46x/47x and above). In theory, any such net will be suitable, but we will keep updated a particular choice that appears to be locally better than its neighbors.
+
+In the likely case that no GPU is available, the MKL-enabled `lczero` v0.10 release [binary](https://github.com/glinscott/leela-chess/releases/download/v0.10rc1/lczero10_mkl_bmi2_and_popcnt.zip) previously used in S12 will be suitable for use in S13. (See above.)
+
+If a GPU somehow becomes available, we will invest a bit more effort into creating an appropriate `lc0` binary for use.
+
+To re-emphasize point number 4): the developers don't really care all that much if S13 has a GPU or not. We are focused on making a much stronger entry into S14, when it will be more important to have a GPU.
+
+Update: Apparently, the plan is to have 2x 1080 TIs available for use, with a target date of August 1st. At this time, the developers are uncertain how much time/effort will be dedicated to optimizing lc0 for S13, given our focus on test pipeline promotion. Stay tuned.
+
+### lczero on CPU settings
 We suggest the following settings for TCEC Season 13:
 
 In the likely case that no GPU is available, the MKL-enabled `lczero` v0.10 release [binary](https://github.com/glinscott/leela-chess/releases/download/v0.10rc1/lczero10_mkl_bmi2_and_popcnt.zip) previously used in S12 will be suitable for use in S13.
@@ -21,28 +42,10 @@ setoption name SyzygyPath value C:/Syzygy/
 
 (Latest main nets available here: http://lczero.org/networks)
 
-### Context
-
-Given the following series of circumstances:
-
-1) The LCZ project and dev team are focused on promoting the test pipeline to become the main pipeline
-2) S13 appears likely to not have a GPU
-3) `lc0` has known performance/optimization problems on CPU, and such problems are not an immediate concern for 1)
-4) The test pipeline in the future is likely to produce significantly stronger and higher ceiling networks than the original/current run has to date, and so S13 will not be representative of future Leela performance regardless of how much effort we spend optimizing current engines, nets, and settings
-
-...we thus propose the following settings for TCEC Season 13:
-
-For a variety of reasons, including (but not limited to) publicity and active maintenance, we will choose some net from the recent main pipeline (46x/47x and above). In theory, any such net will be suitable, but we will keep updated a particular choice that appears to be locally better than its neighbors.
-
-In the likely case that no GPU is available, the MKL-enabled `lczero` v0.10 release [binary](https://github.com/glinscott/leela-chess/releases/download/v0.10rc1/lczero10_mkl_bmi2_and_popcnt.zip) previously used in S12 will be suitable for use in S13. (See above.)
-
-If a GPU somehow becomes available, we will invest a bit more effort into creating an appropriate `lc0` binary for use.
-
-To re-emphasize point number 4): the developers don't really care all that much if S13 has a GPU or not. We are focused on making a much stronger entry into S14, when it will be more important to have a GPU.
 
 ### lc0 on GPU settings
 
-TBD if/when a GPU becomes available (including such things as specifying backends). Default search settings should be  good for TCEC. Batchsize could be increased from 256 default to 512. We are working on getting some basic instructions operational shortly.
+Default search settings should be  good for TCEC. Batchsize could be increased from 256 default to 512. We are working on getting some basic instructions operational shortly. There is proof of concept of lc0 working reasonably well on 2x 1080 TI, but further optimizations remain in reach. Stay tuned.
 
 # Bonus games 7-10-2018
 TheAnswer volunteered 2x1080 ti via ssh access and uploaded kb3 and id481 which was the latest at the time I think. And 482 came out shortly after but seemed worse in most of aloril's tests. We made a kb3.sh and a 481.sh which would load lc0 with the appropriate tunes and `./lc0 --backend=multiplexing '--backend-opts=a(backend=cudnn,threads=2,gpu=0),b(backend=cudnn,threads=2,gpu=1)' -t 4` (kb1 and default respectively with increased move overhead to help with latency). It is hoped that he is using this way of starting it instead of lc0 so he has appropriate settings. When asked KM said he is using uci defaults.
