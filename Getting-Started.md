@@ -1,7 +1,5 @@
 We are [transitioning](https://github.com/LeelaChessZero/lc0/wiki/lc0-transition) to a completely rewritten engine (lc0.exe), from the original (lczero.exe). The main reason is for speed, up to 10X faster for Nvidia GPUs. This page is under construction for instructions on how to install and use the new engine.
 
-* The new lc0 engine is not ready to run self-play training games. For this, see [[Getting Started]].
-
 * To use the engine, first download as below in [Downloading the client and engine](#downloading-the-client-and-engine), then see [[Running Leela Chess Zero in a Chess GUI (lc0)]].
 
 ## Downloading the ~~client and~~ engine
