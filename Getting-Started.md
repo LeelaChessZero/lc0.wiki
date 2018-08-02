@@ -2,12 +2,13 @@ We are [transitioning](https://github.com/LeelaChessZero/lc0/wiki/lc0-transition
 
 * To use the engine, first download as below in [Downloading the client and engine](#downloading-the-client-and-engine), then see [[Running Leela Chess Zero in a Chess GUI (lc0)]].
 
-## Downloading the ~~client and~~ engine
+## Downloading the client and engine
 
-* Mac/Linux must compile (instructions TODO -- the README.md in github might be enough?).
-* Windows users can download the latest lc0 engine from https://github.com/LeelaChessZero/lc0/releases
-  * Nvidia GPU: lc0-windows-cuda-zip 
-  * Other GPU: lc0-windows-opencl.zip
+* Client can be downloaded from https://github.com/LeelaChessZero/lczero-client/releases
+* For engine - Mac/Linux must compile (instructions TODO -- the README.md in github might be enough?).
+* For engine Windows users can download the latest lc0 engine from https://github.com/LeelaChessZero/lc0/releases
+  * Nvidia GPU with cuda required: lc0-windows-cuda-zip 
+  * Other GPU cases: lc0-windows-opencl.zip
   * CPU: ~~lc0-windows-blas.zip~~ For now this build is broken, use the lc0-cl build above instead, it will work for CPU also(?)
   * [[Changelog|https://crem.xyz/lc0/changelog.txt]]
 * If you have an Nvidia GPU, you can download CUDA and CUDNN to get up to 10X better performance.
