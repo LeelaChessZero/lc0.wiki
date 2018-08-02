@@ -11,36 +11,29 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 **Do not use multiple accounts for training.** Google has notified us they will block users for this.
 
 ## Running the GPU client
-* _There is currently a problem with the installed drivers in the Virtual Machine. Until it is fixed the procedure is modified a bit from the previous one. The new steps are:_ 
-* First [download a copy of the notebook]( https://cdn.discordapp.com/attachments/427066771627966466/453538065487626242/384_111_Leela_K80_v2_1.ipynb)
+* First [download a copy of the notebook](https://cdn.discordapp.com/attachments/425419999096733706/474576119996219402/lc0_v4.ipynb)
 * Sign in to your Google account and [open Google Colab](https://colab.research.google.com/notebooks/welcome.ipynb).
 
-  ![Screenshot of the Notebook](https://i.imgur.com/WFpn2FO.jpg)
+  ![Screenshot of a previous version of the Notebook](https://i.imgur.com/WFpn2FO.jpg)
 * In the menu, choose **File** -> **Upload notebook…** and upload the notebook.
 * When the notebook has opened, scroll down to the very last cell and there replace ...
 
-  `!cd leela-chess/build && ./client_linux --user 'Google Colab' --password googlecolab`
+  `!cd lc0/build && ./client_linux --user 'Google Colab' --password googlecolab >/dev/null`
 
   ... with ...
 
-  `!cd leela-chess/build && ./client_linux --user 'yournick' --password yourpassword`
+  `!cd lc0/build && ./client_linux --user 'yournick' --password yourpassword >/dev/null`
 
   Here `yournick` and `yourpassword` can be freely chosen. Your nick will then be listed on http://lczero.org/ and you can click on it and replay all games you contributed. You dont need to change the nick and password. If you keep it as it is the games will be appended to [The Google Colab User on lczero.org](http://lczero.org/user/Google%20Colab). Changing the password is just helpful the first time to test if your games are actually relayed.
   
-* **Important**: If you also want to keep the internet traffic between Colab and your computer as low as possible, add ` > /dev/null` at the end:
+* **Important**: The > /dev/null` at the end keeps the internet traffic between Colab and your computer as low as possible
 
-  `!cd leela-chess/build && ./client_linux --user 'yournick' --password yourpassword > /dev/null`
-
-  **This will not send each single ponder line to your webbrowser, which causes a lot internet traffic - around 20 GB per month if you let it run nonstop.**
+  **Without this each single ponder line is sent to your webbrowser, which causes a lot internet traffic - around 20 GB per month if you let it run nonstop.**
   
   Instead you will only see one message per completed game, something like `018/04/25 12:10:56 Completed 1 games in 1m13.46851091s time`.
 * Finally, click **Runtime** -> **Run All**, which will run each of the cells in order. This will take around 10 minutes to complete.
 
-If everything has gone well, you should see similar output as shown in the image below.
-
-![Example working client](https://i.imgur.com/pdSgckZ.png)
-
-Or, if you have added ` > /dev/null` it looks like this (it takes a minute or two until you see the first line):
+If everything has gone well, you should see similar output as shown in the image below (it may take a minute or two until you see the first line):
 
 ![Screenshot of running games with > /dev/null added](https://i.imgur.com/EI7FY1D.jpg)
 
