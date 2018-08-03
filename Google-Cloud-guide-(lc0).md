@@ -29,7 +29,7 @@ echo "Installing CUDA"
 wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1704/x86_64/cuda-repo-ubuntu1704_9.0.176-1_amd64.deb
 sudo apt-get install -y --fix-missing --no-install-recommends dirmngr gnupg-curl
 sudo dpkg -i cuda-repo-ubuntu1704_9.0.176-1_amd64.deb
-sudo apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1704/x86_64/7fa2af80.pub
+sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1704/x86_64/7fa2af80.pub
 sudo apt-get update
 sudo mkdir /usr/lib/nvidia
 sudo apt-get install -y --fix-missing --no-install-recommends nvidia-384=384.111-0ubuntu1 libcuda1-384=384.111-0ubuntu1 nvidia-384-dev=384.111-0ubuntu1
