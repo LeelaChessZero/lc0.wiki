@@ -27,7 +27,7 @@ Now click on the **'Management, disks, networking, SSH keys'** drop-down.
 #!/bin/bash
 echo "Installing CUDA"
 wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1704/x86_64/cuda-repo-ubuntu1704_9.0.176-1_amd64.deb
-sudo apt-get install -y --fix-missing --no-install-recommends dirmngr
+sudo apt-get install -y --fix-missing --no-install-recommends dirmngr gnupg-curl
 sudo dpkg -i cuda-repo-ubuntu1704_9.0.176-1_amd64.deb
 sudo apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1704/x86_64/7fa2af80.pub
 sudo apt-get update
