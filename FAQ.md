@@ -48,6 +48,7 @@ A list is being collected of all Leela-tracking spreadsheets:
   * [y_Sensei](https://www.twitch.tv/y_sensei)
   * [Edosan](https://www.twitch.tv/edosani)
   * [Dubslow](https://twitch.tv/dubslow)
+  * [potato_chess](https://twitch.tv/potato_chess)
 * [See competition games against other engines](http://tcec.chessdom.com/archive.php) -- LC0 played against other strong engines in TCEC Season 12, Division 4. Future seasons will likely feature Leela again, and can be viewed live at the [TCEC website](http://tcec.chessdom.com/live.php) and on [Twitch](https://www.twitch.tv/tcec_chess_tv).
 * [See recent test match games](http://lczero.org/matches) - Click on the first row, first column, then pick a game. These games are played between recent versions of the engine to measure progress. They are blitz games played with 800 playouts (around 1 second) per move.
 * [See recent self-play training games](http://lczero.org/) - Scroll to "Active Users", pick someone, then pick a game. These games are how Leela Chess Zero trains herself. They are played with extra randomness turned on so it can discover new good (and bad) moves. This means the quality of these games is lower than the match games.
