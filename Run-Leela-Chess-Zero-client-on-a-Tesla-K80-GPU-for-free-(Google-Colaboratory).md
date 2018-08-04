@@ -16,7 +16,7 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 
   ![Screenshot of a previous version of the Notebook](https://i.imgur.com/WFpn2FO.jpg)
 * In the menu, choose **File** -> **Upload notebook…** and upload the notebook.
-* When the notebook has opened, scroll down to the very last cell and there replace ...
+* **Optional**: When the notebook has opened, scroll down to the very last cell and there replace ...
 
   `!cd lc0/build && ./client_linux --user 'Google Colab' --password googlecolab >/dev/null`
 
@@ -24,13 +24,10 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 
   `!cd lc0/build && ./client_linux --user 'yournick' --password yourpassword >/dev/null`
 
-  Here `yournick` and `yourpassword` can be freely chosen. Your nick will then be listed on http://lczero.org/ and you can click on it and replay all games you contributed. You dont need to change the nick and password. If you keep it as it is the games will be appended to [The Google Colab User on lczero.org](http://lczero.org/user/Google%20Colab). Changing the password is just helpful the first time to test if your games are actually relayed.
+  Here `yournick` and `yourpassword` can be freely chosen. Your nick will then be listed on http://lczero.org/ and you can click on it and replay all games you contributed. You dont need to change the nick and password. If you keep it as it is the games will be appended to [The Google Colab User on lczero.org](http://lczero.org/user/Google%20Colab). Changing the password is just helpful the first time, to test if your games are actually relayed.
   
-* **Important**: The > /dev/null` at the end keeps the internet traffic between Colab and your computer as low as possible
+* **Optional**: If you want to see the complete output, remove the `> /dev/null` at the end. It will then log each ponder line. **Notice that this will cause a lot internet traffic - around 20 GB per month if you let it run nonstop.**
 
-  **Without this each single ponder line is sent to your webbrowser, which causes a lot internet traffic - around 20 GB per month if you let it run nonstop.**
-  
-  Instead you will only see one message per completed game, something like `018/04/25 12:10:56 Completed 1 games in 1m13.46851091s time`.
 * Finally, click **Runtime** -> **Run All**, which will run each of the cells in order. This will take around 10 minutes to complete.
 
 If everything has gone well, you should see similar output as shown in the image below (it may take a minute or two until you see the first line):
