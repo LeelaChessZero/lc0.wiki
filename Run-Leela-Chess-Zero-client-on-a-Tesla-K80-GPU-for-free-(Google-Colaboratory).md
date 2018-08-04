@@ -32,7 +32,7 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 
 If everything has gone well, you should see similar output as shown in the image below (it may take a minute or two until you see the first line):
 
-![Screenshot of running games with > /dev/null added](https://i.imgur.com/EI7FY1D.jpg)
+![Screenshot of running games](https://i.imgur.com/CvIm0zj.jpg)
 
 Note: Google offers **unlimited access to its GPUs**, but each session will **stop running after 12 hours of use and need to be restarted**. The animated spinning "stop" symbol will turn into a static red "play" symbol when the cell has stopped. You can restart with **Runtime** -> **Restart Runtime** followed by **Runtime** -> **Run All**. A simple macro would work to automate the restarting process. 
 
