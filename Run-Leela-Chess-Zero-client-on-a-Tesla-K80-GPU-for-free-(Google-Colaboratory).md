@@ -16,7 +16,7 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 
   ![Screenshot of a previous version of the Notebook](https://i.imgur.com/WFpn2FO.jpg)
 * In the menu, choose **File** -> **Upload notebook…** and upload the notebook.
-* **Optional**: When the notebook has opened, scroll down to the very last cell and there replace ...
+* **Optional**: When the notebook has opened, scroll down to the second last cell and there replace ...
 
   `!cd lc0/build && ./client_linux --user 'Google Colab' --password googlecolab >/dev/null`
 
