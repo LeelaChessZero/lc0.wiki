@@ -9,8 +9,8 @@ We are [transitioning](https://github.com/LeelaChessZero/lc0/wiki/lc0-transition
 * For engine Windows users can download the latest lc0 engine from https://github.com/LeelaChessZero/lc0/releases
   * Nvidia GPU with cuda required: lc0-windows-cuda-zip 
   * Other GPU cases: lc0-windows-opencl.zip
-  * CPU: ~~lc0-windows-blas.zip~~ For now this build is broken, use the lc0-cl build above instead, it will work for CPU also(?)
-  * [[Changelog|https://crem.xyz/lc0/changelog.txt]]
+  * CPU: lc0-windows-blas.zip
+  * [[Changelog|https://github.com/LeelaChessZero/lc0/blob/master/changelog.txt]]
 * If you have an Nvidia GPU, you can download CUDA and CUDNN to get up to 10X better performance.
   * Download CUDA 9.2 `exe (local)` base installer: https://developer.nvidia.com/cuda-downloads
   * You do not have to execute the installer. Instead, open the CUDA base installer with 7-Zip and extract the following .dll files:
