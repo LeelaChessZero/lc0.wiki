@@ -12,6 +12,6 @@
 
 # Season 12
 * Net IDs
-  * Div4: ID125
+  * Div4: ID125 - 0W, 1D, 25L (and 1 win by forfeit)
 * Hardware: TCEC CPU server 2 x 8 core Intel Xeon E5-2689 @ 3300 MHz
 * Command line: `lczero -w id125 ....?`
