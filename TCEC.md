@@ -1,6 +1,6 @@
 # Season 13
 * Net IDs
-  * Div4: 10161
+  * Div4: 10161 (1st place, 22.0/28)
   * Div3: 10520
 * Hardware: TCEC GPU server has 2x GTX 1080 ti. Full specs [here](http://www.chessdom.com/tcec-season-13-the-advance-of-the-nns)
 * Command line: `lc0 -w 10161 -t 4 --minibatch-size=512 --backend=multiplexing "--backend-opts=(backend=cudnn,gpu=0),(backend=cudnn,gpu=1)" --nncache=2000000`
@@ -12,6 +12,6 @@
 
 # Season 12
 * Net IDs
-  * Div4: ID125 - 0W, 1D, 25L (and 1 win by forfeit)
+  * Div4: ID125 - +0 -25 =2 (and 1 win by forfeit)
 * Hardware: TCEC CPU server 2 x 8 core Intel Xeon E5-2689 @ 3300 MHz
 * Command line: `lczero -w id125 ....?`
