@@ -4,6 +4,9 @@
   * Div3: 10520
 * Hardware: TCEC GPU server has 2x GTX 1080 ti. Full specs [here](http://www.chessdom.com/tcec-season-13-the-advance-of-the-nns)
 * Command line: `lc0 -w 10161 -t 4 --minibatch-size=512 --backend=multiplexing "--backend-opts=(backend=cudnn,gpu=0),(backend=cudnn,gpu=1)" --nncache=2000000`
+* UCI: `Move time overhead in milliseconds=2000`
+  * Div3 added: `Time weight curve peak ply=37; Aggressive smart pruning threshold=0.604; Scale thinking time=3.05;`
+
 
 # Bonus games 7-10-2018
 * Net IDs: kb3 and id481
