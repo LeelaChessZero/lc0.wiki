@@ -1,5 +1,5 @@
 # Season 13
-* Net IDs
+* Versions
   * Div4: lc0 v0.16 10161 (1st place, 22.0/28)
   * Div3: lc0 "v0.16.1" (unofficial release, git hash TBD) 10520
 * Hardware: TCEC GPU server has 2x GTX 1080 ti. Full specs [here](http://www.chessdom.com/tcec-season-13-the-advance-of-the-nns)
@@ -14,7 +14,7 @@
 * Command line: `./lc0 -w [kb3|id481] --backend=multiplexing '--backend-opts=a(backend=cudnn,threads=2,gpu=0),b(backend=cudnn,threads=2,gpu=1)' -t 4` (kb1 and default respectively with increased move overhead to help with latency). 
 
 # Season 12
-* Net IDs
-  * Div4: ID125 - +0 -25 =2 (and 1 win by forfeit)
+* Versions
+  * Div4: lczero v0.10, ID125 - +0 -25 =2 (and 1 win by forfeit)
 * Hardware: TCEC CPU server 2 x 8 core Intel Xeon E5-2689 @ 3300 MHz
 * Command line: `lczero -w id125 ....?`
