@@ -7,3 +7,5 @@ Master (and thus div4) is result of a CLOP tune at 4000 games. Div3 updated the 
 https://cdn.discordapp.com/attachments/454795709099802634/476387459048144921/avg_mt_lc0_clock_time.png
 
 https://cdn.discordapp.com/attachments/454795709099802634/476387454451056640/avg_lc0_clock_time.png
+
+This sheet is used to estimate how time should look, and can be used to adjust settings to try and get more time in the most important moves 15-30. https://docs.google.com/spreadsheets/d/1viJP-gffkpRGVEQFqTNSsaXVwQ8cmxD303cfNeqnMTE/edit?usp=sharing
