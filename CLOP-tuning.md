@@ -1,6 +1,6 @@
 TBD
 
-Master is result of a CLOP tune at 4000 games. Div3 updated the prune factor and time scale based on results at 8000 games.
+Master (and thus div4) is result of a CLOP tune at 4000 games. Div3 updated the prune factor and time scale based on results at 8000 games as CLOP continued to run during div4.
 
 20 games were run between default master and div3 settings all ended in draws, and the change looked very slight, with a bit smoother usage and less likelyhood of running completely out of time before reaching endgame.
 
