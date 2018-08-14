@@ -7,6 +7,7 @@
 * UCI: `Move time overhead in milliseconds=2000`
   * Div3 added: `Time weight curve peak ply=37; Aggressive smart pruning threshold=0.604; Scale thinking time=3.05;`
 
+TCEC "v0.16.1" binary from [appveyor](https://ci.appveyor.com/project/LeelaChessZero/lc0/build/317/job/2jeyneauuvuj0c25/artifacts)
 
 # Bonus games 7-10-2018
 * Net IDs: kb3 and id481
