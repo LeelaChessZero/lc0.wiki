@@ -1,4 +1,4 @@
-For TCEC Season 13, division 4, LC0 performed much worse than expected, but we do not know the cause yet. This page will summarize the facts.
+For TCEC Season 13, division 3, LC0 performed much worse than expected, but we do not know the cause yet. This page will summarize the facts.
 
 Issues:
 * TCEC server is getting less NPS than expected. We expect ~26K from startpos, but only get 22K (source: jjosh in Discord).
