@@ -3,11 +3,11 @@ For TCEC Season 13, division 3, LC0 performed much worse than expected, but we d
 Issues:
 * TCEC server is getting less NPS than expected. We expect ~26K from startpos, but only get 22K (source: jjosh in Discord).
 * In div4, TCEC GPUs were overheating. For div3 fans were set to 100%, but GPUs still overheat, and we still observe lower than expected NPS. 
-  * Some time around Game 90, scs-ben used afterburner to limit the power to GPUs to 65% on one and 85% on the other. The idea is to prevent overheating which would cause performance to get even worse. Also running at a slower by constant speed may be better due do the way Time management works (needs a steady NPS).
+  * Some time around div3, Game 90, scs-ben used afterburner to limit the power to GPUs to 65% on one and 85% on the other. The idea is to prevent overheating which would cause performance to get even worse. Also running at a slower but constant speed may be better due do the way Time management works (needs a steady NPS).
 * Time management settings seem to have lc0 play too quickly in the opening.
 * While investigating differences between TCEC build and v0.16 build, crem found a [bug](https://github.com/LeelaChessZero/lc0/pull/260). It doesn't seem likely this bug can explain what is going on though.
 
-Quote from mps19 Today at 5:17 PM. Shows 6 elo regression against AB engines instead of improvement found in self play.
+Quote from mps19 2018-08-16 at 5:17 PM. lc0_tcec shows 6 elo regression from lc0 v0.16 against AB engines instead of improvement found in self play.
 ```I've run a lot of STC games between a selection of top AB engines and Leela nets
 TC: 30+1 seconds
 Machine: 8 core Xeon 2.2 GHz with P100 GPU
@@ -29,7 +29,8 @@ Result computed with ordo, where AB programs are given its CCRL 40/40 ratings wi
   12 lc0 10161         :    3252     37    75.5     186  40.6      99
   13 Laser 1.6         :    3199     35    39.0     126  31.0     ---
 I've watched these rating numbers over time, and I'm pretty sure that given the conditions, these are fairly accurate
-The lc0_tcec entry uses the latest binary built from master and uses TCEC time management settings. All other lc0 entries uses 0.16 binary and default config.```
+The lc0_tcec entry uses the latest binary built from master and uses TCEC time management settings. All other lc0 entries uses 0.16 binary and default config.
+```
 
 Other pages:
 * [[TCEC]]
