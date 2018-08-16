@@ -7,8 +7,8 @@ Issues:
 * Time management settings seem to have lc0 play too quickly in the opening.
 * While investigating differences between TCEC build and v0.16 build, crem found a [bug](https://github.com/LeelaChessZero/lc0/pull/260). It doesn't seem likely this bug can explain what is going on though.
 
-```mps19 Today at 5:17 PM
-I've run a lot of STC games between a selection of top AB engines and Leela nets
+Quote from mps19 Today at 5:17 PM
+```I've run a lot of STC games between a selection of top AB engines and Leela nets
 TC: 30+1 seconds
 Machine: 8 core Xeon 2.2 GHz with P100 GPU
 Leela ratio: 0.78
