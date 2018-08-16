@@ -28,10 +28,9 @@ Result computed with ordo, where AB programs are given its CCRL 40/40 ratings wi
   11 Andscacs 0.94     :    3258     43    55.5     132  42.0      61
   12 lc0 10161         :    3252     37    75.5     186  40.6      99
   13 Laser 1.6         :    3199     35    39.0     126  31.0     ---
-stockfish
-
 I've watched these rating numbers over time, and I'm pretty sure that given the conditions, these are fairly accurate
 The lc0_tcec entry uses the latest binary built from master and uses TCEC time management settings. All other lc0 entries uses 0.16 binary and default config.```
+
 Other pages:
 * [[TCEC]]
 * [[CLOP-tuning]]
