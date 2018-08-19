@@ -17,14 +17,7 @@ Docker 16.04 image needs also  gnupg: `apt install git gnupg`
 
 Docker 17.10 image needs also dirmng: `apt install git gnupg dirmng`
 
-Get lc0 source if you don't already have it, from README.md:
-
-    git clone https://github.com/glinscott/leela-chess.git
-    cd leela-chess
-    git submodule update --init --recursive
-
-Additionally needed for now:
-`git checkout next`
+Get lc0 source if you don't already have it. Follow the [README.md instructions](https://github.com/LeelaChessZero/lc0#downloading-source) on how to create a `git` clone of the repository.
 
 Create `/etc/apt/sources.list.d/cuda.list` with line:
 
@@ -56,9 +49,9 @@ Only installing ninja might work: `sudo apt install ninja-build`
 Install/upgrade meson
 `sudo pip3 install --upgrade meson`
 
-Build LC0: `./build.sh` when you are in `leela-chess/lc0` directory
+Build LC0: `./build.sh` when you are in `lc0/` directory
 
-Resulting `lc0` is at `leela-chess/lc0/build/release/lc0`
+Resulting `lc0` is at `lc0/build/release/lc0`
 
 
 ***
