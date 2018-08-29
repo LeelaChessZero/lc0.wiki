@@ -26,7 +26,7 @@ Now click on the **'Management, disks, networking, SSH keys'** drop-down.
 ```bash
 #!/bin/bash
 echo "Installing CUDA"
-wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1704/x86_64/cuda-repo-ubuntu1704_9.0.176-1_amd64.deb
+wget -nc http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1704/x86_64/cuda-repo-ubuntu1704_9.0.176-1_amd64.deb
 sudo apt-get install -y --fix-missing --no-install-recommends dirmngr gnupg-curl
 sudo dpkg -i cuda-repo-ubuntu1704_9.0.176-1_amd64.deb
 rm -f cuda-repo-ubuntu1704_9.0.176-1_amd64.deb
@@ -40,7 +40,7 @@ export PATH="$PATH:/usr/local/cuda/bin"
 cd ~
 
 echo "Installing CUDNN"
-wget http://developer.download.nvidia.com/compute/redist/cudnn/v7.1.4/cudnn-9.0-linux-x64-v7.1.tgz
+wget -nc http://developer.download.nvidia.com/compute/redist/cudnn/v7.1.4/cudnn-9.0-linux-x64-v7.1.tgz
 tar -xzvf cudnn-9.0-linux-x64-v7.1.tgz
 rm -f cudnn-9.0-linux-x64-v7.1.tgz
 sudo cp -P cuda/include/cudnn.h /usr/local/cuda/include/cudnn.h
