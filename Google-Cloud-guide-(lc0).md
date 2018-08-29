@@ -81,3 +81,5 @@ Occasionally, bugs or client version updates will require the client to be resta
 Users who want to maximize their Google Cloud credits should use "preemptible" instances, which Google offers at an **~80% discount**. The downside is that Google can turn off these instances when they please, and each instance will only run for a maximum 24 hours before being turned off. 
 
 However, restarting the preemptible instance after a shutdown is a 1-click operation from the Google management page (or one command using Google Cloud Shell) -- the disk and instance do not get deleted, just turned off. Creating an instance template with the above startup script can allow google cloud to automatically restart your pre-emptible instances for you.
+
+You can also restart your VM instance with one click from your smartphone using the Google Console app. 
