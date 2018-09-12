@@ -1,17 +1,11 @@
 # Getting Started
 
-## How can I contribute to the project?
-See [[Getting Started]] and follow the instructions for running self-play training games.
-
-## How do I just run the engine?
-See [[Getting Started]] and follow the instructions for running the engine. See also [[Running Leela Chess Zero in a Chess GUI]] for instruction on various popular GUIs.
-
-# lc0.exe vs lczero.exe
-
-See [[lc0 transition]] for more details. We are transitioning to a completely rewritten engine (lc0.exe), from the original (lczero.exe). The main reason is for speed, up to 10X faster for Nvidia GPUs.
+* To contribute to the project, see [[Getting Started]] and follow the instructions for running self-play training games.
+* To just run the engine locally, see [[Getting Started]] and follow the instructions for running the engine. See also [[Running Leela Chess Zero in a Chess GUI]] for instruction on various popular GUIs.
 
 # How can I follow project status and plans?
 
+# See our [blog](https://blog.lczero.org)
 * [Discord chat](https://discord.gg/pKujYxD) #annoucements and #dev-log have the most detailed updates. 
 * [[Project History]] also has some summaries.
 * Our github [projects](https://github.com/orgs/LeelaChessZero/projects/1) page shows plans for current and future work.
@@ -24,6 +18,7 @@ See [[lc0 transition]] for more details. We are transitioning to a completely re
 
 ## Where can I find Leela Chess Zero's current Elo?
 Many people are keeping their own rating lists, here are some examples:
+* [Aggregated list](https://docs.google.com/document/d/1vdmi1TJgPtYo_l-i-wDI_Ki6Hh9Ix26UbUP5HBbaquw)
 * [Elo Summary](https://docs.google.com/spreadsheets/d/1Mi2qwPCK4aVNt9B8aC-HecIyLJ0BEAPvp63L59DTrY4/edit) collects from many sources and graphs them all on one page.
 * [LCZ vs Stockfish](https://docs.google.com/spreadsheets/d/18UWR4FVhPi0vNwwPreu_avd9ycujGQ5ayR2LzJOWP4s)
 * [LCZ CCRL Estimate](https://docs.google.com/spreadsheets/d/1XSJiCcQpCLv0fNwrUn7jXjdkZFU63YFEWpdXv6dSSg0)
@@ -31,14 +26,7 @@ Many people are keeping their own rating lists, here are some examples:
 * [CCLS Rating for LCZ](https://docs.google.com/spreadsheets/d/1xUO3-MDP5yMcaPzikJGgZ3K3K2ySZs_-fYA-FK4-Q1I/edit#gid=1245059886) from these [gauntlet results](https://docs.google.com/spreadsheets/d/1xUO3-MDP5yMcaPzikJGgZ3K3K2ySZs_-fYA-FK4-Q1I/edit#gid=1245059886). The games can be watched [here](https://www.twitch.tv/ccls)
 * [LCZ Basic Checkmates](https://docs.google.com/spreadsheets/d/1uY7fplZzeXi8H52LK0L6Do2oYgF1v5VW3K_AjNS8l0M)
 * [LCZ vs SF Time Handicap](https://docs.google.com/spreadsheets/d/1zcXqNzLNBT8RjTHO_AppL6WN0j8TGmOIh6osLPmaB6E)
-
-## Where can I track LCZero's progress on tactics?
-Here are links to various tactical test positions people are tracking:
 * [Reinfeld's Win at Chess](https://docs.google.com/spreadsheets/d/1CZTRoxn3kEpXzOvj12wvWoJFz4SIbfCcuqcAJlLuRiM/edit#gid=1971603993)
-
-## What other metrics are being tracked?
-A list is being collected of all Leela-tracking spreadsheets:
-* [Aggregated list](https://docs.google.com/document/d/1vdmi1TJgPtYo_l-i-wDI_Ki6Hh9Ix26UbUP5HBbaquw)
 
 ## Can I watch Leela Chess Zero play somewhere?
 * Several people run Lc0 on lichess:
@@ -105,6 +93,17 @@ This is the same search specified by the AGZ paper, [PUCT](http://citeseerx.ist.
 * *Score cp*: formulaically converted from the average expected win value of all searches from the root (see below).
 * *Time*: Thinking time in milliseconds
 * *Bestmove*: Picks the move with the most visits. `randomize` or `tempdecay` options allow picking lower moves for variety.
+
+Machine Learning terms
+* _CNN_: Convolutional Neural Network. The largest part of Lc0's NN uses this architecture, which convolves (slides) several 3x3xN filters across the entire board.
+* _Filters_: A 3x3xN pattern. The N means it is looking at several input features. A "20x256" network has 256 3x3x256 filters in each layer (input layer is slightly different).
+* _Blocks_: A residual block is a popular NN architecture that combines two CNN layers with a skip connection. A "20x256" network has 20 residual blocks. (Note that this is slightly different from the Deepmind paper where a "20x256" network has 19 residual blocks).
+* _FC Layer: Fully Connected layer. Unlike filters which only look at a 3x3 area of the board, the FC layer looks at the entire board at once. This is used in the policy and value heads.
+* _Batch Size_: How many positions the GPU can train on simultaneously. Set as large as your GPU can handle.
+* _Learning Rate_: How fast the neural net weights are adjusted. Too high and you don't learn anything, or worse. Too low and your progress is too slow.
+* _Sampling Ratio_: How many times each position from self-play games is used for training. Too high and your net may _overfit_. Too low and your progress is too slow.
+* _Train/Test Sets_: Best practice is to split your data into two sets, train and test sets. You use the train set to improve the NN weights. You use the test set to validate the NN is able to generalize what it learned to positions it has never trained on. This way you can detect if your NN is _overfitting_.
+* _Overfitting_: If the network trains on the same positions too much or with too high _learning rate_, it may memorize those positions and not generalize well to other similar positions.
 
 
 Example debug output
