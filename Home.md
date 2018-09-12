@@ -9,6 +9,7 @@ Welcome to the Leela Chess Zero wiki!
   * [[Run Leela Chess Zero Client on Google Cloud|Google-Cloud-guide-(lc0)]]
   * [[Run Leela Chess Zero client on a Tesla K80 GPU for free (Google Colaboratory)|Run-Leela-Chess-Zero-client-on-a-Tesla-K80-GPU-for-free-(Google-Colaboratory)]]  
   * [[Running Leela Chess Zero on Intel CPUs (Haswell or later)]]
+  * [[Running Leela Chess Zero on NVIDIA GPUs in a container under nvidia-docker|Running-lczero-with-cuda-and-cudnn-under-nvidia-docker2]]
   * [[Script-for-testing-new-nets-versus-old-nets-on-Google-Colab]]
   * [[Running Leela Chess Zero as a Lichess Bot]]
 * Contributed tools by the lczero community
