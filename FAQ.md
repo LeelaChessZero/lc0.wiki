@@ -6,7 +6,7 @@
 # How can I follow project status and plans?
 
 * See our [blog](https://blog.lczero.org)
-* [Discord chat](https://discord.gg/pKujYxD) #annoucements and #dev-log have the most detailed updates. 
+* [Discord chat](https://discord.gg/pKujYxD) #announcements and #dev-log have the most detailed updates. 
 * Our github [projects](https://github.com/orgs/LeelaChessZero/projects/1) page shows plans for current and future work.
 
 # Current strength of Lc0
