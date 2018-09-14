@@ -103,8 +103,10 @@ This is the same search specified by the AGZ paper, [PUCT](http://citeseerx.ist.
 * _Sampling Ratio_: How many times each position from self-play games is used for training. Too high and your net may _overfit_. Too low and your progress is too slow.
 * _Score cp_: Traditional centipawn value where 100 is a one pawn advantage. See [[FAQ#how-does-leela-chess-zero-calculate-the-cp-eval]].
 * _Seldepth_: Maximum depth.
+* _Terminal node_: A node that has a game result (checkmate or draw).
 * _Train/Test Sets_: Best practice is to split your data into two sets, train and test sets. You use the train set to improve the NN weights. You use the test set to validate the NN is able to generalize what it learned to positions it has never trained on. This way you can detect if your NN is _overfitting_.
-
+* _UCB_: Upper Confidence Bound, aka _U_. This is the part of the PUCT formula that encourages exploring moves that have not been searched much yet. See also the other half, _Q_.
+* _V_: Expected Value output of the NN, ranging from -1 to 1. See also _Q_.
 
 ## Example --verbose-move-stats output
 ```
