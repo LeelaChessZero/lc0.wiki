@@ -9,13 +9,13 @@
 * [Discord chat](https://discord.gg/pKujYxD) #annoucements and #dev-log have the most detailed updates. 
 * Our github [projects](https://github.com/orgs/LeelaChessZero/projects/1) page shows plans for current and future work.
 
-# Current strength of Leela Chess Zero
+# Current strength of Lc0
 
 ## The [Elo chart](http://lczero.org) seems inflated.
 1) The chart is not calibrated to CCRL or any other common list. Instead it sets random play = 0 Elo.
 2) The different points are calculated from self-play matches. Self-play tends to exaggerate gains in Elo compared to gains when playing other chess engines.
 
-## Where can I find Leela Chess Zero's current Elo?
+## Where can I find Lc0's current Elo?
 Many people are keeping their own rating lists, here are some examples:
 * [Aggregated list](https://docs.google.com/document/d/1vdmi1TJgPtYo_l-i-wDI_Ki6Hh9Ix26UbUP5HBbaquw)
 * [Elo Summary](https://docs.google.com/spreadsheets/d/1Mi2qwPCK4aVNt9B8aC-HecIyLJ0BEAPvp63L59DTrY4/edit) collects from many sources and graphs them all on one page.
@@ -27,7 +27,7 @@ Many people are keeping their own rating lists, here are some examples:
 * [LCZ vs SF Time Handicap](https://docs.google.com/spreadsheets/d/1zcXqNzLNBT8RjTHO_AppL6WN0j8TGmOIh6osLPmaB6E)
 * [Reinfeld's Win at Chess](https://docs.google.com/spreadsheets/d/1CZTRoxn3kEpXzOvj12wvWoJFz4SIbfCcuqcAJlLuRiM/edit#gid=1971603993)
 
-## Can I watch Leela Chess Zero play somewhere?
+## Can I watch Lc0 play somewhere?
 * Several people run Lc0 on lichess:
   * https://lichess.org/@/LeelaChess/tv
 * Some people stream test matches against other engines or itself frequently, notable streams include:
@@ -39,7 +39,7 @@ Many people are keeping their own rating lists, here are some examples:
   * [potato_chess](https://twitch.tv/potato_chess)
 * [See competition games against other engines](http://tcec.chessdom.com/archive.php) -- LC0 played against other strong engines in TCEC Season 12, Division 4. Future seasons will likely feature Leela again, and can be viewed live at the [TCEC website](http://tcec.chessdom.com/live.php) and on [Twitch](https://www.twitch.tv/tcec_chess_tv).
 * [See recent test match games](http://lczero.org/matches) - Click on the first row, first column, then pick a game. These games are played between recent versions of the engine to measure progress. They are blitz games played with 800 playouts (around 1 second) per move.
-* [See recent self-play training games](http://lczero.org/) - Scroll to "Active Users", pick someone, then pick a game. These games are how Leela Chess Zero trains herself. They are played with extra randomness turned on so it can discover new good (and bad) moves. This means the quality of these games is lower than the match games.
+* [See recent self-play training games](http://lczero.org/) - Scroll to "Active Users", pick someone, then pick a game. These games are how Lc0 trains herself. They are played with extra randomness turned on so it can discover new good (and bad) moves. This means the quality of these games is lower than the match games.
 
 ## Where can I find PGNs of played games?
 ```
@@ -66,7 +66,7 @@ Download link:https://lichess.org/BHgy4azy
 
 ***
 
-# Leela Chess Zero methods and input/output terms
+# Lc0 methods and input/output terms
 
 ## Basics
 
@@ -80,69 +80,65 @@ When a move is actually played on the board, the chosen move is made the new roo
 
 This is the same search specified by the AGZ paper, [PUCT](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.172.9450&rep=rep1&type=pdf) (Predictor + Upper Confidence Bound tree search). Many people call this [MCTS](https://hal.archives-ouvertes.fr/hal-00747575v4/document) (Monte-Carlo Tree Search), because it is very similar to the search algorithm the Go programs started using in 2006. But the PUCT used in AGZ and Lc0 does not do game rollouts (sampling playouts to a terminal game state). Other search algorithms are [under consideration](https://github.com/gcp/leela-zero/issues/860) on the Github of Leela Go, but there isn't yet any real consensus that something else is demonstrably better than PUCT. This is something of an active research topic in the overlap of the AI+Game Theory fields.
 
-## What are the meaning of the terms used in debug output?
-* *Nodes*: A potential game position in the tree of future gameplay. The root node of the tree is the current position.
-* *Playouts*: As defined by the Monte Carlo Tree Search, starting from the root node: 1) pick a move to explore according to the *policy* and *confidence* of the choices (PUCT selection algorithm); 2) travel to the resulting game position node; 3) if this child node is already explored at least once, repeat steps 1) and 2), otherwise; 4) evaluate this node via the neural network, creating value and policy estimates for this position, and use this new value estimate to update all parent nodes' values. After 4), the playout is complete.
-* *Visits*: Total number of playouts that have traversed this node. This is equal to the total size of the tree below this node (unless playouts have hit a terminal node, in which case visits = nodes + playouts_that_hit_terminal_node).
-* *N*: Neural network's original, raw policy output (probability this is the best move)
-* *V*: Average expected value of all playouts for this move (*not* to be confused with the neural network's original estimate of the probability of making this move)
-* *PV*: Principal Variation. The moves that would be taken if we on each level chose the node that has most visits (i.e. most playout traversals). 
-* *Depth*: An approximation `log(float(m_nodes)) / log(1.8)` (improvements TBD)
-* *NPS*: Nodes per second, including NNCache hits, but excluding nodes carried over from tree reuse. In other words, total playouts generated per second.
-* *Score cp*: formulaically converted from the average expected win value of all searches from the root (see below).
-* *Time*: Thinking time in milliseconds
-* *Bestmove*: Picks the move with the most visits. `randomize` or `tempdecay` options allow picking lower moves for variety.
-
-Machine Learning terms
-* _CNN_: Convolutional Neural Network. The largest part of Lc0's NN uses this architecture, which convolves (slides) several 3x3xN filters across the entire board.
-* _Filters_: A 3x3xN pattern. The N means it is looking at several input features. A "20x256" network has 256 3x3x256 filters in each layer (input layer is slightly different).
-* _Blocks_: A residual block is a popular NN architecture that combines two CNN layers with a skip connection. A "20x256" network has 20 residual blocks. (Note that this is slightly different from the Deepmind paper where a "20x256" network has 19 residual blocks).
-* _FC Layer: Fully Connected layer. Unlike filters which only look at a 3x3 area of the board, the FC layer looks at the entire board at once. This is used in the policy and value heads.
+## Glossary
+* _20x256_: Shorthand for the size of the NN. 20 _residual blocks_ and 256 _filters_.
 * _Batch Size_: How many positions the GPU can train on simultaneously. Set as large as your GPU can handle.
+* _Bestmove_: Picks the move with the most visits. `randomize` or `tempdecay` options allow picking lower moves for variety.
+* _Block_: See _Residual Block_.
+* _CNN_: Convolutional Neural Network. The largest part of Lc0's NN uses this architecture, which convolves (slides) several 3x3xN filters across the entire board.
+* _Depth_: Average depth. See also _Seldepth_.
+* _FC Layer_: Fully Connected layer. Unlike filters which only look at a 3x3 area of the board, the FC layer looks at the entire board at once. This is used in the policy and value heads.
+* _Filters_: A 3x3xN pattern. The N means it is looking at several input features. A "20x256" network has 256 3x3x256 filters in each layer (input layer is slightly different).
 * _Learning Rate_: How fast the neural net weights are adjusted. Too high and you don't learn anything, or worse. Too low and your progress is too slow.
-* _Sampling Ratio_: How many times each position from self-play games is used for training. Too high and your net may _overfit_. Too low and your progress is too slow.
-* _Train/Test Sets_: Best practice is to split your data into two sets, train and test sets. You use the train set to improve the NN weights. You use the test set to validate the NN is able to generalize what it learned to positions it has never trained on. This way you can detect if your NN is _overfitting_.
+* _NNCache_: Stores NN evaluations, which can be reused if the same positions is reached by transposition.
+* _Nodes_: A potential game position in the tree of future gameplay. The root node of the tree is the current position.
+* _NPS_: Nodes per second, including _NNCache_ hits and _terminal node_ hits, but excluding nodes carried over from tree reuse. In other words, total playouts generated per second.
 * _Overfitting_: If the network trains on the same positions too much or with too high _learning rate_, it may memorize those positions and not generalize well to other similar positions.
+* _P_: Neural network's raw policy output (probability this is the best move)
+* _Playouts_: As defined by the Monte Carlo Tree Search, starting from the root node: 1) pick a move to explore according to the _policy_ and _confidence_ of the choices (PUCT selection algorithm); 2) travel to the resulting game position node; 3) if this child node is already explored at least once, repeat steps 1) and 2), otherwise; 4) evaluate this node via the neural network, creating value and policy estimates for this position, and use this new value estimate to update all parent nodes' values. After 4), the playout is complete.
+* _PV_: Principal Variation. The moves that would be taken if we on each level chose the node that has most visits (i.e. most playout traversals). 
+* _Visits_: Total number of playouts that have traversed this node. This is equal to the total size of the tree below this node (unless playouts have hit a terminal node, in which case visits = nodes + playouts_that_hit_terminal_node).
+* _Q_: Average expected value of all playouts for this move, a value ranging from -1 to 1. See also _V_.
+* _Residual Block_: A residual block is a popular NN architecture that combines two CNN layers with a skip connection. A "20x256" network has 20 residual blocks. (Note that this is slightly different from the Deepmind paper where a "20x256" network has 19 residual blocks).
+* _Sampling Ratio_: How many times each position from self-play games is used for training. Too high and your net may _overfit_. Too low and your progress is too slow.
+* _Score cp_: Traditional centipawn value where 100 is a one pawn advantage. See [[FAQ#how-does-leela-chess-zero-calculate-the-cp-eval]].
+* _Seldepth_: Maximum depth.
+* _Train/Test Sets_: Best practice is to split your data into two sets, train and test sets. You use the train set to improve the NN weights. You use the test set to validate the NN is able to generalize what it learned to positions it has never trained on. This way you can detect if your NN is _overfitting_.
 
 
-Example debug output
+## Example --verbose-move-stats output
 ```
-              Move     Visits   Avg_Value    Policy     Principal Variation
-info string    f3 ->      23   (V: 46.59%) (N:  0.63%) PV: f3 e5 c4 Nf6 Nc3 c6 d4 exd4
-info string    g4 ->      32   (V: 47.29%) (N:  0.74%) PV: g4 d5 h3 e5 d3 h5 g5 Nc6 Bg2 Be6
-info string   Na3 ->      51   (V: 49.10%) (N:  0.88%) PV: Na3 e5 e4 Nf6 Nc4 Nxe4 Nxe5 d6 Nef3
-info string    f4 ->      55   (V: 49.12%) (N:  0.85%) PV: f4 Nf6 d3 d5 Nf3 c5 Nc3 Nc6
-info string   Nh3 ->      60   (V: 49.97%) (N:  0.75%) PV: Nh3 e5 e3 d5 d4 exd4 exd4 Nf6 Nf4 Bd6 Nc3
-info string    h4 ->      78   (V: 50.00%) (N:  0.98%) PV: h4 e5 e4 Nf6 Nc3 d5 exd5 Nxd5 Nf3 Nc6 Bb5 Nxc3
-info string    b3 ->     153   (V: 50.97%) (N:  1.27%) PV: b3 e5 Bb2 Nc6 Nf3 e4 Nd4 Nxd4 Bxd4 d5 c4 dxc4 e3 cxb3
-info string    g3 ->     160   (V: 50.75%) (N:  1.48%) PV: g3 e5 e4 Nf6 Nc3 d5 exd5 Nxd5 Bg2 Nxc3 bxc3 Nc6
-info string    a4 ->     169   (V: 50.84%) (N:  1.56%) PV: a4 e5 e4 Nf6 Nc3 Bb4 Nf3 Bxc3 dxc3 Nc6 Bd3
-info string    c3 ->     176   (V: 50.53%) (N:  1.78%) PV: c3 e5 d4 e4 c4 c6 Bf4 d5 e3 Nf6 Nc3 Be7
-info string    h3 ->     308   (V: 51.54%) (N:  1.87%) PV: h3 e5 e3 d5 d4 e4 c4 c6 cxd5 cxd5 Nc3 Nf6 Nge2 Bd6
-info string    d3 ->     329   (V: 51.38%) (N:  2.22%) PV: d3 d5 Nf3 Nf6 Nc3 c5 e4 d4 Nb1 Nc6
-info string   Nc3 ->     518   (V: 51.60%) (N:  3.10%) PV: Nc3 d5 d4 Nf6 Bg5 e6 Bxf6 Qxf6 e4 Bb4 exd5 exd5
-info string    a3 ->    1957   (V: 52.84%) (N:  2.37%) PV: a3 e5 c4 c6 e3 d5 d4 exd4 exd4 Nf6 Nf3 Bd6 Bd3 dxc4 Bxc4 O-O
-info string    d4 ->    2332   (V: 52.39%) (N:  6.33%) PV: d4 Nf6 c4 e6 Nc3 d5 e3 c5 cxd5 exd5 Nf3 cxd4 exd4 Bd6 Bd3
-info string    b4 ->    2680   (V: 52.88%) (N:  1.81%) PV: b4 e5 a3 d5 Bb2 Bd6 Nf3 Nd7 e3 Ngf6 c4 dxc4 Bxc4 e4 Ng5 Ne5
-info string   Nf3 ->    2927   (V: 52.35%) (N:  8.27%) PV: Nf3 Nf6 c4 e6 Nc3 d5 cxd5 exd5 d4 Bd6 Bg5 c6 Bxf6 Qxf6 e4
-info string    c4 ->    4216   (V: 52.59%) (N:  8.53%) PV: c4 e5 e3 Nf6 Nc3 Bb4 Nd5 Nxd5 cxd5 O-O a3 Be7 d4 exd4 exd4 c6 Bd3 cxd5 Nf3
-info string    e3 ->    7130   (V: 52.81%) (N:  6.47%) PV: e3 Nf6 d4 e6 c4 d5 Nf3 c5 cxd5 exd5 Bb5+ Nc6 Ne5 Qc7 Qa4 cxd4 exd4
-info string    e4 ->   65436   (V: 52.95%) (N: 48.08%) PV: e4 e6 d4 d5 e5 c5 c3 Qa5 a3 cxd4 b4 Qc7 cxd4 f6 Nf3 fxe5 dxe5 Nc6 Bb2 Nh6 Bd3 Nf7 O-O
+            Move            Visits          Policy      Avg. Value      UCB                      Raw NN Value
+info string g2g4  (378 ) N:      11 (+ 2) (P:  2.81%) (Q: -0.08786) (U: 0.19640) (Q+U:  0.10853) (V: -0.0652)
+info string f2f3  (346 ) N:      12 (+ 2) (P:  2.92%) (Q: -0.08100) (U: 0.19088) (Q+U:  0.10988) (V: -0.0759)
+info string b1a3  (34  ) N:      14 (+ 4) (P:  3.39%) (Q: -0.06031) (U: 0.17498) (Q+U:  0.11467) (V: -0.0385)
+info string g1h3  (161 ) N:      18 (+ 3) (P:  3.55%) (Q: -0.05069) (U: 0.15819) (Q+U:  0.10750) (V: -0.0315)
+info string a2a4  (207 ) N:      22 (+ 5) (P:  3.89%) (Q: -0.02759) (U: 0.13604) (Q+U:  0.10845) (V: -0.0084)
+info string h2h4  (403 ) N:      24 (+ 6) (P:  3.70%) (Q: -0.01613) (U: 0.11689) (Q+U:  0.10077) (V: -0.0109)
+info string b2b3  (230 ) N:      26 (+ 7) (P:  4.00%) (Q: -0.00999) (U: 0.11520) (Q+U:  0.10521) (V: -0.0041)
+info string f2f4  (351 ) N:      27 (+ 5) (P:  4.02%) (Q: -0.00992) (U: 0.11946) (Q+U:  0.10954) (V: -0.0014)
+info string b2b4  (234 ) N:      29 (+ 5) (P:  3.97%) (Q: -0.00536) (U: 0.11123) (Q+U:  0.10587) (V: -0.0090)
+info string a2a3  (204 ) N:      32 (+ 9) (P:  4.38%) (Q:  0.00459) (U: 0.10220) (Q+U:  0.10679) (V:  0.0026)
+info string h2h3  (400 ) N:      34 (+ 9) (P:  4.74%) (Q:  0.00160) (U: 0.10550) (Q+U:  0.10711) (V: -0.0021)
+info string d2d3  (288 ) N:      37 (+11) (P:  5.35%) (Q:  0.00055) (U: 0.10692) (Q+U:  0.10746) (V: -0.0001)
+info string c2c3  (259 ) N:      40 (+ 8) (P:  4.89%) (Q:  0.00996) (U: 0.09779) (Q+U:  0.10775) (V:  0.0089)
+info string b1c3  (36  ) N:      44 (+18) (P:  5.69%) (Q:  0.02348) (U: 0.08859) (Q+U:  0.11207) (V:  0.0180)
+info string g2g3  (374 ) N:      47 (+ 8) (P:  5.40%) (Q:  0.00971) (U: 0.09454) (Q+U:  0.10425) (V:  0.0132)
+info string e2e3  (317 ) N:      48 (+11) (P:  5.65%) (Q:  0.01524) (U: 0.09223) (Q+U:  0.10746) (V:  0.0231)
+info string g1f3  (159 ) N:      73 (+17) (P:  7.08%) (Q:  0.02949) (U: 0.07629) (Q+U:  0.10578) (V:  0.0343)
+info string d2d4  (293 ) N:      81 (+36) (P:  7.94%) (Q:  0.04077) (U: 0.06593) (Q+U:  0.10670) (V:  0.0471)
+info string c2c4  (264 ) N:      84 (+15) (P:  6.63%) (Q:  0.04203) (U: 0.06503) (Q+U:  0.10706) (V:  0.0542)
+info string e2e4  (322 ) N:     128 (+63) (P: 10.01%) (Q:  0.05778) (U: 0.05111) (Q+U:  0.10889) (V:  0.0556)
 ```
 (Note the list is in reverse visits order since Arena GUI flips it again.)
 
-Final move information
-```
-info depth 22 nodes 17749 nps 4205 score cp -15 time 4220 pv e6 d4 d5 e5 c5 c3 Qa5 dxc5 Qc7 Nf3 Bxc5 b4 Bb6 a4 a6 a5 Ba7
-bestmove e7e6
-```
 
-
-## How does Leela Chess Zero calculate the cp eval?
-Leela Chess Zero uses a winrate score in the range [0,1]. Winrate is actually an expected score, including draws. This expected score is converted to a traditional centi-pawn (cp) eval. Release v0.7 uses the formula: [`cp = 290.680623072 * tan(3.096181612 * (expected_score - 0.5))`](https://github.com/glinscott/leela-chess/blob/master/src/UCTSearch.cpp#L247). Future releases will tune this formula to match traditional cp evals.
+## How does Lc0 calculate the cp eval?
+Lc0 uses an average expected score _Q_ in the range [-1,1]. Winrate is actually an expected score, including draws. This expected score is converted to a traditional centi-pawn (cp) eval. Release v0.7 uses the formula: [`cp = 290.680623072 * tan(1.548090806 * _Q_)`](https://github.com/glinscott/leela-chess/blob/master/src/UCTSearch.cpp#L247). Future releases will tune this formula to match traditional cp evals.
 
 ***
 
 # Neural Net Training
 
 The self-play games your client creates are used by the central server to improve the neural net. See [[Neural Net Training]] for more details.
+
