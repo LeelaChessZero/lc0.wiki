@@ -68,6 +68,8 @@ Download link:https://lichess.org/BHgy4azy
 
 # Lc0 methods and input/output terms
 
+A nice pictorial [overview](https://applied-data.science/static/main/res/alpha_go_zero_cheat_sheet.png)
+
 ## Basics
 
 Like all other Chess (or Go) engines, Leela maintains a tree of potential future moves and game states. Each potential game state is called a *node* in the tree, and each node has a list of child nodes corresponding to the potential moves (*edges*) for that board position. Nodes are first created with an estimated win value for that position, as well as a list of potential continuing moves to consider (called the *policy* for that position). Traditional chess engines have a very-finely-crafted-by-humans win valuation and policy generation system; unlike traditional engines, Leela uses its neural network trained without human knowledge for both win valuation and policy generation. Then, by some means or another, the engines expand the tree to get a better understanding of the root node, the current on-the-board position.
