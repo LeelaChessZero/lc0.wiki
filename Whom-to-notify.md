@@ -1,6 +1,8 @@
 Here is the list of people to ping in case something is broken.
 Recommended way to contact is our [Discord server](https://discord.gg/pKujYxD).
 
+In the list below nicks in Discord server are listed. Also in the very end of the page, there is a table which maps discord nick to github nick.
+
 # Whom to ping
 
 ## Engine
