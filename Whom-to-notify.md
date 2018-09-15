@@ -1,5 +1,5 @@
 Here is the list of people to ping in case something is broken.
-Recommended way to contact is our (Discord server)[https://discord.gg/pKujYxD].
+Recommended way to contact is our [Discord server](https://discord.gg/pKujYxD).
 
 # Whom to ping
 
