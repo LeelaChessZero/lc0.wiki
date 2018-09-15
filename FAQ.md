@@ -92,15 +92,18 @@ This is the same search specified by the AGZ paper, [PUCT](http://citeseerx.ist.
 * _FC Layer_: Fully Connected layer. Unlike filters which only look at a 3x3 area of the board, the FC layer looks at the entire board at once. This is used in the policy and value heads.
 * _Filters_: A 3x3xN pattern. The N means it is looking at several input features. A "20x256" network has 256 3x3x256 filters in each layer (input layer is slightly different).
 * _Learning Rate_: How fast the neural net weights are adjusted. Too high and you don't learn anything, or worse. Too low and your progress is too slow.
+* _MSE loss_: Mean Squared Error of the value (_V_) NN output.  One of the terms the NN training process tries to minimize. The NN improves in a feedback loop by trying to predict who wins each self-play game. The mean squared error of the predictions is the "loss". See also _policy loss_ and _reg term_.
 * _NNCache_: Stores NN evaluations, which can be reused if the same positions is reached by transposition.
 * _Nodes_: A potential game position in the tree of future gameplay. The root node of the tree is the current position.
 * _NPS_: Nodes per second, including _NNCache_ hits and _terminal node_ hits, but excluding nodes carried over from tree reuse. In other words, total playouts generated per second.
 * _Overfitting_: If the network trains on the same positions too much or with too high _learning rate_, it may memorize those positions and not generalize well to other similar positions.
 * _P_: Neural network's raw policy output (probability this is the best move)
 * _Playouts_: As defined by the Monte Carlo Tree Search, starting from the root node: 1) pick a move to explore according to the _policy_ and _confidence_ of the choices (PUCT selection algorithm); 2) travel to the resulting game position node; 3) if this child node is already explored at least once, repeat steps 1) and 2), otherwise; 4) evaluate this node via the neural network, creating value and policy estimates for this position, and use this new value estimate to update all parent nodes' values. After 4), the playout is complete.
+* _Policy loss_: One of the terms the NN training process tries to minimize. The NN improves in a feedback loop by trying to predict what the self-play games say the policy should be. The amount the NN differs from the self-play game outputs is the "loss". See also _mse loss_ and _reg term_.
 * _PV_: Principal Variation. The moves that would be taken if we on each level chose the node that has most visits (i.e. most playout traversals). 
 * _Visits_: Total number of playouts that have traversed this node. This is equal to the total size of the tree below this node (unless playouts have hit a terminal node, in which case visits = nodes + playouts_that_hit_terminal_node).
 * _Q_: Average expected value of all playouts for this move, a value ranging from -1 to 1. See also _V_.
+* _Reg term_: The L2-norm (roughly the size weights). The feedback training of the NN tries to minimize this along with _policy loss_ and _mse loss_. This term tries to improve the generalization of the NN, and prevent _overfiting_.
 * _Residual Block_: A residual block is a popular NN architecture that combines two CNN layers with a skip connection. A "20x256" network has 20 residual blocks. (Note that this is slightly different from the Deepmind paper where a "20x256" network has 19 residual blocks).
 * _Sampling Ratio_: How many times each position from self-play games is used for training. Too high and your net may _overfit_. Too low and your progress is too slow.
 * _Score cp_: Traditional centipawn value where 100 is a one pawn advantage. See [[FAQ#how-does-leela-chess-zero-calculate-the-cp-eval]].
