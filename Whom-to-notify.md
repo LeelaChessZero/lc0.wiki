@@ -95,7 +95,7 @@ Here is a table mapping Discord and GitHub handles.
 
 |Discord | GitHub |
 |--------|------- |
-|Gary|glinscot|
+|Gary|glinscott|
 |crem|mooskagh|
 |Error323|Error323|
 |ankan|ankan-ban| 
