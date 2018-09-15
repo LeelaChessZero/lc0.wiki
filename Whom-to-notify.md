@@ -71,6 +71,10 @@ Organization owners: **Gary**, **Error323**, **Tilps**, **crem**, **Dubslow**, *
 Discord server owner is **Uriopass**. Admins are **Gary**, **crem** and **Error323**.
 There are also moderators, listed in red color.
 
+### Discord bot
+
+**Chad** admins our discord bot.
+
 ## Contacts for competitions
 
 ### TCEC
