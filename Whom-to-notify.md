@@ -9,7 +9,7 @@ Recommended way to contact is our [Discord server](https://discord.gg/pKujYxD).
 * Building lc0 (including appveyor builds): **borg**
 * MacOS builds: **???***
 * CuDNN backend: **ankan**
-* Blas backend, opencl backend: **francis**
+* Blas backend, opencl backend: **francois**
 * Release coordination: **crem**
 
 ## Web server (test)
