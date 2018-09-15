@@ -51,13 +51,23 @@ Ping **crem**, **Tilps**, **Error323**, **ghotrix** or **Gary**.
 * Aloril's spreadsheet -- **Aloril**
 * MTGOStark's spreadsheet -- **MTGOStark**
 
+## Blog
+
+* Author: **Occyroexanthub**
+* Admins (and less active authors): **crem** and **Error323**.
+
+## Forum (Google groups)
+
+Admins: **Gary**, **crem**, **Chad**.
+
 ## GitHub
 
 Organization owners: **Gary**, **Error323**, **Tilps**, **crem**, **Dubslow**, **KillerDucky**.
 
 ## Discord
 
-Discord server owner is **Uriopass**. Admins are **Gary**, **crem** and **Error323** 
+Discord server owner is **Uriopass**. Admins are **Gary**, **crem** and **Error323**.
+There are also moderators, listed in red color.
 
 ## Contacts for competitions
 
