@@ -85,6 +85,26 @@ Arch Linux: **ghotrix**
 
 Here is approximate timezones of people:
 
-* **Europe** -- Error323, crem, ghotrix, nousian
+* **Europe** -- Error323, crem, ghotrix, nousian, borg
 * **US** -- Gary, Dubslow, KillerDucky
 * **Australia** -- Tilps
+
+# Discord and GitHub handles
+
+Here is a table mapping Discord and GitHub handles.
+
+|Discord | GitHub |
+|--------|------- |
+|Gary|glinscot|
+|crem|mooskagh|
+|Error323|Error323|
+|ankan|ankan-ban| 
+|ghotrix|Ghotrix|
+|Dubslow|dubslow|
+|KillerDucky|killerducky|
+|Tilps|Tilps|
+|nousian||
+|borg|borg323|
+|francois|frpays|
+|Aloril|Aloril|
+
