@@ -123,4 +123,5 @@ Here is a table mapping Discord and GitHub handles.
 |borg|borg323|
 |francois|frpays|
 |Aloril|Aloril|
+|Chad|cn4750|
 
