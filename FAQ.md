@@ -141,7 +141,7 @@ info string e2e4  (322 ) N:     128 (+63) (P: 10.01%) (Q:  0.05778) (U: 0.05111)
 
 
 ## How does Lc0 calculate the cp eval?
-Lc0 uses an average expected score _Q_ in the range [-1,1]. This expected score is converted to a traditional centi-pawn (cp) eval. Release v0.7 uses the formula: [`cp = 290.680623072 * tan(1.548090806 * _Q_)`]. 
+Lc0 uses an average expected score _Q_ in the range [-1,1]. This expected score is converted to a traditional centi-pawn (cp) eval using this formula: `cp = 290.680623072 * tan(1.548090806 * _Q_)`. 
 
 | Q [-1, 1] | (Q+1)/2 |cp|
 | - | - | - |
