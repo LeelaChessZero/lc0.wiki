@@ -1,3 +1,7 @@
+This page is no longer maintained. For new status:
+* See our [blog](https://blog.lczero.org)
+* [Discord chat](https://discord.gg/pKujYxD) #announcements and #dev-log have the most detailed updates. 
+
 * The summary below mostly covers the main training pipeline. We are also preparing a [[transition|lc0 transition]] to a completely rewritten engine (lc0.exe). The main reason is for speed, up to 10X faster for Nvidia GPUs. 
 * For details of future plans, see our [projects](https://github.com/orgs/LeelaChessZero/projects/1) page.
 * For more detailed status updates, see our [Discord chat](https://discord.gg/pKujYxD) #annoucements and #dev-log.
