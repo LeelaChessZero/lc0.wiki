@@ -139,6 +139,14 @@ info string e2e4  (322 ) N:     128 (+63) (P: 10.01%) (Q:  0.05778) (U: 0.05111)
 ```
 (Note the list is in reverse visits order since Arena GUI flips it again.)
 
+## Command line flags and UCI options
+
+Most options have both a command line flag and a UCI option. In the list below both are listed.
+Most of the options should be left default. Here are some common ones you might change:
+
+--weights, --threads, --backend, --backend-opts, --verbose-move-stats
+
+TBD: If you have multiple GPUs, you can use these with e.g. `--backend=?? --backend-opts=??`
 
 ## How does Lc0 calculate the cp eval?
 Lc0 uses an average expected score _Q_ in the range [-1,1]. This expected score is converted to a traditional centi-pawn (cp) eval using this formula: `cp = 290.680623072 * tan(1.548090806 * _Q_)`. 
