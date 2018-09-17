@@ -1,6 +1,11 @@
-We are [transitioning](https://github.com/LeelaChessZero/lc0/wiki/lc0-transition) to a completely rewritten engine (lc0.exe), from the original (lczero.exe). The main reason is for speed, up to 10X faster for Nvidia GPUs. This page is under construction for instructions on how to install and use the new engine.
+Lc0 has three main parts: 
+* network (e.g. weights_run1_20703.pb.gz): Tunes the Neural Net's evaluation function.
+* engine (lc0.exe): Does the tree search and calls the NN to get evaluations. 
+* client (client.exe): Gets the latest network from the server, generates self-play games, and uploads the training data to the server.
 
-* To use the engine, first download as below in [Downloading the client and engine](#downloading-the-client-and-engine), then see [[Running Leela Chess Zero in a Chess GUI (lc0)]].
+If you want to help the project by donating your GPU time, you need all three of these, and you should run client.exe. The client will automatically run lc0.exe, and ask the server what to do. If this doesn't work right away try debugging by running lc0.exe from the command line and typing `go nodes 100`.
+
+If you want to use Lc0 to play or analyze games, you don't need client.exe, just lc0.exe and a strong network file.
 
 ## Downloading the client and engine
 
