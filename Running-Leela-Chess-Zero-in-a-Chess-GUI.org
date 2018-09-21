@@ -1,44 +1,18 @@
+* Warning
+
+This page was orignally written for the =lczero= engine. The current engine is =lc0= which has some differences. While most of the instructions still apply, there are some differences. In particular, several command line parameters have changed. Not everything has been corrected, so verify that the examples specified still work. In particular the =-noponder= and =-uci= options do not work, while =lc0= accepts long options prefixed with =--= and only short (single letter) options prefixed with =-=.
+
 * Introduction
 
-Leela Chess Zero (LCZero) utilizes the UCI (Universal Chess Interface) protocol, and hence can be run in any Chess GUI that supports that protocol. Engine-specific settings have to be provided via the command line, since the facility to do so via the GUI isn't available yet.
+Leela Chess Zero (LCZero) utilizes the UCI (Universal Chess Interface) protocol, and hence can be run in any Chess GUI that supports that protocol. 
 
-Currently, the engine supports the following command line parameters:
+Windows users can download everything needed to run the engine from the [[https://github.com/LeelaChessZero/lc0/releases][releases]] page. The following versions are available
 
-|-h [ --help ]|Show command line options.|
-|-t [ --threads ] arg|Number of threads to use, default = 2.|
-|-p [ --playouts ] arg|Weaken engine by limiting the number of playouts.|
-|-v [ --visits ] arg|Weaken engine by limiting the number of visits.|
-|-n [ --noise ]|Before search begins, add Dirichlet noise to the root node policy's move probabilities.|
-|-m [--randomize]|After search is complete, select from the moves in proportion to their relative values (rather than 'best only').|
-|-d [--tempdecay] arg|After search is complete, sometimes pick weaker moves for variety. Larger tempdecay values will do this less often, and the effect is reduced for moves later in the game. '0' is equivalent to --randomize and results in more random moves. This is used by self-play games to explore new moves. '10' is a reasonable value, and is used by test matches on the server for variety.|
-|-s [ --seed ] arg|Random number generation seed.|
-|-w [ --weights ] arg|File with network weights.|
-|-l [ --logfile ] arg|File to log input/output to.|
-|-q [ --quiet ]|Disable all diagnostic output.|
-|--uci|Don't initialize the engine until "isready" command is sent. Use this if your GUI is freezing on startup.|
-|--start arg|Start command {train, bench}.|
-|--supervise arg|Dump supervised learning data from the pgn.|
-|--gpu arg|ID of the OpenCL device(s) to use (disables autodetection).|
-|--full-tuner|Try harder to find an optimal OpenCL tuning.|
-|--tune-only|Tune OpenCL only and then exit.|
-|--puct arg||
-|--fpu_reduction arg||
-|--softmax_temp arg||
+ * lc0-windows-cuda.zip for PCs with recent NVIDIA GPUs,
+ * lc0-windows-opencl.zip for AMD and older NVIDIA GPUs, 
+ * lc0-windows-blas.zip for PCs without a dedicated GPU.
 
-To run the engine in a Windows-based Chess GUI, the following files are required:
-- lczero.exe*
-- libopenblas.dll*
-- libgcc_s_seh-1.dll (new with v0.6)*
-- libgfortran-3.dll (new with v0.6)*
-- libquadmath-0.dll (new with v0.6)*
-- libwinpthread-1.dll (new with v0.6)*
-- OpenCL.dll**
-- leelaz_opencl_tuning (This file contains tuning parameters calculated for your GPU, and is created automatically on the first run of the training. It can also be created by manually running lczero.exe --tune-only or --full-tuner from the command line, see above. Please note that the initial creation of the file can take several minutes, because the tuning probes your hardware which takes time. Also note that this file is not required if you run the CPU-only version of LCZero.)
-- The network file you want the engine to use* (Can be downloaded from [[http://lczero.org/networks][here]], has to be unpacked in order to be used; if taken from an existing local LCZero training instance, unpacking is not necessary, because the client already took care of that.)
-
-*These files can either be downloaded from this site, or be taken from an existing local LCZero instance used to run the network training.
-
-**This file might already exist on your machine (for example in %WINDIR%\SysWOW64), it's being included in the package just in case it does not.
+Linux and Mac users have to compile from source following the instructions in [[https://github.com/LeelaChessZero/lc0][the project page.]]
 
 Note: If a file path that's being fed to the engine contains spaces, you have to quote it.
 Example:
