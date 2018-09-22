@@ -30,6 +30,38 @@ COPY settings.json /lczero/settings.json
 RUN service supervisor start
 ```
 
+If you have multiple GPUs, then this will be useful: createSuper.py:
+```
+#!/usr/bin/env python3
+
+import sys
+from subprocess import Popen, PIPE
+
+process = Popen(["/usr/bin/nvidia-smi", "--list-gpus"], stdout=PIPE)
+(output, err) = process.communicate()
+exit_code = process.wait()
+
+number_gpus = len(output.split(b"\n")) -1
+
+for gpu in range(0, number_gpus):
+    print("""[program:lczero{gpu}]
+process_name=%(program_name)s_%(process_num)02d
+directory=/lczero
+command=/usr/bin/nice /lczero/client_linux --backend-opts="cudnn(gpu={gpu})"
+user=root
+redirect_stderr=true
+stdout_logfile=/lczero/log.log
+stdout_logfile_maxbytes=100MB
+numprocs=1
+autostart=true
+autorestart=true""".format(gpu=gpu))
+```
+which you can run:
+```
+python3 createSuper.py > supervisord.conf
+```
+
+If you have just one GPU, this will suffice:
 supervisord.conf:
 ```
 [program:lczero]
@@ -49,6 +81,7 @@ Then settings.json, replacing username and password as appropriate:
 ```
 {"User":"username","Pass":"password"}
 ```
+
 Build the container:
 `sudo docker build . -t leela`
 
