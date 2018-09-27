@@ -13,7 +13,7 @@ Once you've created an account, navigate to [Google Cloud Compute](https://conso
 Here you should have the option to create a VM instance. Click **Create**.
 On the **Create an instance** page you have many options. You can ignore most of these for now. Here are the ones you need to modify:
 * **Machine type**:
-    Here you can select your memory and number of CPUs. For efficiency, I recommend running a [GPU on your cloud instance](https://cloud.google.com/gpu/), you must first [request a quota upgrade](https://cloud.google.com/compute/quotas#requesting_additional_quota), since by default your free trial GPU quota is 0.  Once the admins grant you additional GPUs, select a [zone that contains GPUs](https://cloud.google.com/compute/docs/gpus/) and then follow the instructions to [add GPUs](https://cloud.google.com/compute/docs/gpus/add-gpus). To reduce the cost of the GPU, select a [pre-emptable instance](https://cloud.google.com/compute/docs/instances/create-start-preemptible-instance). For example, [selecting a Tesla K80 GPU costs only $0.22/hour](https://cloud.google.com/compute/pricing#gpus)
+    Here you can select your memory and number of CPUs. For efficiency, I recommend running a [GPU on your cloud instance](https://cloud.google.com/gpu/), you must first [request a quota upgrade](https://cloud.google.com/compute/quotas#requesting_additional_quota), since by default your free trial GPU quota is 0.  Once the admins grant you additional GPUs, select a [zone that contains GPUs](https://cloud.google.com/compute/docs/gpus/) and then follow the instructions to [add GPUs](https://cloud.google.com/compute/docs/gpus/add-gpus). To reduce the cost of the GPU, select a [pre-emptable instance](https://cloud.google.com/compute/docs/instances/create-start-preemptible-instance). For example, [selecting a Tesla K80 GPU costs only $0.22/hour, and a Tesla V100 costs $0.74/hour](https://cloud.google.com/compute/pricing#gpus)
 
 Note that you get $300 in credit free for the period of the free trial. With these settings, your virtual machine will cost about $150 per month ($165/month with 1 CPU and 1 GPU),  meaning the free trial will help you train Leela for about two whole months!
 
@@ -63,7 +63,11 @@ sudo curl -s -L https://github.com/LeelaChessZero/lczero-client/releases/latest 
 echo "Running Leela Chess Zero"
 ./client_linux -backend-opts="cudnn(minibatch-size=512)" --user googlecloud --password googlecloud --use-test-server
 ``` 
+Using a Tesla K80, this will get you about 1000 games/day. If you want to spring for a Tesla V100, which will get you about 15,000 games/day, then use this command instead:
 
+```
+./client_linux -backend-opts="x(backend=cudnn-fp16,gpu=0)" --user googlecloud --password googlecloud --use-test-server
+```
 Also you may want to change the "googlecloud" username and password to your own username and password so you can see how many games you are contributing.
 
 And that's most of the hard work done. Now grab yourself a drink while the VM boots up and the startup script runs (which should take around 3-5 minutes).
