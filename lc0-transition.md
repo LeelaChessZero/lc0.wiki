@@ -2,13 +2,13 @@ This page explains the transition, which happened in May/June 2018, from the ori
 The main reason was speed, as lc0.exe is up to 10X faster for Nvidia GPUs.
 
 ## Main server vs test server
-* For some time, two servers run in parallel to generate games for training
-** The "main server" (http://lczero.org) used the old lczero.exe client 
-** The "test server" (http://testserver.lczero.org) used the new lc0.exe client.   
-* Two separate training pipelines ran on the servers
-** The original "main" with net numbering of the type ID527 
-** A new bootstrapped "test" with net numbering of the type 10250, a bugfix for 50 move rule and frequent restarts
-* The test pipeline  as well as some other issues.
+For some time, two servers run in parallel to generate games for training
+* The "main server" (http://lczero.org) used the old lczero.exe client 
+* The "test server" (http://testserver.lczero.org) used the new lc0.exe client.   
+
+Two separate training pipelines ran on the servers
+* The original "main" with net numbering of the type ID527 
+* A new bootstrapped "test" with net numbering of the type 10250, a bugfix for 50 move rule and frequent restarts
 
 ## Closure of old "main" pipeline and of the lczero branch
 
