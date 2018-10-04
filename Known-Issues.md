@@ -4,4 +4,5 @@ Some of them have already been solved and are listed for "historical documentati
 * [[Large Elo fluctuations starting from ID253]]  
   Appearing in "old main" training run. Related to oversampling and solved.
 * [[Missing Shallow Tactics]]
-* [[Dubslow's analysis of Test 10 problems]]
+* [[Dubslow's analysis of Test 10 problems]]  
+  Analysis of "spikes" appearing in the monitored scalars in training run 10.
