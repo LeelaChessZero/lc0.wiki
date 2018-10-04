@@ -3,10 +3,10 @@ Welcome to the Leela Chess Zero wiki!
 * [[FAQ]]
 * Links
   * [[Getting-Started]] - Download and run Leela Chess Zero if you want to contribute or play games.
+  * [[Run LC0 Client on Google Cloud|Google-Cloud-guide-(lc0)]] - To contribute to the project through free google credits
   * [See recent test match games](http://lczero.org/matches) - Click on the first row, first column, then pick a game. These games are played between recent versions of the engine to measure progress. They are blitz games played with 800 playouts (around 1 second) per move.
   * [See recent self-play training games](http://lczero.org) - Scroll to "Active Users", pick someone, then pick a game. These games are how Leela Chess Zero trains herself. They are played with extra randomness turned on so it can discover new good (and bad) moves. This means the quality of these games is lower than the match games.
   * [[Running Leela Chess Zero in a Chess GUI]]
-  * [[Run Leela Chess Zero Client on Google Cloud|Google-Cloud-guide-(lc0)]]
   * [[Run Leela Chess Zero client on a Tesla K80 GPU for free (Google Colaboratory)|Run-Leela-Chess-Zero-client-on-a-Tesla-K80-GPU-for-free-(Google-Colaboratory)]]  
   * [[Running Leela Chess Zero on Intel CPUs (Haswell or later)]]
   * [[Running Leela Chess Zero on NVIDIA GPUs in a container under nvidia-docker|Running-lczero-with-cuda-and-cudnn-under-nvidia-docker2]]
