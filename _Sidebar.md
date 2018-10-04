@@ -1,37 +1,37 @@
-# Home
-# Getting Started
-# FAQ
-# Benchmarks
+# [[Home]]
+# [[Getting-Started]]
+# [[FAQ]]
+# [[Benchmarks]]
 
 # Issues
-## Large Elo fluctuations starting from ID253
-## Missing Shallow Tactics
-## Dubslow's analysis of Test 10 problems
+## [[Large Elo fluctuations starting from ID253]]
+## [[Missing Shallow Tactics]]
+## [[Dubslow's analysis of Test 10 problems]]
 
 # Instructions
-## Google Cloud guide (lc0)
-## Run Leela Chess Zero client on a Tesla K80 GPU for free (Google Colaboratory)
-## Running lczero with cuda and cudnn under nvidia docker2
-## Running Leela Chess Zero as a Lichess Bot
-## Running Leela Chess Zero in a Chess GUI
-## Running Leela Chess Zero in a Chess GUI (lc0)
-## Running Leela Chess Zero on Intel CPUs (Haswell or later)
-## Ubuntu 16.04 LC0 Instructions
-## Ubuntu 16.04 MKL Instructions
-## Script for testing new nets versus old nets on Google Colab
-## Leela Self play in Docker
+## [[Google Cloud guide (lc0)]]
+## [[Run Leela Chess Zero client on a Tesla K80 GPU for free (Google Colaboratory)]]
+## [[Running lczero with cuda and cudnn under nvidia docker2]]
+## [[Running Leela Chess Zero as a Lichess Bot]]
+## [[Running Leela Chess Zero in a Chess GUI]]
+## [[Running Leela Chess Zero in a Chess GUI (lc0)]]
+## [[Running Leela Chess Zero on Intel CPUs (Haswell or later)]]
+## [[Ubuntu 16.04 LC0 Instructions]]
+## [[Ubuntu 16.04 MKL Instructions]]
+## [[Script for testing new nets versus old nets on Google Colab]]
+## [[Leela Self play in Docker]]
 
-# Debug and test procedures
-## CLOP tuning
-## Neural Net Training
+# [[Debug and test procedures]]
+## [[CLOP tuning]]
+## [[Neural Net Training]]
 
-# Project History
-## Why Zero
-## lc0 transition
-## Test runs
+# [[Project History]]
+## [[Why Zero]]
+## [[lc0 transition]]
+## [[Test runs]]
 
-# TCEC
-## TCEC S13 Issues
+# [[TCEC]]
+## [[TCEC S13 Issues]]
 
-# Third Party Nets
-# Whom to notify
+# [[Third Party Nets]]
+# [[Whom to notify]]
