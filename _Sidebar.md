@@ -3,10 +3,7 @@
 # [[FAQ]]
 # [[Benchmarks]]
 
-# Issues
-## [[Large Elo fluctuations starting from ID253]]
-## [[Missing Shallow Tactics]]
-## [[Dubslow's analysis of Test 10 problems]]
+# [[Known Issues]]
 
 # Instructions
 ## [[Google Cloud guide (lc0)]]
