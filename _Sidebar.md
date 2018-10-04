@@ -28,7 +28,7 @@
 # [[Project History]]
 ## [[Why Zero]]
 ## [[lc0 transition]]
-## [[Test runs]]
+## [[Training runs]]
 
 # [[TCEC]]
 ## [[TCEC S13 Issues]]
