@@ -1,4 +1,5 @@
-(A rough draft explaining how the search works and why it misses shallow tactics)
+Leela Chess is known to miss relatively shallow tactics in relation to the high level of play.
+The below is a rough draft explaining how the search works and why it misses shallow tactics.
 
 ![](https://lh3.googleusercontent.com/-jjabwY3TuPQ/Wut0w08U77I/AAAAAAAAFfQ/LVkypb1wAg8jh2TtKhhHpABoTh0sAZliACLcBGAs/s1600/screenshot_20180503_224158.jpg)
 
