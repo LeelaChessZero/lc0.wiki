@@ -171,7 +171,7 @@ Lc0 uses an average expected score _Q_ in the range [-1,1]. This expected score 
 
 The self-play games your client creates are used by the central server to improve the neural net. See [[Neural Net Training]] for more details.
 
-# Is there somewhere I can see a summary of Test runs?
+# Is there somewhere I can see a summary of Training runs?
 
-[Sure!](https://github.com/LeelaChessZero/lc0/wiki/Test-runs)
+[Sure!](https://github.com/LeelaChessZero/lc0/wiki/Training-runs)
 
