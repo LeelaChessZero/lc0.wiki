@@ -1,10 +1,12 @@
-Zero means no human knowledge added. No one has ever taught Leela Chess Zero even it's good to have more pieces instead of less.
+"Zero" means that no human knowledge have been added, with the exception of the rules of the game (piece movement and victory condition).
+Even very simple strategic concepts (e.g. it's good to have more pieces instead of less) were not taught to Leela Chess Zero.
 
-There are two schools of thought on that.
+There are two schools of thought on this.
+* One embraces "zero" as philosophy for its possibility and style (e.g. easy application to other domains)
+* Another sees "zero" as a way to maximize the strength of the final trained net.
 
-One for its possibility and style.
-Two for its maximum strength.
+The "strength" rationale behind the choice of "zero" is to avoid human bias.
+Anything Leela learns from humans (heuristics, evaluation function, etc.) could be wrong and reduce the maximum achievable strength.  
 
-Anything it learns from humans could be wrong, since even SF makes mistakes. It wouldn't work to try various strategies against SF or a patzer, because trying two strategies would either both win or both lose, and you wouldn't know which was better.
-
-Only self play lets it gradually find a path to perfect chess, assuming there is a gradual path. But Google's DeepMind shows there is a path to at least very very good chess.
+Even training against other engines is "not zero", since even SF makes mistakes. 
+Only self play lets it gradually find a path to perfect chess, assuming there is such a path. Google's DeepMind shows there is at least a path to very very good chess.
