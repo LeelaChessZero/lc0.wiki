@@ -27,6 +27,18 @@ Many people are keeping their own rating lists, here are some examples:
 * [LCZ vs SF Time Handicap](https://docs.google.com/spreadsheets/d/1zcXqNzLNBT8RjTHO_AppL6WN0j8TGmOIh6osLPmaB6E)
 * [Reinfeld's Win at Chess](https://docs.google.com/spreadsheets/d/1CZTRoxn3kEpXzOvj12wvWoJFz4SIbfCcuqcAJlLuRiM/edit#gid=1971603993)
 
+## Which is the best net ?
+
+There is no consensus on the "best" net, due to many reason:
+* "Strongest net" is not uniquely defined. 
+One net could be better at short time control and another at long time controls. One could be better at drawing against Stockfish but have too many draws against lower rated engines, while another may trash lower rated engines and be trashed by Stockfish. One could be worse against other engine, but beat every other net in head to head.
+* "Self-Elo" is not a true indicator of nets strength, but just a general parameter of the "health" of the training run
+* The Large amount of nets created makes difficult to test everything 
+* Substantial amount of testing is required to assess superiority outside of error bars (small sample size problem)
+* There is no coordinate testing framework. It is considered that resources are better spent on training
+
+Despite all this, some of the best net of each training run have been identified [here](https://github.com/LeelaChessZero/lc0/wiki/Training-runs)
+
 # Can I watch Lc0 play somewhere?
 * Several people run Lc0 on lichess:
   * https://lichess.org/@/LeelaChess/tv
@@ -72,15 +84,3 @@ A nice [[Technical Explanation of Leela Chess Zero]] and glossary of technical t
 The self-play games your client creates are used by the central server to improve the neural net. See [[Neural Net Training]] for more details.
 You can also see a summary of the [[Training runs]]
 
-
-# Which is the best net ?
-
-There is no consensus on the "best" net, due to many reason:
-* "Strongest net" is not uniquely defined. 
-One net could be better at short time control and another at long time controls. One could be better at drawing against Stockfish but have too many draws against lower rated engines, while another may trash lower rated engines and be trashed by Stockfish. One could be worse against other engine, but beat every other net in head to head.
-* "Self-Elo" is not a true indicator of nets strength, but just a general parameter of the "health" of the training run
-* The Large amount of nets created makes difficult to test everything 
-* Substantial amount of testing is required to assess superiority outside of error bars (small sample size problem)
-* There is no coordinate testing framework. It is considered that resources are better spent on training
-
-Despite all this, some of the best net of each training run have been identified [here](https://github.com/LeelaChessZero/lc0/wiki/Training-runs)
