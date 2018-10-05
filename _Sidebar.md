@@ -8,7 +8,6 @@
 # [[Instructions]]
 
 # [[Debug and test procedures]]
-## [[CLOP tuning]]
 ## [[Neural Net Training]]
 
 # [[Project History]]
@@ -17,6 +16,7 @@
 ## [[Training runs]]
 
 # [[TCEC]]
+## [[CLOP tuning]]
 ## [[TCEC S13 Issues]]
 
 # [[Third Party Nets]]
