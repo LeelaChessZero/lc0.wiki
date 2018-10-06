@@ -9,6 +9,8 @@
 
 TCEC "v0.16.1" binary from [appveyor](https://ci.appveyor.com/project/LeelaChessZero/lc0/build/317/job/2jeyneauuvuj0c25/artifacts)
 
+[[TCEC S13 issues]]
+
 # Bonus games 7-10-2018
 * Net IDs: kb3 and id481
 * Hardware: TheAnswer volunteered 2x1080 ti via ssh access.
