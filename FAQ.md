@@ -9,7 +9,15 @@
 * [Discord chat](https://discord.gg/pKujYxD) #announcements and #dev-log have the most detailed updates. 
 * Our github [projects](https://github.com/orgs/LeelaChessZero/projects/1) page shows plans for current and future work.
 
-# Current strength of Lc0
+# How does Leela Chess Zero work ? 
+A nice [[Technical Explanation of Leela Chess Zero]] and glossary of technical terms is available.
+
+# What is Neural Net Training ?
+
+The self-play games your client creates are used by the central server to improve the neural net. See [[Neural Net Training]] for more details.
+You can also see a summary of the [[Training runs]]
+
+# What is the current strength of Lc0 ?
 
 ## The [Elo chart](http://lczero.org) seems inflated.
 1) The chart is not calibrated to CCRL or any other common list. Instead it sets random play = 0 Elo.
@@ -76,11 +84,4 @@ Opponent:        Houdini 6.03
 ```
 Download link:https://lichess.org/BHgy4azy
 
-# How does Leela Chess Zero work ? 
-A nice [[Technical Explanation of Leela Chess Zero]] and glossary of technical terms is available.
-
-# What is Neural Net Training ?
-
-The self-play games your client creates are used by the central server to improve the neural net. See [[Neural Net Training]] for more details.
-You can also see a summary of the [[Training runs]]
 
