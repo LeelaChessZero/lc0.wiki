@@ -1,3 +1,5 @@
+TCEC (Top Chess Engine Championship) is a computer chess tournament organized and maintained by Chessdom at http://tcec.chessdom.com/. This page documents Leela configuration in each of the "seasons" of this tournament.
+
 # Season 13
 * Versions
   * Div4: lc0 "v0.16.1" ([b1301aa9](https://github.com/LeelaChessZero/lc0/commit/b1301aa9a9be0c5f62aac8279ca5fb627c365f6f)) 10161 (1st place, 22.0/28)
