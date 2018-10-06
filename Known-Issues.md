@@ -6,3 +6,4 @@ Some of them have already been solved and are listed for "historical documentati
 * [[Missing Shallow Tactics]]
 * [[Dubslow's analysis of Test 10 problems]]  
   Analysis of "spikes" appearing in the monitored scalars in training run 10.
+* Relatively worse performance in season 13 due to [[TCEC S13 issues]]
