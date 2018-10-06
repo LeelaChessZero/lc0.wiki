@@ -17,7 +17,6 @@
 
 # [[TCEC]]
 ## [[CLOP tuning]]
-## [[TCEC S13 Issues]]
 
 # [[Third Party Nets]]
 # [[Whom to notify]]
