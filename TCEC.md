@@ -4,7 +4,7 @@ TCEC (Top Chess Engine Championship) is a computer chess tournament organized an
 | Division | Executable               | Network     | Placement | Result    |                                                                                                              
 | -------- | --------------------------------------------------------------------------- |-----| ------- | ------ | 
 | Div4     | lc0 "v0.16.1" ([b1301aa9](https://github.com/LeelaChessZero/lc0/commit/b1301aa9a9be0c5f62aac8279ca5fb627c365f6f)) |10161|1st place| 22.0/28|
-| Div3     | lc0 "v0.16.1" ([b1301aa9](https://github.com/LeelaChessZero/lc0/commit/b1301aa9a9be0c5f62aac8279ca5fb627c365f6f)) |10520|         |        |
+| Div3     | lc0 "v0.16.1" ([b1301aa9](https://github.com/LeelaChessZero/lc0/commit/b1301aa9a9be0c5f62aac8279ca5fb627c365f6f)) |10520|3rd place|        |
 
 * Hardware: TCEC GPU server has 2x GTX 1080 ti. Full specs [here](http://www.chessdom.com/tcec-season-13-the-advance-of-the-nns)
 * Command line: `lc0 -w 10161 -t 4 --minibatch-size=512 --backend=multiplexing "--backend-opts=(backend=cudnn,gpu=0),(backend=cudnn,gpu=1)" --nncache=2000000 -l lc0debug.txt`
