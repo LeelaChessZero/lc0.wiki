@@ -1,27 +1,23 @@
 # Getting Started
-
 * To contribute to the project, see [[Getting Started]] and follow the instructions for running self-play training games.
 * To just run the engine locally, see [[Getting Started]] and follow the instructions for running the engine. See also [[Running Leela Chess Zero in a Chess GUI]] for instruction on various popular GUIs.
-
-# How can I follow project status and plans?
-
-* See our [blog](https://blog.lczero.org)
-* [Discord chat](https://discord.gg/pKujYxD) #announcements and #dev-log have the most detailed updates. 
-* Our github [projects](https://github.com/orgs/LeelaChessZero/projects/1) page shows plans for current and future work.
 
 # How does Leela Chess Zero work ? 
 A nice [[Technical Explanation of Leela Chess Zero]] and glossary of technical terms is available.
 
 # What is Neural Net Training ?
-
 The self-play games your client creates are used by the central server to improve the neural net. See [[Neural Net Training]] for more details.
 You can also see a summary of the [[Training runs]]
 
-# What is the current strength of Lc0 ?
+# How can I follow project status and plans?
+* See our [blog](https://blog.lczero.org)
+* [Discord chat](https://discord.gg/pKujYxD) #announcements and #dev-log have the most detailed updates. 
+* Our github [projects](https://github.com/orgs/LeelaChessZero/projects/1) page shows plans for current and future work.
 
+# What is the current strength of Lc0 ?
 ## The [Elo chart](http://lczero.org) seems inflated.
-1) The chart is not calibrated to CCRL or any other common list. Instead it sets 'the first net' to Elo 0.
-2) The different points are calculated from self-play matches. Self-play tends to exaggerate gains in Elo compared to gains when playing other chess engines.
+* The chart is not calibrated to CCRL or any other common list. Instead it sets 'the first net' to Elo 0.
+* The different points are calculated from self-play matches. Self-play tends to exaggerate gains in Elo compared to gains when playing other chess engines.
 
 ## Where can I find Lc0's current Elo?
 Many people are keeping their own rating lists, here are some examples:
@@ -57,7 +53,9 @@ Despite all this, some of the best net of each training run have been identified
   * [Edosan](https://www.twitch.tv/edosani)
   * [Dubslow](https://twitch.tv/dubslow)
   * [potato_chess](https://twitch.tv/potato_chess)
-* [See competition games against other engines](http://tcec.chessdom.com/archive.php) -- LC0 played against other strong engines in TCEC Season 12, Division 4. Future seasons will likely feature Leela again, and can be viewed live at the [TCEC website](http://tcec.chessdom.com/live.php) and on [Twitch](https://www.twitch.tv/tcec_chess_tv).
+* [See competition games against other engines](http://tcec.chessdom.com/archive.php) 
+  * Lc0 played against other strong engines in [[TCEC]] future seasons will likely feature Leela again, and can be viewed live at the [TCEC website](http://tcec.chessdom.com/live.php) and on [Twitch](https://www.twitch.tv/tcec_chess_tv).
+  * Lc0 also played at [[CCCC]] (http://www.chess.com/cccc)
 * [See recent test match games](http://lczero.org/matches) - Click on the first row, first column, then pick a game. These games are played between recent versions of the engine to measure progress. They are blitz games played with 800 playouts (around 1 second) per move.
 * [See recent self-play training games](http://lczero.org/) - Scroll to "Active Users", pick someone, then pick a game. These games are how Lc0 trains herself. They are played with extra randomness turned on so it can discover new good (and bad) moves. This means the quality of these games is lower than the match games.
 
