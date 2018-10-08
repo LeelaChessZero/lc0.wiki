@@ -20,7 +20,7 @@ You can also see a summary of the [[Training runs]]
 # What is the current strength of Lc0 ?
 
 ## The [Elo chart](http://lczero.org) seems inflated.
-1) The chart is not calibrated to CCRL or any other common list. Instead it sets random play = 0 Elo.
+1) The chart is not calibrated to CCRL or any other common list. Instead it sets 'the first net' to Elo 0.
 2) The different points are calculated from self-play matches. Self-play tends to exaggerate gains in Elo compared to gains when playing other chess engines.
 
 ## Where can I find Lc0's current Elo?
