@@ -1,11 +1,15 @@
 Lc0 has three main parts: 
-* network (e.g. weights_run1_20703.pb.gz): Tunes the Neural Net's evaluation function.
-* engine (lc0.exe): Does the tree search and calls the NN to get evaluations. 
-* client (client.exe): Gets the latest network from the server, generates self-play games, and uploads the training data to the server.
+* ENGINE (lc0.exe)
+Does the tree search and calls the NN to get evaluations. 
+* NETWORK (e.g. weights_run1_20703.pb.gz)
+Tunes the Neural Net's evaluation function.
+* CLIENT (client.exe)
+Gets the latest network from the server, generates self-play games, and uploads the training data to the server.
 
-If you want to help the project by donating your GPU time, you need all three of these, and you should run client.exe. The client will automatically run lc0.exe, and ask the server what to do. If this doesn't work right away try debugging by running lc0.exe from the command line and typing `go nodes 100`.
+To **help the project** by donating GPU time, you need all three of these, and you should run **client.exe**. The client will automatically run lc0.exe, and ask the server what to do. 
+If this doesn't work right away try debugging by running lc0.exe from the command line and typing `go nodes 100`.
 
-If you want to use Lc0 to play or analyze games, you don't need client.exe, just lc0.exe and a strong network file.
+To **play or analyze games** with Lc0, you don't need client.exe, just the engine **lc0.exe** and a strong network file.
 
 ## Downloading the client and engine
 
