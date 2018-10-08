@@ -1,4 +1,4 @@
-# Getting Started
+# Where do I start ?
 * To contribute to the project, see [[Getting Started]] and follow the instructions for running self-play training games.
 * To just run the engine locally, see [[Getting Started]] and follow the instructions for running the engine. See also [[Running Leela Chess Zero in a Chess GUI]] for instruction on various popular GUIs.
 
