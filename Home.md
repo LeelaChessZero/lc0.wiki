@@ -4,12 +4,15 @@ Lc0 is a UCI-compliant chess engine designed to play chess via neural network
 # [[FAQ]]
   * Find the answers to [[Frequently Asked Question|FAQ]]
 # Play Chess with LC0
-  * [[Getting-Started]] - Download and run Leela Chess Zero if you want to contribute or play games.
+  * [[Getting-Started]] - Download and run lc0.exe to play/analyze games.
   * [[Running Leela Chess Zero in a Chess GUI]]
 # Contribute
 Use the below resources to contribute to the project through **FREE** google credits
 * ### [[Run LC0 client on Google Cloud|Google-Cloud-guide-(lc0)]]
-* [[Run LC0 client on Google Colab|Run-Leela-Chess-Zero-client-on-a-Tesla-K80-GPU-for-free-(Google-Colaboratory)]] 
+* [[Run LC0 client on Google Colab|Run-Leela-Chess-Zero-client-on-a-Tesla-K80-GPU-for-free-(Google-Colaboratory)]]  
+
+Use the below if you want to contribute with your own hardware
+* [[Getting-Started]] - Download and run client.exe to contribute training games.
 
 # Settings and guides
   * [[Running Leela Chess Zero on Intel CPUs (Haswell or later)]]
