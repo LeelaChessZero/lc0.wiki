@@ -1,3 +1,4 @@
+## Basics
 Lc0 has three main parts: 
 
 | NAME         | FILE     | Function                              | Needed for Contributing | Needed for Playing    |                                                                                                                   
@@ -6,23 +7,31 @@ Lc0 has three main parts:
 |**Network (NN)**|Varies e.g. **weights_run1_20703.pb.gz**| Stores the Neural Net's evaluation function | **YES**   | **YES**|
 |**Client**    | **client.exe**| Gets the latest network from the server, generates self-play games, and uploads the training data to the server | **YES** | **NO**|
 
-To **help the project** by donating GPU time, you need all three of these, and you should run **client.exe**. The client will automatically run lc0.exe, and ask the server what to do. 
-If this doesn't work right away try debugging by running lc0.exe from the command line and typing `go nodes 100`.
+* To **help the project** by donating GPU time, you need all three of these, and you should run **client.exe**. The client will automatically run lc0.exe, and ask the server what to do. 
+If this doesn't work right away try debugging by running lc0.exe  (see Debug section below).
 
-To **play or analyze games** with Lc0, you don't need client.exe, just run the engine **lc0.exe** with a strong network file.
+* To **play or analyze games** with Lc0, you don't need client.exe, just run the engine **lc0.exe** with a strong network file.
 
-## Downloading the client and engine
-
-* Client can be downloaded from https://github.com/LeelaChessZero/lczero-client/releases
-* For engine - Mac/Linux must compile (instructions TODO -- the README.md in github might be enough?).
-* For engine Windows users can download the latest lc0 engine from https://github.com/LeelaChessZero/lc0/releases
-  * Nvidia GPU with cuda required: lc0-windows-cuda-zip 
+## Downloading
+### Client 
+Can be downloaded from https://github.com/LeelaChessZero/lczero-client/releases
+* **Windows** --> client.exe
+* **Linux**   --> client_linux
+* **Mac**     --> client_mac
+### Engine 
+* **Mac/Linux**  -->   must be compiled by user (refer to the [[README.md|https://github.com/LeelaChessZero/lc0]] in github )
+* **Windows**    -->   download the latest from https://github.com/LeelaChessZero/lc0/releases
+  * CPU only   : lc0-windows-blas.zip
+  * Nvidia GPU : lc0-windows-cuda-zip 
+  * Very recent Nvidia GPU (e.g. 2080Ti) : lc0-windows-cuda10.0-cudnn7.3-for-2080.zip
   * Other GPU cases: lc0-windows-opencl.zip
-  * CPU: lc0-windows-blas.zip
-  * [[Changelog|https://github.com/LeelaChessZero/lc0/blob/master/changelog.txt]]
-* Download the latest network from http://lczero.org/networks
+* [[Changelog|https://github.com/LeelaChessZero/lc0/blob/master/changelog.txt]] between different versions
+### Network
+Download the latest network from http://lczero.org/networks
   * e.g. weights_476.txt.gz
   * Place in the same directory with lc0.exe
+
+## Debug
 * For easier debug, verify install by running from command line (cmd.exe)
   * cd to directory with lc0.exe
   * run `lc0.exe --debuglog=log.txt`
