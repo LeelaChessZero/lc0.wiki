@@ -34,20 +34,12 @@ Initially new networks generated based on fixed timing rather than on games
 |Total position trained         |2,867,200,000|2,867,200,000|           |                     |              |
 |**Sampling ratio**             |**0.69**     |**0.48**     | **14.22** | **3.55**            |   **0.47**   |
 				
-						
-			
-												
-	New main pipeline	Test pipeline		Test 2018-07-20 ? Not sure about what the current values are	
+																
+                        New main pipeline	Test pipeline		Test 2018-07-20	
 games per new network	40,000	40,000		70,000	
 positions per game	135	135		82	
-positions per new network	5,400,000	5,400,000		5,740,000	
-					
+positions per new network	5,400,000	5,400,000		5,740,000				
 batch size	256	2,048		2,048	
 steps per training session	10,000	2,500		2,500	
-positions per training session	2,560,000	5,120,000		5,120,000	
-					
+positions per training session	2,560,000	5,120,000		5,120,000					
 sampling ratio	0.47	0.95		0.89		
-				
-	
-
-
