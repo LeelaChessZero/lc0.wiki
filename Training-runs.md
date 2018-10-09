@@ -15,31 +15,22 @@ Use best guess for games length and assuming resign cuts game length by 30%
 * Old Main  
 Initially new networks generated based on fixed timing rather than on games
 
-| Item                          |A0 with resign| A0 without resign| Main up to ID xxx   | Main From ID xxx      | Main From ID yyyy |
-|-------------------------------|-------------|-------------|----------------|---------------------|--------------|
-|Positions per training game    |           95|        135  |        135|        135|        135   |
-|New networks   per day         |-------------|             |          6|          6          |              |
-|Training Games per day         |-------------|             |    160,000|    160,000          |              |
-|Training Games per network     |-------------|             |     26,700|     26,700          |     40,000   |
-|Total training games           | 44,000,000  | 44,000,000  |           |          	       |              |
-|Positions generated per day    |-------------|-------------| 21,600,000| 21,600,000          |              |
-|Positions generated per network|-------------|-------------|  3,600,000|  3,600,000          |  5,400,000   |	
-|Total positions generated      |4,158,000,000|5,940,000,000|           |                     |              |
-|Batch size                     |        4,096|        4,096|      1,024|       256           |        256   |
-|Training steps per day         |-------------|-------------|    300,000|   300,000           |              |
-|Training steps per network     |-------------|-------------|     50,000|    50,000           |     10,000   |
-|Total training steps           |      700,000|      700,000|           |                     |              |
-|Positions trained per day      |-------------|-------------|307,200,000| 76,800,000          |              |
-|Positions trained per network  |-------------|-------------| 51,200,000| 12,800,000          |   2,560,000  |
-|Total position trained         |2,867,200,000|2,867,200,000|           |                     |              |
-|**Sampling ratio**             |**0.69**     |**0.48**     | **14.22** | **3.55**            |   **0.47**   |
+| Item |A0 with resign| A0 without resign| Main up to ID xxx| Main from ID xxx| Main From ID yyyy | Test 10 | Test 20|
+|-------------------------------|-------------|-------------|-----------|-----------|-----------|-----------|-----------|
+|Positions per training game    |           95|        135  |        135|        135|        135|-----------|-----------|
+|New networks   per day         |-------------|             |          6|          6|           |
+|Training Games per day         |-------------|             |    160,000|    160,000|           |
+|Training Games per network     |-------------|             |     26,700|     26,700|     40,000|
+|Total training games           | 44,000,000  | 44,000,000  |           |           |           |
+|Positions generated per day    |-------------|-------------| 21,600,000| 21,600,000|           |
+|Positions generated per network|-------------|-------------|  3,600,000|  3,600,000|  5,400,000|	
+|Total positions generated      |4,158,000,000|5,940,000,000|           |           |           |
+|Batch size                     |        4,096|        4,096|      1,024|       256 |        256|
+|Training steps per day         |-------------|-------------|    300,000|   300,000 |           |
+|Training steps per network     |-------------|-------------|     50,000|    50,000 |     10,000|
+|Total training steps           |      700,000|      700,000|           |           |           |
+|Positions trained per day      |-------------|-------------|307,200,000| 76,800,000|           |
+|Positions trained per network  |-------------|-------------| 51,200,000| 12,800,000|  2,560,000|
+|Total position trained         |2,867,200,000|2,867,200,000|           |           |           |
+|**Sampling ratio**             |**0.69**     |**0.48**     | **14.22** | **3.55**  |   **0.47**| **0.95** | **0.89**|
 				
-																
-                        New main pipeline	Test pipeline		Test 2018-07-20	
-games per new network	40,000	40,000		70,000	
-positions per game	135	135		82	
-positions per new network	5,400,000	5,400,000		5,740,000				
-batch size	256	2,048		2,048	
-steps per training session	10,000	2,500		2,500	
-positions per training session	2,560,000	5,120,000		5,120,000					
-sampling ratio	0.47	0.95		0.89		
