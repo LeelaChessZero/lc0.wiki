@@ -28,29 +28,26 @@ Initially new networks generated based on fixed timing rather than on games
 
 | Item                          | up to ID xxx   | From ID xxx         | From ID yyyy |
 |-------------------------------|----------------|---------------------|--------------|
-|Positions per training game    |        135     | 135	               | 95	      |
-|New networks   per day         |          6     |   6                 |              |
-|Training Games per day         |    160,000     |160,000              |              |
-|Training Games per network     |     26,700     |26,700               |              |
+|Positions per training game    |        135     |        135	       |        135   |
+|New networks   per day         |          6     |          6          |              |
+|Training Games per day         |    160,000     |    160,000          |              |
+|Training Games per network     |     26,700     |     26,700          |     40,000   |
 |Total training games           |                |          	       |              |
-|Positions generated per day    | 21,600,000     |          	       |              |
-|Positions generated per network|  3,600,000     |          	       |              |	
+|Positions generated per day    | 21,600,000     | 21,600,000          |              |
+|Positions generated per network|  3,600,000     |  3,600,000          |  5,400,000   |	
 |Total positions generated      |                |                     |              |
-|Batch size                     |      1,024     |    256              |              |
-|Training steps per day         |    300,000     |300,000              |              |
-|Training steps per network     |     50,000     | 50,000              |              |
+|Batch size                     |      1,024     |       256           |        256   |
+|Training steps per day         |    300,000     |   300,000           |              |
+|Training steps per network     |     50,000     |    50,000           |     10,000   |
 |Total training steps           |                |                     |              |
-|Positions trained per day      |307,200,000     | 12,800,000          |              |
-|Positions trained per network  | 51,200,000     |                     |              |
+|Positions trained per day      |307,200,000     | 76,800,000          |              |
+|Positions trained per network  | 51,200,000     | 12,800,000          |   2,560,000  |
 |Total position trained         |                |                     |              |
-|**Sampling ratio**             | **14.22**      | **0**               |              |
+|**Sampling ratio**             | **14.22**      | **3.55**            |   **0.47**   |
 				
 						
 			
-							
-batch size	1,024	Note: batch size changed from 1024 to 256, but we're not sure exactly when.					
-sampling ratio	14.22				
-					
+												
 	New main pipeline	Test pipeline		Test 2018-07-20 ? Not sure about what the current values are	
 games per new network	40,000	40,000		70,000	
 positions per game	135	135		82	
