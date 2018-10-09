@@ -6,10 +6,11 @@
 | test20     | [Training run reset](http://blog.lczero.org/2018/08/training-run-reset.html) | Many changes, see blog.                                                                                                           | Yes              | 
 | test30     | [TB rescoring](http://blog.lczero.org/2018/09/tb-rescoring.html)       | Experiment with network initialization strategy, trying to solve spike issues. Experiment with Tablebase rescoring | Yes              |
 
+# WORK IN PROGRESS
 ## Technical Info and sampling ratio
 Most data from this [sheet](https://docs.google.com/spreadsheets/d/13MTxsCvLBkc7luOKU3iFFP_JcPjcfg4esU_63Ka5tmY/edit?usp=sharing)
 
-* Alpha Zero reference paper
+* Alpha Zero reference paper  
 Use best guess for games length and assuming resign cuts game length by 30%
 
 | Item                    | Without Resign | With resign         | 
@@ -22,23 +23,25 @@ Use best guess for games length and assuming resign cuts game length by 30%
 |Total position trained   | 2,867,200,000  | 2,867,200,000       |
 |**Sampling ratio**       | **0.48**       | **0.69**            |
 
-* Old Main
+* Old Main  
 Initially new networks generated based on fixed timing rather than on games
 
-| Item                       | up to ID xxx   | From ID xxx         | From ID yyyy |
-|----------------------------|----------------|---------------------|--------------|
-|Positions per training game |                | 135	            | 95	   |
-|New networks   per day      |                |                     |              |
-|Training Games per day      |                |                     |              |
-|Training Games per network  |                |                     |              |
-|Total training games        |                |          	    |              |		
-|Total positions generated   |   |        |              ||
-|batch size                  |          |                ||
-|total steps                 |         |             ||
-|total position trained      |   |        ||
-|**Sampling ratio**          | ****       | **0**            ||
-	Original main pipeline				
-games per day	160,000							
+| Item                          | up to ID xxx   | From ID xxx         | From ID yyyy |
+|-------------------------------|----------------|---------------------|--------------|
+|Positions per training game    |      135       | 135	               | 95	      |
+|New networks   per day         |       6        |                     |              |
+|Training Games per day         |    160,000     |                     |              |
+|Training Games per network     |     26,700     |                     |              |
+|Total training games           |                |          	       |              |
+|Positions generated per day    | 21,600,000     |          	       |              |
+|Training positions per networks|	         |          	       |              |	
+|Total positions generated      |                |                     |              |
+|batch size                     |                |                     |              |
+|total steps                    |                |                     |              |
+|total position trained         |                |                     |              |
+|**Sampling ratio**             | ****           | **0**               |              |
+				
+						
 positions per day	21,600,000				
 					
 networks trained per day	6				
