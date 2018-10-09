@@ -3,11 +3,8 @@
 * To just run the engine locally, see [[Getting Started]] and follow the instructions for running the engine. See also [[Running Leela Chess Zero in a Chess GUI]] for instruction on various popular GUIs.
 
 # How does Leela Chess Zero work ? 
-A nice [[Technical Explanation of Leela Chess Zero]] and glossary of technical terms is available.
-
-# What is Neural Net Training ?
-The self-play games your client creates are used by the central server to improve the neural net. See [[Neural Net Training]] for more details.
-You can also see a summary of the [[Training runs]]
+* A nice [[Technical Explanation of Leela Chess Zero]] and glossary of technical terms is available.
+* The self-play games your client creates are used by the central server to improve the neural net. See [[Neural Net Training]] for more details. You can also see a summary of the [[Training runs]]
 
 # How can I follow project status and plans?
 * See our [blog](https://blog.lczero.org)
