@@ -15,7 +15,7 @@ Use best guess for games length and assuming resign cuts game length by 30%
 * Old Main  
 Initially new networks generated based on fixed timing rather than on games
 
-| Item                          |A0 without resign| A0 with resign| Main up to ID xxx   | Main From ID xxx      | Main From ID yyyy |
+| Item                          |A0 with resign| A0 without resign| Main up to ID xxx   | Main From ID xxx      | Main From ID yyyy |
 |-------------------------------|-------------|-------------|----------------|---------------------|--------------|
 |Positions per training game    |           95|        135  |        135|        135|        135   |
 |New networks   per day         |-------------|             |          6|          6          |              |
