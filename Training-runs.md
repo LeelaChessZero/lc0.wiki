@@ -29,16 +29,17 @@ Initially new networks generated based on fixed timing rather than on games
 | Item                          | up to ID xxx   | From ID xxx         | From ID yyyy |
 |-------------------------------|----------------|---------------------|--------------|
 |Positions per training game    |      135       | 135	               | 95	      |
-|New networks   per day         |       6        |                     |              |
-|Training Games per day         |    160,000     |                     |              |
-|Training Games per network     |     26,700     |                     |              |
+|New networks   per day         |       6        |   6                 |              |
+|Training Games per day         |    160,000     |160,000              |              |
+|Training Games per network     |     26,700     |26,700               |              |
 |Total training games           |                |          	       |              |
 |Positions generated per day    | 21,600,000     |          	       |              |
-|Training positions per network |	         |          	       |              |	
+|Positions generated per network| 3,600,000      |          	       |              |	
 |Total positions generated      |                |                     |              |
-|batch size                     |     1024       |                     |              |
-|Training Steps per network     |    50,000      |                     |              |
-|Total steps                    |                |                     |              |
+|Batch size                     |     1024       |     512             |              |
+|Training steps per day         |  300,000       |                     |              |
+|Training steps per network     |    50,000      |                     |              |
+|Total training steps           |                |                     |              |
 |Positions trained per day      |307,200,000     |                     |              |
 |Positions trained per network  |51,200,000      |                     |              |
 |Total position trained         |                |                     |              |
