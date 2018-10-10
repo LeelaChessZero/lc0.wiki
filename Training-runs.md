@@ -16,7 +16,7 @@ Use best guess for games length and assuming resign cuts game length by 30%
 Initially new networks generated based on fixed timing rather than on games
 
 | Item |A0 with resign| A0 without resign| Main up to ID xxx| Main from ID xxx| Main From ID yyyy | Test 10 | Test 20|
-|-------------------------------|-------------|-------------|-----------|-----------|-----------|-----------|-----------|
+|------|-------------|-------------|-----------|-----------|-----------|-----------|-----------|
 |Positions per training game    |           95|        135  |        135|        135|        135|        135|-----------|
 |New networks   per day         |-------------|             |          6|          6|           |           |
 |Training Games per day         |-------------|             |    160,000|    160,000|           |           |
