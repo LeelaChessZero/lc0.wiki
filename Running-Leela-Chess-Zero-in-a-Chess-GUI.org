@@ -2,7 +2,7 @@
 
 This page was orignally written for the =lczero= engine. The current engine is =lc0= which has some differences. While most of the instructions still apply, there are some differences. In particular, several command line parameters have changed. Not everything has been corrected, so verify that the examples specified still work. In particular the =-noponder= and =-uci= options do not work, while =lc0= accepts long options prefixed with =--= and only short (single letter) options prefixed with =-=.
 
-An updated guide is published in the blog at http://blog.lczero.org/2018/09/guide-setting-up-leela-on-chess-gui.html
+An updated guide is published in the [[http://blog.lczero.org/2018/09/guide-setting-up-leela-on-chess-gui.html][blog]]
 
 * Introduction
 
