@@ -88,4 +88,4 @@ Users who want to maximize their Google Cloud credits should use "preemptible" i
 
 However, restarting the preemptible instance after a shutdown is a 1-click operation from the Google management page (or one command using Google Cloud Shell) -- the disk and instance do not get deleted, just turned off. Creating an instance template with the above startup script can allow google cloud to automatically restart your pre-emptible instances for you.
 
-You can also restart your VM instance with one click from your smartphone using the Google Console app. 
+You can also restart your VM instance with one click from your smartphone using the [Google Console app](https://cloud.google.com/console-app/). 
