@@ -7,7 +7,16 @@
 | test30     | [TB rescoring](http://blog.lczero.org/2018/09/tb-rescoring.html)       | Experiment with network initialization strategy, trying to solve spike issues. Experiment with Tablebase rescoring | Yes              |
 
 # WORK IN PROGRESS
-## Technical Info and sampling ratio
+## LR Drop
+
+|Training Run| 1st LR drop| Elo | 2nd LR drop| Elo| 3rd LR drop| Elo| Best Net| Elo|
+|------------|------------|-----|------------|----|------------|----|---------|----|
+| Old Main   |            |     |            |    |            |    |         |    |
+| Test 10    |            |     |            |    |            |    |         |    |
+| Test 20    |            |     |            |    |            |    |         |    |
+| Test 30    |            |     |            |    |            |    |         |    |
+
+## Sampling ratio
 Most data from this [sheet](https://docs.google.com/spreadsheets/d/13MTxsCvLBkc7luOKU3iFFP_JcPjcfg4esU_63Ka5tmY/edit?usp=sharing)
 
 * Alpha Zero reference paper  
