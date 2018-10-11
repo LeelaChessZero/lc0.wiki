@@ -9,12 +9,12 @@
 # WORK IN PROGRESS
 ## LR Drop
 
-|Training Run| 1st LR drop| Elo | 2nd LR drop| Elo| 3rd LR drop| Elo| Best Net| Elo|
-|------------|------------|-----|------------|----|------------|----|---------|----|
-| Old Main   |            |     |            |    |            |    |         |    |
-| Test 10    |            |     |            |    |            |    |         |    |
-| Test 20    |ID 20247    |2318 |            |    |            |    |         |    |
-| Test 30    |            |     |            |    |            |    |         |    |
+|Training Run|1st LR drop| Elo |2nd LR drop| Elo|3rd LR drop| Elo| Best Net| Elo|
+|------------|-----------|-----|-----------|----|-----------|----|---------|----|
+| Old Main   |           |     |           |    |           |    |         |    |
+| Test 10    |ID 10077   |     | ID 10320  |    | ID 11013  |    |         |    |
+| Test 20    |ID 20247   |2318 |           |    |           |    |         |    |
+| Test 30    |           |     |           |    |           |    |         |    |
 
 ## Sampling ratio
 Most data from this [sheet](https://docs.google.com/spreadsheets/d/13MTxsCvLBkc7luOKU3iFFP_JcPjcfg4esU_63Ka5tmY/edit?usp=sharing)
