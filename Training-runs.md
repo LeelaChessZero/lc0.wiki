@@ -13,8 +13,10 @@
 |------------|-----------|-----|-----------|----|-----------|----|---------|----|
 | Old Main   |           |     |           |    |           |    |         |    |
 | Test 10    |ID 10077   |     | ID 10320  |    | ID 11013  |    |         |    |
-| Test 20    |ID 20247   |2318 |           |    |           |    |         |    |
+| Test 20    |ID 20247   |2318 | ID 20493  |    | ID 21281  |    |         |    |
 | Test 30    |           |     |           |    |           |    |         |    |
+
+ID for test 20 to be checked
 
 ## Sampling ratio
 Most data from this [sheet](https://docs.google.com/spreadsheets/d/13MTxsCvLBkc7luOKU3iFFP_JcPjcfg4esU_63Ka5tmY/edit?usp=sharing)
