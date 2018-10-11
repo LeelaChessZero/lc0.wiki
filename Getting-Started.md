@@ -10,7 +10,7 @@ Lc0 has three main parts:
 * To **help the project** by donating GPU time, you need all three of these, and you should run **client.exe**. The client will automatically run lc0.exe, and ask the server what to do. 
 If this doesn't work right away try debugging by running lc0.exe  (see Debug section below).
 
-* To **play or analyze games** with Lc0, you don't need client.exe, just run the engine **lc0.exe** with a strong network file.
+* To **play or analyze games** with Lc0, you don't need client.exe, just run the engine **lc0.exe** with a strong network file. The best way to do this is using a chess GUI, see the guide in [our blog](http://blog.lczero.org/2018/09/guide-setting-up-leela-on-chess-gui.html).
 
 ## Downloading
 ### Client 
