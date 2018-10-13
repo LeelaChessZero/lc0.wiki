@@ -1,28 +1,35 @@
 This guide will allow you to have Leela Chess Zero clients running in the cloud in 10 minutes or less. These clients will run self-play training games and help make Leela stronger. This guide is aimed at everyone and assumes no technical understanding.
 
-If you've never had Google Cloud account before then this is something you can do for free. (For more information about the free trial click [here](https://cloud.google.com/free/docs/frequently-asked-questions))! 
+Google offers a free trial with $300 USD credit to anyone signing up to Google Cloud services for the first time. This credit is valid for 1 year, but unfortunately will not be available if you have ever utilised any Google Cloud Platform service previously (For more information about the free trial click [here](https://cloud.google.com/free/docs/frequently-asked-questions)).
 
 Note, that if you're on the free trial you will **NOT** be charged if you run out of credits and forget to stop the trial unless you decide to upgrade to a paid account (see 'Do I pay anything for the free trial?' [here](https://cloud.google.com/free/docs/frequently-asked-questions)).
 
 ## Creating your free Google Cloud Account
-Create a free account on [Google Cloud Platform](https://cloud.google.com/compute/).
+Create a free account on [Google Cloud Platform](https://cloud.google.com/compute/). (Note that you will be required to provide credit card details when signing up; this is for ID purposes.)
 
-Once you've created an account, navigate to [Google Cloud Compute](https://console.cloud.google.com/compute). In the interface, this is also listed as "Compute Engine."
+Once you've created an account, this is a good opportunity to double check that your account has been given the $300 credit before using it. Note that this amount will automatically get converted to your local currency. There should be a small header at the top of the page listing how much credit you have remaining, it should also have an Upgrade button on the top right corner. (If you were to click on that Upgrade button it would upgrade your account to a Paid account; this removes certain restrictions in what computing services you can utilise but for the purposes of this free trial you should ignore it for now.) You can also see your current credit balance by navigating to the **Billing** section.
+
+Navigate to [Google Cloud Compute](https://console.cloud.google.com/compute). In the interface, this is also listed as **Compute Engine**. 
 
 ## Create a VM
-Here you should have the option to create a VM instance. Click **Create**.
-On the **Create an instance** page you have many options. You can ignore most of these for now. Here are the ones you need to modify:
+Navigate to **VM Instances**. Here you should have the option to create a VM instance. Click **Create Instance** at the top.
+On the 'Create an instance' page you have many options which you will see as you scroll down. You can ignore most of these for now. Here are the ones you need to modify:
 * **Machine type**:
-    Here you can select your memory and number of CPUs. For efficiency, I recommend running a [GPU on your cloud instance](https://cloud.google.com/gpu/). Select a [zone that contains GPUs](https://cloud.google.com/compute/docs/gpus/) and then follow the instructions to [add GPUs](https://cloud.google.com/compute/docs/gpus/add-gpus). To reduce the cost of the GPU, select a [pre-emptible instance](https://cloud.google.com/compute/docs/instances/create-start-preemptible-instance). For example, [selecting a Tesla K80 GPU costs only $0.22/hour, and a Tesla V100 costs $0.74/hour](https://cloud.google.com/compute/pricing#gpus)
-
-Note that you get $300 in credit free for the period of the free trial which is valid for 365 days. For maximum cost-efficiency, it is recommended to rent a pre-emptible V100 with 4 vCPUs and 4gb of Memory; this setup will cost $0.774/hour but for the free trial duration will generate between 22-24k games daily and last for 16 days, generating over 350,000 games for free!
+    Here you can select your memory and CPU/GPU. For maximum cost-efficiency, I recommend running a [V100 GPU](https://cloud.google.com/gpu/); the following instructions will detail how to set one up with optimal settings. 
+1) Click on the **Customize** button to the right.  
+2) Select a [Region and Zone that contains V100 GPUs](https://cloud.google.com/compute/docs/gpus/) e.g. us-west1 (Oregon).
+3) Choose **4 Cores** and **4 GB Memory**. 
+4) Under 'Number of GPUs' choose 1 (free trials are restricted to 1 GPU) and under 'GPU Type' choose **NVIDIA Tesla V100**. If you don't see V100s available, select a different Region/Zone.
 
 * **Boot disk**:
-    Select 'Ubuntu 16.04 LTS'
+    Click the 'Change' button and select **Ubuntu 16.04 LTS**.
             
-Now click on the **'Management, disks, networking, SSH keys'** drop-down.
-    Under **'Startup script'** copy and paste the following:
+* **'Management, security, disks, networking, sole tenancy'**: click on the drop-down to expand some options.
+1) Scroll down to the **Pre-emptibility** option under 'Automation'. To reduce the cost of running the GPU, Google Cloud allows you to run them as [pre-emptible instances](https://cloud.google.com/compute/docs/instances/create-start-preemptible-instance); this makes it so that your GPU costs **60%** less to run, with the caveat that you have to restart your instance every 24 hours and it may suffer interruptions at times. I would strongly recommend that you turn **Pre-emptibility** to **ON**. 
 
+2) Scroll to **'Startup script'** under 'Automation and copy and paste the following script into the box according to what kind of GPU you are using:
+
+**For V100 GPUs:**
 ```bash
 #!/bin/bash
 echo "Installing CUDA"
@@ -61,31 +68,38 @@ echo "Downloading lczero client"
 sudo curl -s -L https://github.com/LeelaChessZero/lczero-client/releases/latest | egrep -o '/LeelaChessZero/lczero-client/releases/download/.*/client_linux' | head -n 1 | wget --base=https://github.com/ -i - -O client_linux && chmod +x client_linux
 
 echo "Running Leela Chess Zero"
-./client_linux -backend-opts="cudnn(minibatch-size=512)" --user googlecloud --password googlecloud --use-test-server
-``` 
-Using a Tesla K80, this will get you about 1000 games/day. If you want to spring for a Tesla V100, which will get you about 22,000 games/day, then use this command instead:
-
-```
 ./client_linux -backend-opts="x(backend=cudnn-fp16,gpu=0)" --parallelism=32 --user googlecloud --password googlecloud --use-test-server
-```
-Also you may want to change the "googlecloud" username and password to your own username and password so you can see how many games you are contributing. Remember that the password you use will NOT be encrypted so do not use a sensitive one.
+``` 
 
-And that's most of the hard work done. Now grab yourself a drink while the VM boots up and the startup script runs (which should take around 3-5 minutes).
+**For Non-V100 GPUs**
+
+If you happened to be using a non-V100 GPU then change the final line in the script to use this command instead:
+
+```
+./client_linux -backend-opts="cudnn(minibatch-size=512)" --user googlecloud --password googlecloud --use-test-server
+```
+You may also want to change the "googlecloud" username and password to your own username and password so you can see how many games you are contributing on the [Leela Chess Zero website](http://lczero.org/). Remember that the password you use will NOT be encrypted so do not use a sensitive one.
+
+* Once you've reviewed all the settings, now click the **'Create'** button at the bottom.
+
+And that's most of the hard work done. Now grab yourself a drink while the VM boots up and the startup script runs (which should take around 3-5 minutes). A V100 setup with the above configuration will cost $0.774/hour to generate approximately 1000 games per hour. With the free $300 credit, this should generate 25,000 games daily, lasting for 16 days, generating around 400,000 games for free!
 
 ## Monitoring your VMs performance
+It is highly recommended to periodically check in on your VM instance's performance, particularly if you were running it as a pre-emptible instance as these may stop every now and then. 
+
 You can monitor your VMs by double clicking on your instance name on the **'VM instances'** page. This will direct you to the **'VM Instance Details'** page where you can see how much of your instances CPU is being used up (along with many other things). If you were running a V100 with 4 vCPUs, it should stabilise at approximately 40% CPU utilisation.
 
-Alternatively, you can directly view the game generation logs by clicking on **'Serial port 1 (console)'** under the **'Logs'** subsection in the **'VM Instance Details'** page
+Alternatively, you can directly view the game generation logs by clicking on **'Serial port 1 (console)'** under the **'Logs'** subsection in the **'VM Instance Details'** page.
 
 ## Monitoring your contributed games
 
-After about 20-30 minutes, games from your clients will complete. After this happens, you'll be able to see the number of games you've contributed on the main page, lczero.org, or testserver.lczero.org.
+After about 20-30 minutes, games from your clients will complete. After this happens, you'll be able to see the number of games you've contributed on the main page (lczero.org or testserver.lczero.org).
 
-Occasionally, bugs or client version updates will require the client to be restarted. You can check to see if this is needed by monitoring the main page. At the time of writing, the client is on version 16. If a new version is released, simply delete the current instance on Google Cloud and repeat the steps above. 
+Occasionally, bugs or client version updates may require the client to be restarted. You can check to see if this is needed by monitoring the main page. At the time of writing, the client is on version 18. If a new version is released, simply delete the current instance on Google Cloud and repeat the steps above. 
 
 ## Preemptible VM Instances
-Users who want to maximize their Google Cloud credits should use "preemptible" instances, which Google offers at a **~60% discount**. The downside is that Google can turn off these instances when they please, and each instance will only run for a maximum 24 hours before being turned off. 
+Users who want to maximize their Google Cloud credits should use "pre-emptible" instances, which Google offers at a **~60% discount**. The downside is that Google can turn off these instances when they please, and each instance will only run for a maximum 24 hours before being turned off. 
 
-However, restarting the preemptible instance after a shutdown is a 1-click operation from the Google management page (or one command using Google Cloud Shell) -- the disk and instance do not get deleted, just turned off. Creating an instance template with the above startup script can allow google cloud to automatically restart your pre-emptible instances for you.
+However, restarting the pre-emptible instance after a shutdown is a 1-click operation from the Google management page (or one command using Google Cloud Shell) -- simply click on the particular instance and click **'Start'** and it will promptly restart again for another 24 hours.
 
 You can also restart your VM instance with one click from your smartphone using the [Google Console app](https://cloud.google.com/console-app/). 
