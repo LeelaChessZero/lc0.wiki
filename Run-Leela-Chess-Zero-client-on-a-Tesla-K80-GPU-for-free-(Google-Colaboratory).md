@@ -11,7 +11,8 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 **Do not use multiple accounts for training.** Google has notified us they will block users for this.
 
 ## Running the GPU client
-* First [download a copy of the notebook](https://cdn.discordapp.com/attachments/425419999096733706/474576119996219402/lc0_v4.ipynb)
+* First [download a copy of the notebook](https://cdn.discordapp.com/attachments/427066771627966466/501185896511438860/lc0_v5.ipynb).
+(The old v4 notebook is also available [here](https://cdn.discordapp.com/attachments/425419999096733706/474576119996219402/lc0_v4.ipynb))
 * Sign in to your Google account and [open Google Colab](https://colab.research.google.com/notebooks/welcome.ipynb).
 
   ![Screenshot of a previous version of the Notebook](https://i.imgur.com/WFpn2FO.jpg)
