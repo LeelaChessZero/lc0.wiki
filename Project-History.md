@@ -1,4 +1,4 @@
-This page is no longer maintained. For new status:
+This page is **no longer maintained**. For new status:
 * See our [blog](https://blog.lczero.org)
 * [Discord chat](https://discord.gg/pKujYxD) #announcements and #dev-log have the most detailed updates. 
 
