@@ -25,3 +25,6 @@ Trying larger than default.
 Score of lc0 v18 512 vs lc0 v18 512 nc128: 46 - 37 - 95 [0.525]
 Elo difference: 17.58 +/- 34.91
 ```
+
+Navs will add more data to this.
+`TLDR. 1024 batchsize never wins. Non-default node collisions never wins.`
