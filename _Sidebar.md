@@ -6,8 +6,7 @@
 # [[Known Issues]]
 
 # [[Instructions]]
-
-# [[Debug and test procedures]]
+## [[Debug and test procedures]]
 ## [[Neural Net Training]]
 
 # [[Project History]]
