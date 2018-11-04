@@ -1,13 +1,13 @@
 This guide will allow you to have Leela Chess Zero clients running in the cloud in 10 minutes or less. These clients will run self-play training games and help make Leela stronger. This guide is aimed at everyone and assumes no technical understanding.
 
-Google offers a free trial with $300 USD credit to anyone signing up to Google Cloud services for the first time. This credit is valid for 1 year, but unfortunately will not be available if you have ever utilised any Google Cloud Platform service previously (For more information about the free trial click [here](https://cloud.google.com/free/docs/frequently-asked-questions)).
+Google offers a free trial with **$300 USD credit** to anyone signing up to Google Cloud services for the first time. This credit is valid for 1 year, but unfortunately will not be available if you have ever utilised any Google Cloud Platform service previously (For more information about the free trial click [here](https://cloud.google.com/free/docs/frequently-asked-questions)).
 
-Note, that if you're on the free trial you will **NOT** be charged if you run out of credits and forget to stop the trial unless you decide to upgrade to a paid account (see 'Do I pay anything for the free trial?' [here](https://cloud.google.com/free/docs/frequently-asked-questions)).
+Note, that at present Google has now discontinued access to GPUs through the free trial. This is unfortunate as Leela is **much** more optimised for GPUs than she is for CPUs. We strongly recommend that you consider upgrading to a **Paid Account** which essentially allows you to utilise the $300 credit without restrictions, but with the caveat that you must just make sure to stop/delete any instances before your credit fully runs out lest you get charged (see: ['What is an upgraded billing account'](https://cloud.google.com/free/docs/frequently-asked-questions)).
 
 ## Creating your free Google Cloud Account
 Create a free account on [Google Cloud Platform](https://cloud.google.com/compute/). (Note that you will be required to provide credit card details when signing up; this is for ID purposes.)
 
-Once you've created an account, this is a good opportunity to double check that your account has been given the $300 credit before using it. Note that this amount will automatically get converted to your local currency. There should be a small header at the top of the page listing how much credit you have remaining, it should also have an Upgrade button on the top right corner. (If you were to click on that Upgrade button it would upgrade your account to a Paid account; this removes certain restrictions in what computing services you can utilise but for the purposes of this free trial you should ignore it for now.) You can also see your current credit balance by navigating to the **Billing** section.
+Once you've created an account, this is a good opportunity to double check that your account has been given the $300 credit before using it. Note that this amount will automatically get converted to your local currency. There should be a small header at the top of the page listing how much credit you have remaining, it should also have an Upgrade button on the top right corner. (If you were to click on that Upgrade button it would upgrade your account to a **Paid account**; this removes certain restrictions in what computing services you can utilise.) You can also see your current credit balance by navigating to the **Billing** section.
 
 Navigate to [Google Cloud Compute](https://console.cloud.google.com/compute). In the interface, this is also listed as **Compute Engine**. 
 
@@ -18,7 +18,7 @@ On the 'Create an instance' page you have many options which you will see as you
     Here you can select your memory and CPU/GPU. For maximum cost-efficiency, I recommend running a [V100 GPU](https://cloud.google.com/gpu/); the following instructions will detail how to set one up with optimal settings. 
 1) Click on the **Customize** button to the right.  
 2) Select a [Region and Zone that contains V100 GPUs](https://cloud.google.com/compute/docs/gpus/) e.g. us-west1 (Oregon).
-3) Choose **4 Cores** and **4 GB Memory**. 
+3) Choose **4 Cores/vCPUs** and **4 GB Memory**. 
 4) Under 'Number of GPUs' choose 1 (free trials are restricted to 1 GPU) and under 'GPU Type' choose **NVIDIA Tesla V100**. If you don't see V100s available, select a different Region/Zone.
 
 * **Boot disk**:
@@ -27,7 +27,7 @@ On the 'Create an instance' page you have many options which you will see as you
 * **'Management, security, disks, networking, sole tenancy'**: click on the drop-down to expand some options.
 1) Scroll down to the **Pre-emptibility** option under 'Automation'. To reduce the cost of running the GPU, Google Cloud allows you to run them as [pre-emptible instances](https://cloud.google.com/compute/docs/instances/create-start-preemptible-instance); this makes it so that your GPU costs **60%** less to run, with the caveat that you have to restart your instance every 24 hours and it may suffer interruptions at times. I would strongly recommend that you turn **Pre-emptibility** to **ON**. 
 
-2) Scroll to **'Startup script'** under 'Automation and copy and paste the following script into the box according to what kind of GPU you are using:
+2) Scroll to **'Startup script'** under 'Automation' and copy and paste the following script into the box according to what kind of GPU you are using:
 
 **For V100 GPUs:**
 ```bash
@@ -98,7 +98,7 @@ After about 20-30 minutes, games from your clients will complete. After this hap
 Occasionally, bugs or client version updates may require the client to be restarted. You can check to see if this is needed by monitoring the main page. At the time of writing, the client is on version 18. If a new version is released, simply delete the current instance on Google Cloud and repeat the steps above. 
 
 ## Preemptible VM Instances
-Users who want to maximize their Google Cloud credits should use "pre-emptible" instances, which Google offers at a **~60% discount**. The downside is that Google can turn off these instances when they please, and each instance will only run for a maximum 24 hours before being turned off. 
+Users who want to maximize their Google Cloud credits should use "pre-emptible" instances, which Google offers at a **~60% discount**. The downside is that Google can turn off these instances when they please, and each instance will only run for a maximum 24 hours before being turned off.
 
 However, restarting the pre-emptible instance after a shutdown is a 1-click operation from the Google management page (or one command using Google Cloud Shell) -- simply click on the particular instance and click **'Start'** and it will promptly restart again for another 24 hours.
 
