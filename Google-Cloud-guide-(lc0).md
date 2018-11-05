@@ -4,6 +4,12 @@ Google offers a free trial with **$300 USD credit** to anyone signing up to Goog
 
 Note, that at present Google has now discontinued access to GPUs through the free trial. This is unfortunate as Leela is **much** more optimised for GPUs than she is for CPUs. We strongly recommend that you consider upgrading to a **Paid Account** which essentially allows you to utilise the $300 credit without restrictions, but with the caveat that you must just make sure to stop/delete any instances before your credit fully runs out lest you get charged (see: ['What is an upgraded billing account'](https://cloud.google.com/free/docs/frequently-asked-questions)).
 
+## Cloud Shell Tutorial
+
+You can click this [link](https://console.cloud.google.com/cloudshell/open?git_repo=https://gist.github.com/jeremylorino/f01da7b5ebd49d83936a3063513ee1f1&page=editor&tutorial=create-gce-trainer.md) to open up a [tutorial](https://www.useloom.com/share/0154154bf56043e9b2fc81244780e280) in Cloud Shell which automates the instructions below. 
+
+Alternatively, just follow the instructions below which are intended to be as simple and clear to follow as possible.
+
 ## Creating your free Google Cloud Account
 Create a free account on [Google Cloud Platform](https://cloud.google.com/compute/). (Note that you will be required to provide credit card details when signing up; this is for ID purposes.)
 
@@ -59,8 +65,8 @@ sudo pip3 install meson
 sudo apt-get install -y g++-6
 
 echo "Installing lc0"
-git clone -b release --recurse-submodules https://github.com/LeelaChessZero/lc0.git
-cd lc0
+git clone --recurse-submodules https://github.com/LeelaChessZero/lc0.git
+cd lc0 && git checkout $(git tag --list |grep -v rc |tail -1)
 CC=clang-6.0 CXX=clang++-6.0 ./build.sh
 mv ./build/release/lc0 lc0
 
