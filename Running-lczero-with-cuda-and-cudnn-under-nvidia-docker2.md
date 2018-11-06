@@ -4,7 +4,7 @@ You'll need a few things:
 
 Dockerfile:
 ```
-FROM nvidia/cuda:9.2-cudnn7-devel
+FROM nvidia/cuda:10.0-cudnn7-devel
 
 RUN apt-get update && apt-get dist-upgrade -y && apt clean all
 RUN apt-get update && apt-get install -y curl wget supervisor git clang-6.0 ninja-build protobuf-compiler libprotobuf-dev python3-pip && apt-get clean all
