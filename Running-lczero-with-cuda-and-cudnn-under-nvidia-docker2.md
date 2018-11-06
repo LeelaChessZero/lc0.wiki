@@ -12,7 +12,7 @@ RUN pip3 install meson
 
 RUN     mkdir /lczero && \
         cd ~ && \
-        git clone -b release --recurse-submodules https://github.com/LeelaChessZero/lc0.git && \
+        git clone -b release/0.18 --recurse-submodules https://github.com/LeelaChessZero/lc0.git && \
         cd lc0 &&\
         ./build.sh
 
