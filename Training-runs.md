@@ -6,15 +6,14 @@
 | test20     | [Training run reset](http://blog.lczero.org/2018/08/training-run-reset.html) |Many changes, see blog.                                                                                                           |No|20'001 to 22'201| [22018](http://lczero.org/get_network?sha=ee0f91e76c772abe500c6f8b616a13e2b76253c57544843bcf29f6bf1b321acb)
 | test30     | [TB rescoring](http://blog.lczero.org/2018/09/tb-rescoring.html)       | Experiment with network initialization strategy, trying to solve spike issues. Experiment with Tablebase rescoring | Yes              |
 
-# WORK IN PROGRESS
 ## LR Drop
 
-|Training Run|1st LR drop| Elo |2nd LR drop| Elo|3rd LR drop| Elo| Best Net| Elo|
-|------------|-----------|-----|-----------|----|-----------|----|---------|----|
-| Old Main   |           |     |           |    |           |    |         |    |
-| Test 10    |ID 10077   |     | ID 10320  |    | ID 11013  |    |         |    |
-| Test 20    |ID 20247   |2318 | ID 20493  |    | ID 21281  |    |         |    |
-| Test 30    |           |     |           |    |           |    |         |    |
+|Training Run|1st LR drop| Elo |2nd LR drop| Elo|3rd LR drop| Elo| Best Net| Elo|Current best|
+|------------|-----------|-----|-----------|----|-----------|----|---------|----|------------|
+| Old Main   |           |     |           |    |           |    | ID 595  |3148|            |
+| Test 10    |ID 10077   |     | ID 10320  |    | ID 11013  |    |ID 11248 |3282|     *      |
+| Test 20    |ID 20247   |2318 | ID 20493  |    | ID 21281  |    |ID 22018 |3118|            |
+| Test 30    |           |     |           |    |           |    |         |    |            |
 
 ID for test 20 to be checked
 
