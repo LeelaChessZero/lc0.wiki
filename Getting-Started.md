@@ -34,7 +34,7 @@ Download the latest network from http://lczero.org/networks
 ## Debug
 * For easier debug, verify install by running from command line (cmd.exe)
   * cd to directory with lc0.exe
-  * run `lc0.exe --debuglog=log.txt`
+  * run `lc0.exe --logfile=log.txt`
     * Most recent weights file in that directory will be used automatically.
     * Add `--weights=c:\path\to\weights_476.txt.gz` to specify manually.
   * Example expected output:
