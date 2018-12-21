@@ -1,5 +1,6 @@
 Outside the official training nets on http://lczero.org/networks and http://testserver.lczero.org/networks, some people are downloading the game data and training their own nets.
 
+* sergiovieri's nets: https://github.com/sergiovieri/lc0-training/tree/master/networks
 * scs-ben's nets: http://webphactory.net/lczero
 * logosgg's 20x256 net (AKA kb3 since the filename is kb3-256x20-748000.txt.bz2): 
   * https://drive.google.com/file/d/1vOkaF9iKU1YIO188lsz7zbsg6j6wOSD5/view
