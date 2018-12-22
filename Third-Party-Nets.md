@@ -6,3 +6,4 @@ Outside the official training nets on http://lczero.org/networks and http://test
   * https://drive.google.com/file/d/1vOkaF9iKU1YIO188lsz7zbsg6j6wOSD5/view
   * Protobuf edition:
 http://webphactory.net/lczero/kb3-256x20-748000.txt.pb
+* dkappe’s Ender nets —- specialist endgame networks: https://github.com/dkappe/leela-chess-weights/wiki/Endgame-Net
