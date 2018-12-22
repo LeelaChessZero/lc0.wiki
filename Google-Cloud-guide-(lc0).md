@@ -2,7 +2,9 @@ This guide will allow you to have Leela Chess Zero clients running in the cloud 
 
 Google offers a free trial with **$300 USD credit** to anyone signing up to Google Cloud services for the first time. This credit is valid for 1 year, but unfortunately will not be available if you have ever utilised any Google Cloud Platform service previously (For more information about the free trial click [here](https://cloud.google.com/free/docs/frequently-asked-questions)).
 
-Note, that at present Google has now discontinued access to GPUs through the free trial. This is unfortunate as Leela is **much** more optimised for GPUs than she is for CPUs. We strongly recommend that you consider upgrading to a **Paid Account** which essentially allows you to utilise the $300 credit without restrictions, but with the caveat that you must just make sure to stop/delete any instances before your credit fully runs out lest you get charged (see: ['What is an upgraded billing account'](https://cloud.google.com/free/docs/frequently-asked-questions)).
+**Note: you need to upgrade to a Paid Account to utilise the cloud GPUs as described in this guide**. 
+
+Google has discontinued access to GPUs through the free trial, however fret not as you still keep the $300 credit even after upgrading to a **Paid Account**. Thus we strongly recommend that you consider upgrading, but with the caveat that you must just make sure to stop/delete any instances before your credit fully runs out lest you get charged (see: ['What is an upgraded billing account'](https://cloud.google.com/free/docs/frequently-asked-questions)).
 
 ## Cloud Shell Tutorial
 
@@ -13,7 +15,7 @@ Alternatively, just follow the instructions below which are intended to be as si
 ## Creating your free Google Cloud Account
 Create a free account on [Google Cloud Platform](https://cloud.google.com/compute/). (Note that you will be required to provide credit card details when signing up; this is for ID purposes.)
 
-Once you've created an account, this is a good opportunity to double check that your account has been given the $300 credit before using it. Note that this amount will automatically get converted to your local currency. There should be a small header at the top of the page listing how much credit you have remaining, it should also have an Upgrade button on the top right corner. (If you were to click on that Upgrade button it would upgrade your account to a **Paid account**; this removes certain restrictions in what computing services you can utilise.) You can also see your current credit balance by navigating to the **Billing** section.
+Once you've created an account, this is a good opportunity to double check that your account has been given the $300 credit before using it. Note that this amount will automatically get converted to your local currency. There should be a small header at the top of the page listing how much credit you have remaining, it should also have an **Upgrade** button on the top right corner. Click on that **Upgrade** button to upgrade your account to a **Paid account**; this removes certain restrictions in what computing services you can utilise, most notably GPUs. You can also see your current credit balance by navigating to the **Billing** section.
 
 Navigate to [Google Cloud Compute](https://console.cloud.google.com/compute). In the interface, this is also listed as **Compute Engine**. 
 
