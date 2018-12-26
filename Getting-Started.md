@@ -21,14 +21,13 @@ Can be downloaded from https://github.com/LeelaChessZero/lczero-client/releases
 ### Engine 
 * **Mac/Linux**  -->   must be compiled by user (refer to the [[README.md|https://github.com/LeelaChessZero/lc0]] in github )
 * **Windows**    -->   download the latest from https://github.com/LeelaChessZero/lc0/releases
-  * CPU only   : lc0-windows-blas.zip
-  * Nvidia GPU : lc0-windows-cuda-zip 
-  * Very recent Nvidia GPU (e.g. 2080Ti) : lc0-windows-cuda10.0-cudnn7.3-for-2080.zip
-  * Other GPU cases: lc0-windows-opencl.zip
+  * CPU only   : lc0-<version>-windows-blas.zip
+  * Nvidia GPU : lc0-<version>-windows-cuda-zip 
+  * Other GPU cases: lc0--<version>-windows-opencl.zip
 * [[Changelog|https://github.com/LeelaChessZero/lc0/blob/master/changelog.txt]] between different versions
 ### Network
 Download the latest network from http://lczero.org/networks
-  * e.g. weights_476.txt.gz
+  * e.g. weights_run2_32282.pb.gz
   * Place in the same directory with lc0.exe
 
 ## Debug
@@ -66,7 +65,7 @@ bestmove c2c4
     * You need 411.31 or newer. Download latest from nvidia's website.
   * `error Network weights file not found`
     * Download the latest weights from http://lczero.org/networks and place in the same directory as lc0.exe.
-    * OR: point to the weights using `--weights=c:\path\to\weights_476.txt.gz`
+    * OR: point to the weights using `--weights=c:\path\to\weights_run2_32282.pb.gz`
   * If there are other problems, please upload `log.txt` to the discord chat #help channel.
 
 
