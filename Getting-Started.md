@@ -61,9 +61,9 @@ bestmove c2c4
   * type `quit` to exit the program.
 * Common problems
   * lc0.exe exits without printing anything
-    * Double check you have cublas64_92.dll, cudart64_92.dll, and cudnn64_7.dll in the same directory as lc0.exe
+    * Double check you have cublas64_100.dll, cudart64_100.dll, and cudnn64_7.dll in the same directory as lc0.exe
   * `CUDA driver version is insufficient for CUDA runtime version`
-    * You need 397.44 or newer. Download latest from nvidia's website.
+    * You need 411.31 or newer. Download latest from nvidia's website.
   * `error Network weights file not found`
     * Download the latest weights from http://lczero.org/networks and place in the same directory as lc0.exe.
     * OR: point to the weights using `--weights=c:\path\to\weights_476.txt.gz`
