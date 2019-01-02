@@ -39,6 +39,7 @@ This is the same search specified by the AGZ paper, [PUCT](http://citeseerx.ist.
 * _Residual Block_: A residual block is a popular NN architecture that combines two CNN layers with a skip connection. A "20x256" network has 20 residual blocks. (Note that this is slightly different from the Deepmind paper where a "20x256" network has 19 residual blocks).
 * _Sampling Ratio_: How many times each position from self-play games is used for training. Too high and your net may _overfit_. Too low and your progress is too slow.
 * _Score cp_: Traditional centipawn value where 100 is a one pawn advantage. See [[FAQ#how-does-leela-chess-zero-calculate-the-cp-eval]].
+* _Squeeze Excite_: [SE](https://towardsdatascience.com/squeeze-and-excitation-networks-9ef5e71eacd7) is an extension to the _Residual Block_ architecture that Deepmind used. It adds a global pooling layer (the squeeze part) and then transmits that global information back to all parts of the board (the excite part). 
 * _Seldepth_: Maximum depth.
 * _Terminal node_: A node that has a game result (checkmate or draw).
 * _Train/Test Sets_: Best practice is to split your data into two sets, train and test sets. You use the train set to improve the NN weights. You use the test set to validate the NN is able to generalize what it learned to positions it has never trained on. This way you can detect if your NN is _overfitting_.
