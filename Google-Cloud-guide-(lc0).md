@@ -17,6 +17,8 @@ Create a free account on [Google Cloud Platform](https://cloud.google.com/comput
 
 Once you've created an account, this is a good opportunity to double check that your account has been given the $300 credit before using it. Note that this amount will automatically get converted to your local currency. There should be a small header at the top of the page listing how much credit you have remaining, it should also have an **Upgrade** button on the top right corner. Click on that **Upgrade** button to upgrade your account to a **Paid account**; this removes certain restrictions in what computing services you can utilise, most notably GPUs. You can also see your current credit balance by navigating to the **Billing** section.
 
+Check that you have been allocated **GPU quota** (previously all paid accounts would automatically have quota for 1 GPU to be allocated but some have reported not being allocated any GPU quota). Navigate to **IAM & Admin** and click on **Quotas** on the left. This will bring up the total quota limits for your google cloud account. Under the 'Metric' dropdown header, click 'None' to deselect everything and then just select 'GPUs (all regions)'. It should show a limit of 1. If it shows a limit of 0, select its tickbox and click the **Edit Quotas** button at the top and follow the process for upgrading your quota. Once you have been allocated GPU quota, you can proceed to creating your VM instance.
+
 Navigate to [Google Cloud Compute](https://console.cloud.google.com/compute). In the interface, this is also listed as **Compute Engine**. 
 
 ## Create a VM
@@ -67,6 +69,7 @@ sudo pip3 install meson
 sudo apt-get install -y g++-6
 
 echo "Installing lc0"
+rm -rf lc0 
 git clone --recurse-submodules https://github.com/LeelaChessZero/lc0.git
 cd lc0 && git checkout $(git tag --list |grep -v rc |tail -1)
 CC=clang-6.0 CXX=clang++-6.0 ./build.sh
@@ -76,7 +79,7 @@ echo "Downloading lczero client"
 sudo curl -s -L https://github.com/LeelaChessZero/lczero-client/releases/latest | egrep -o '/LeelaChessZero/lczero-client/releases/download/.*/client_linux' | head -n 1 | wget --base=https://github.com/ -i - -O client_linux && chmod +x client_linux
 
 echo "Running Leela Chess Zero"
-./client_linux -backend-opts="x(backend=cudnn-fp16,gpu=0)" --parallelism=32 --user googlecloud --password googlecloud --use-test-server
+./client_linux -backend-opts="(backend=cudnn-fp16,gpu=0)" --parallelism=32 --user googlecloud --password googlecloud --use-test-server
 ``` 
 
 **For Non-V100 GPUs**
