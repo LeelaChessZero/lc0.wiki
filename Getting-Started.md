@@ -26,9 +26,10 @@ Can be downloaded from https://github.com/LeelaChessZero/lczero-client/releases
   * Other GPU cases: lc0--<version>-windows-opencl.zip
 * [[Changelog|https://github.com/LeelaChessZero/lc0/blob/master/changelog.txt]] between different versions
 ### Network
-Download the latest network from http://lczero.org/networks
+Download a network from http://lczero.org/networks
   * e.g. weights_run2_32282.pb.gz
   * Place in the same directory with lc0.exe
+Note that the latest network is not always the strongest. To find a strong network ID, check the "Test30" tab in [this Google Doc](https://docs.google.com/spreadsheets/d/1XSJiCcQpCLv0fNwrUn7jXjdkZFU63YFEWpdXv6dSSg0/).
 
 ## Debug
 * For easier debug, verify install by running from command line (cmd.exe)
