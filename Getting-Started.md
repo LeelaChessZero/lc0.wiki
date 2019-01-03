@@ -10,7 +10,7 @@ Lc0 has three main parts:
 * To **help the project** by donating GPU time, you need all three of these, and you should run **client.exe**. The client will automatically run lc0.exe, and ask the server what to do. 
 If this doesn't work right away try debugging by running lc0.exe  (see Debug section below).
 
-* To **play or analyze games** with Lc0, you don't need client.exe, just run the engine **lc0.exe** with a strong network file. The best way to do this is using a chess GUI, see the guide in [our blog](http://blog.lczero.org/2018/09/guide-setting-up-leela-on-chess-gui.html).
+* To **play or analyze games** with Lc0, you don't need client.exe, but you do need the engine **lc0.exe** and a network file. The best way to do this is using a chess GUI. See the guide in [our blog](http://blog.lczero.org/2018/09/guide-setting-up-leela-on-chess-gui.html).
 
 ## Downloading
 ### Client 
@@ -28,12 +28,13 @@ Can be downloaded from https://github.com/LeelaChessZero/lczero-client/releases
 ### Network
 Download a network from http://lczero.org/networks
   * e.g. weights_run2_32282.pb.gz
-  * Place in the same directory with lc0.exe
+  * Place in the same directory with the lc0 application. On a Mac this is /Users/[username]/lc0/build/release/.
+
 Note that the latest network is not always the strongest. To find a strong network ID, check the "Test30" tab in [this Google Doc](https://docs.google.com/spreadsheets/d/1XSJiCcQpCLv0fNwrUn7jXjdkZFU63YFEWpdXv6dSSg0/).
 
 ## Debug
 * For easier debug, verify install by running from command line (cmd.exe)
-  * cd to directory with lc0.exe
+  * cd to directory with lc0.exe. 
   * run `lc0.exe --logfile=log.txt`
     * Most recent weights file in that directory will be used automatically.
     * Add `--weights=c:\path\to\weights_476.txt.gz` to specify manually.
