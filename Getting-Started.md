@@ -27,10 +27,18 @@ Can be downloaded from https://github.com/LeelaChessZero/lczero-client/releases
 * [[Changelog|https://github.com/LeelaChessZero/lc0/blob/master/changelog.txt]] between different versions
 ### Network
 Download a network from http://lczero.org/networks
-  * e.g. weights_run2_32282.pb.gz
+  * The name will be some long hash string, for example: b82f0b34b96c8f38f68ee97703b4149ab976122ca9bed6120f9dea88d733d266
+  * Rename to "weights" (for convenience).
   * Place in the same directory with the lc0 application. On a Mac this is /Users/[username]/lc0/build/release/.
+  * The file will be found automatically after opening lc0 in the command line.
 
 Note that the latest network is not always the strongest. To find a strong network ID, check the "Test30" tab in [this Google Doc](https://docs.google.com/spreadsheets/d/1XSJiCcQpCLv0fNwrUn7jXjdkZFU63YFEWpdXv6dSSg0/).
+## Get started analyzing positions
+* Open the lc0 application. 
+* Enter the command "go nodes 100" in the terminal. 
+* lc0 will begin a configuration process, which will only happen once. Then it will analyze the starting position for 100 nodes.
+* To increase the quality of analysis, use more nodes.
+* To analyse a position, type for example, "position startpos moves e2e4 e7e5", where the moves lead to the desired position. Then use "go nodes [number]" again.
 
 ## Debug
 * For easier debug, verify install by running from command line (cmd.exe)
