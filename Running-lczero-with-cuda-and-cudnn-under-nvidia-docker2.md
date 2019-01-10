@@ -1,5 +1,13 @@
 If you have nvidia-docker2 installed, it's possible to run lczero under a docker container while still leveraging all the speed advantages of CUDA and cuDNN.  See https://github.com/NVIDIA/nvidia-docker for instructions on setting up nvidia-docker2
 
+## tl;dr
+
+    docker run --runtime nvidia --rm -it vochicong/lc0-nvidia-docker
+
+will run lc0 in the pre-built Docker image ([Dockerfile](https://github.com/vochicong/lc0-nvidia-docker)).
+
+## A manual way
+
 You'll need a few things:
 
 Dockerfile:
