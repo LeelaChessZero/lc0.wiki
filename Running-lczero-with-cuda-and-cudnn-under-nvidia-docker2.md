@@ -4,7 +4,7 @@ If you have nvidia-docker2 installed, it's possible to run lczero under a docker
 
     docker run --runtime nvidia --rm -it vochicong/lc0-nvidia-docker
 
-will run lc0 in the pre-built Docker image ([Dockerfile](https://github.com/vochicong/lc0-nvidia-docker)).
+will run the latest release version of lc0 and the client in the pre-built Docker image ([Dockerfile](https://github.com/vochicong/lc0-nvidia-docker)).
 
 ## A manual way
 
