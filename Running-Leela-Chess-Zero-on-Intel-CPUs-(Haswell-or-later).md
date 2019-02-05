@@ -1,3 +1,5 @@
+Update:  The MKL version is useful for analysis, but is not fast enough to generate training games.
+
 If you have an newer intel CPU and no dedicated GPU, you can boost your nps by using Intel's Math Kernel Library. Please note that you should keep track of your CPU temperature to avoid overheating, especially if you have an older Haswell CPU. Windows Task Manager and [HWInfo64](https://www.hwinfo.com/download.php) are great tools for tracking your resource usage. This guide takes into account that you have already downloaded the most recent [cpu-win.zip](https://github.com/glinscott/leela-chess/releases) and extracted it.
 
 ***
