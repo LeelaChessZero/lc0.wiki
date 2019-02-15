@@ -114,3 +114,34 @@ Users who want to maximize their Google Cloud credits should use "pre-emptible" 
 However, restarting the pre-emptible instance after a shutdown is a 1-click operation from the Google management page (or one command using Google Cloud Shell) -- simply click on the particular instance and click **'Start'** and it will promptly restart again for another 24 hours.
 
 You can also restart your VM instance with one click from your smartphone using the [Google Console app](https://cloud.google.com/console-app/). 
+
+## Alternative instructions
+The above instructions are a bit old, so I (Tilps) decided to try and generate some new ones that might be slightly better.  Note that these have had minimal testing.  Just listing the differences to above for now.
+
+* **Boot disk**:
+    Click the 'Change' button and select **Intel® optimized Deep Learning Image: Base m19 (with Intel® MKL and CUDA 10.0)**. (Instead of ubuntu)
+
+* **Startup Script**:
+```bash
+#!/bin/bash
+echo "Installing driver"
+sudo /opt/deeplearning/install-driver.sh
+
+echo "Installing other"
+sudo apt-get install -y ninja-build libprotobuf-dev protobuf-compiler python3-pip
+sudo pip3 install meson
+sudo apt-get install -y clang-6.0
+
+echo "Installing lc0"
+rm -rf lc0 
+git clone --recurse-submodules https://github.com/LeelaChessZero/lc0.git
+cd lc0 && git checkout $(git tag --list |grep -v rc |tail -1)
+CC=clang-6.0 CXX=clang++-6.0 ./build.sh
+mv ./build/release/lc0 lc0
+
+echo "Downloading lczero client"
+sudo curl -s -L https://github.com/LeelaChessZero/lczero-client/releases/latest | egrep -o '/LeelaChessZero/lczero-client/releases/download/.*/client_linux' | head -n 1 | wget --base=https://github.com/ -i - -O client_linux && chmod +x client_linux
+
+echo "Running Leela Chess Zero"
+./client_linux --user googlecloud --password googlecloud
+``` 
