@@ -144,4 +144,6 @@ sudo curl -s -L https://github.com/LeelaChessZero/lczero-client/releases/latest 
 
 echo "Running Leela Chess Zero"
 ./client_linux --user googlecloud --password googlecloud
-``` 
+```
+
+* **GPU Type:** Consider T4 instead of v100, if you can get quota.  Rough estimate is that a 4vcpu/4G ram instance with 1 T4 is about 20% more games generated per dollar than same instance with a v100.  T4 is about half the speed - so you need 2 instances to get the same games/hour, but tbat is still cheaper than a single v100 instance.
