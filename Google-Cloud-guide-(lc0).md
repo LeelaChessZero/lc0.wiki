@@ -119,7 +119,7 @@ You can also restart your VM instance with one click from your smartphone using 
 The above instructions are a bit old, so I (Tilps) decided to try and generate some new ones that might be slightly better.  Note that these have had minimal testing.  Just listing the differences to above for now.
 
 * **Boot disk**:
-    Click the 'Change' button and select **Intel® optimized Deep Learning Image: Base m19 (with Intel® MKL and CUDA 10.0)**. (Instead of ubuntu)
+    Click the 'Change' button and select **Intel® optimized Deep Learning Image: Base m20 (with Intel® MKL and CUDA 10.0)**. (Instead of ubuntu)
 
 * **Startup Script**:
 ```bash
