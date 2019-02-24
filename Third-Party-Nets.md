@@ -1,4 +1,4 @@
-Outside the official training nets on http://lczero.org/networks and http://testserver.lczero.org/networks, some people are downloading the game data and training their own nets.
+Outside the official training nets on http://lczero.org/networks, some people are downloading the game data and training their own nets.
 
 * sergiovieri's nets: https://github.com/sergiovieri/lc0-training/tree/master/networks
 * scs-ben's nets: http://webphactory.net/lczero
