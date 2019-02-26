@@ -4,7 +4,7 @@
 *Long flag*|*UCI option*|*Short flag*|Description
 ---|---|---|---
 **--help**||**-h**|Show help and exit.
-**--weights**|**WeightsFile**|**-w**|Path from which to load network weights.<br/>Setting it to &lt;autodiscover&gt; makes it search in ./ and ./weights/ subdirectories for the latest (by file date) file which looks like weights.<br/>*Default value:*  &lt;autodiscover&gt;
+**<nobr>--weights</nobr>**|**WeightsFile**|**-w**|Path from which to load network weights.<br/>Setting it to &lt;autodiscover&gt; makes it search in ./ and ./weights/ subdirectories for the latest (by file date) file which looks like weights.<br/>*Default value:*  &lt;autodiscover&gt;
 **--backend**|**Backend**|**-b**|Neural network computational backend to use.<br/>*Default value:*  cudnn  <br/>*Allowed values:*  cudnn,cudnn\-fp16,openclblas,check,random,roundrobin,multiplexing,demux
 **--backend-opts**|**BackendOptions**|**-o**|Parameters of neural network backend. Exact parameters differ per backend.
 **--threads**|**Threads**|**-t**|Number of (CPU) worker threads to use.<br/>*Default value:*  2  <br/>*Minimum value:*  1  <br/>*Maximum value:*  128
