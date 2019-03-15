@@ -18,7 +18,7 @@ Can be downloaded from https://github.com/LeelaChessZero/lczero-client/releases
 * **Windows** --> client.exe
 * **Linux**   --> client_linux
 * **Mac**     --> client_mac
-(note: recent versions of engine package include client.exe)
+* Note: recent versions of engine package include client.exe
 ### Engine 
 * **Mac/Linux**  -->   must be compiled by user (refer to the [[README.md|https://github.com/LeelaChessZero/lc0]] in github )
 * **Windows**    -->   download the latest from https://github.com/LeelaChessZero/lc0/releases
