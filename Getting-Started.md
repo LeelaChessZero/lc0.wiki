@@ -4,10 +4,10 @@ Lc0 has three main parts:
 | NAME         | FILE     | Function                              | Needed for Contributing | Needed for Playing    |                                                                                                                   
 | ------------ | -------- | --------------------------------------| ----------------------- | --------------------- | 
 |**Engine**    | **lc0.exe**  | Does the tree search and calls the NN to get evaluations | **YES**       | **YES**   |
-|**Network (NN)**|Varies e.g. **weights_run1_20703.pb.gz**| Stores the Neural Net's evaluation function | **YES**   | **YES**|
+|**Network (NN)**|Varies e.g. **weights_run2_32930.pb.gz**| Stores the Neural Net's evaluation function | **NO**   | **YES**|
 |**Client**    | **client.exe**| Gets the latest network from the server, generates self-play games, and uploads the training data to the server | **YES** | **NO**|
 
-* To **help the project** by donating GPU time, you need all three of these, and you should run **client.exe**. The client will automatically run lc0.exe, and ask the server what to do. 
+* To **help the project** by donating GPU time, you need all three of these, and you should run **client.exe**. The client will automatically run lc0.exe, download the network for training, and ask the server what to do. 
 If this doesn't work right away try debugging by running lc0.exe  (see Debug section below).
 
 * To **play or analyze games** with Lc0, you don't need client.exe, but you do need the engine **lc0.exe** and a network file. The best way to do this is using a chess GUI. See the guide in [our blog](http://blog.lczero.org/2018/09/guide-setting-up-leela-on-chess-gui.html).
@@ -18,6 +18,7 @@ Can be downloaded from https://github.com/LeelaChessZero/lczero-client/releases
 * **Windows** --> client.exe
 * **Linux**   --> client_linux
 * **Mac**     --> client_mac
+(note: recent versions of engine package include client.exe)
 ### Engine 
 * **Mac/Linux**  -->   must be compiled by user (refer to the [[README.md|https://github.com/LeelaChessZero/lc0]] in github )
 * **Windows**    -->   download the latest from https://github.com/LeelaChessZero/lc0/releases
