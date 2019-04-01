@@ -28,7 +28,7 @@
 * Policy head: one 1x1 32 channel CNN + FC layer
 * Value head: Expected value (aka _V_)
 ## T30
-* 20x256 SE net
+* 20x256 net
 * Policy head: one 1x1 32 channel CNN + FC layer
 * Value head: Expected value (aka _V_)
 * FPU -1 absolute (from net ?????)
