@@ -1,12 +1,41 @@
-This page is **no longer maintained**. For new status:
-* See our [blog](https://blog.lczero.org)
-* [Discord chat](https://discord.gg/pKujYxD) #announcements and #dev-log have the most detailed updates. 
+* See also our [blog](https://blog.lczero.org)
+* [Discord chat](https://discord.gg/pKujYxD) #announcements and #dev-log have the most detailed updates.
 
-* The summary below mostly covers the main training pipeline. We are also preparing a [[transition|lc0 transition]] to a completely rewritten engine (lc0.exe). The main reason is for speed, up to 10X faster for Nvidia GPUs. 
-* For details of future plans, see our [projects](https://github.com/orgs/LeelaChessZero/projects/1) page.
-* For more detailed status updates, see our [Discord chat](https://discord.gg/pKujYxD) #annoucements and #dev-log.
+## T51
+* Same as T50, plus:
+* Improved settings for self-Elo matches
+* DTZ policy boost
+* FPU Reduction 0.5, 0 at root (instead of -1 absolute)
+* Improved settings for self-Elo matches
+## T50
+* 10x128 SE net
+* Policy head: two 3x3 80 channel CNN (same as AZ)
+* Value head: WDL
+* KLD (spend less time on obvious moves, more on surprising ones).
+* Did not use: Improved settings for self-Elo matches
+## T40
+* 20x256 SE net
+* Policy head: one 1x1 80 channel CNN + FC layer
+* Value head: Expected value (aka _V_)
+* Batch renorm added (after 41546)
+* Improved settings for self-Elo matches (after 41772)
+## T37
+* 10x128 SE net
+* Policy head: one 1x1 80 channel CNN + FC layer (more channels to be closer to AZ)
+* Value head: Expected value (aka _V_)
+## T35
+* 10x128 SE net
+* Policy head: one 1x1 32 channel CNN + FC layer
+* Value head: Expected value (aka _V_)
+## T30
+* 20x256 SE net
+* Policy head: one 1x1 32 channel CNN + FC layer
+* Value head: Expected value (aka _V_)
+* FPU -1 absolute (from net ?????)
 
-# Summary of major changes and milestones.
+# Older history
+
+## Summary of major changes and milestones.
 
 * 2018-06-10, ID 396: Switch main training pipeline to use scs-ben's bootstrapped net to try to shortcut fixing [rule50 issues](https://github.com/glinscott/leela-chess/issues/602). Elo dropped for awhile because of this transition, but tests show the rule50 issues are mostly gone.
 * 2018-06-05, ID 379: [rule50 plane normalized](https://github.com/glinscott/leela-chess/issues/602). Batch Norm Betas enabled. The main training pipeline is using these changes, but so far recovery from the rule50 norm fix is very slow. In parallel some 3rd parties (scs-ben, logosgg) are bootstrapping a 15x192 and a 20x256 net from existing data. And also the lc0 client is starting from scratch. After we observe progress on these we will decide how to proceed.

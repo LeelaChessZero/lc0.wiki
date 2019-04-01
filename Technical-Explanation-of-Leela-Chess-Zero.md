@@ -6,7 +6,7 @@ A nice pictorial [overview](https://applied-data.science/static/main/res/alpha_g
 
 Leela searches a tree of moves and game states. Each game state is a *node* in the tree, with an estimated value for that position, and a prioritized list of moves to consider (called the *policy* for that position). Traditional chess engines have a very-finely-crafted-by-humans value and policy generation system; unlike traditional engines, Leela uses its neural network trained without human knowledge for both value and policy generation. Then, Leela expands the tree to get a better understanding of the root node, the current position.
 
-Leela uses [PUCT](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.172.9450&rep=rep1&type=pdf) (Predictor + Upper Confidence Bound tree search). We evaluate new nodes by doing a *playout*: start from the root node (the current position), pick a move to explore, and repeat down the tree until we reach a game position that has not been examined yet (or a position that ends the game, called a *terminal node*). We expand the tree with that new position (assuming non-terminal node) and use the neural network to create a first estimate of the value for the position as well as the policy for continuing moves. In Leela, a policy for a node is a list of moves and a probability for each move. The probability specifies the odds that an automatic player that executes the policy will make that move. After this node is added to the tree, *backpropagate* that new *value* to all nodes visited during this playout. This slowly improves the value estimation of different paths through the game tree.
+Leela uses [PUCT](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.172.9450&rep=rep1&type=pdf) (Predictor + Upper Confidence Bound tree search). We evaluate new nodes by doing a *playout*: start from the root node (the current position), pick a move to explore, and repeat down the tree until we reach a game position that has not been examined yet (or a position that ends the game, called a *terminal node*). We expand the tree with that new position (assuming non-terminal node) and use the neural network to create a first estimate of the value for the position as well as the policy for continuing moves. In Leela, a policy for a node is a list of moves and a probability for each move. The probability specifies the odds that an automatic player that executes the policy will make that move. After this node is added to the tree, *backup* that new *value* to all nodes visited during this playout. This slowly improves the value estimation of different paths through the game tree.
 
 When a move is actually played on the board, the chosen move is made the new root of the tree. The old root and the other children of that root node are erased. 
 
@@ -14,8 +14,10 @@ This is the same search specified by the AGZ paper, [PUCT](http://citeseerx.ist.
 
 ## Glossary
 * _20x256_: Shorthand for the size of the NN. 20 _residual blocks_ and 256 _filters_.
-* _Backpropagation_: After a playout reaches a terminal nodes, and the NN is called, take _V_ and average this into the _Q_ of all nodes visited to reach that position.
+* _Backup_: After a playout reaches a terminal nodes, and the NN is called, take _V_ and average this into the _Q_ of all nodes visited to reach that position.
 * _Batch Size_: How many positions the GPU can train on simultaneously. Set as large as your GPU can handle.
+* [_Batch normalization_](https://arxiv.org/abs/1502.03167): Normalize channel outputs to have variance near 1 and outputs near 0.
+* [_Batch Renormalization_](https://arxiv.org/abs/1702.03275): Better but more complicated way for training to measure normalization statistics. Added during T40 to help fix Pawn promotion issues.
 * _Bestmove_: Picks the move with the most visits. `randomize` or `tempdecay` options allow picking lower moves for variety.
 * _Block_: See _Residual Block_.
 * _CNN_: Convolutional Neural Network. The largest part of Lc0's NN uses this architecture, which convolves (slides) several 3x3xN filters across the entire board.
