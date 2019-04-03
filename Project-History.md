@@ -4,14 +4,15 @@
 ## T51
 * Same as T50, plus:
 * Improved settings for self-Elo matches
-* DTZ policy boost
-* FPU Reduction 0.5, 0 at root (instead of -1 absolute)
-* Improved settings for self-Elo matches
+* Batch renorm from the start (and practice tuning hyperparams)
+* FPU Reduction 0.5, 0 at root instead of -1 absolute
+* DTZ policy boost (try to reduce endgame trolling)
 ## T50
 * 10x128 SE net
 * Policy head: two 3x3 80 channel CNN (same as AZ)
-* Value head: WDL
+* Value head: WDL (Win-Draw-Loss outputs instead of a single _Q_ output)
 * KLD (spend less time on obvious moves, more on surprising ones).
+* Batch renorm added (after ?)
 * Did not use: Improved settings for self-Elo matches
 ## T40
 * 20x256 SE net
@@ -31,7 +32,7 @@
 * 20x256 net
 * Policy head: one 1x1 32 channel CNN + FC layer
 * Value head: Expected value (aka _V_)
-* FPU -1 absolute (from net ?????)
+* FPU -1 absolute (from net ?)
 
 # Older history
 
