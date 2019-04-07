@@ -52,6 +52,7 @@ Despite all this, some of the best net of each training run have been identified
   * [Edosan](https://www.twitch.tv/edosani)
   * [Dubslow](https://twitch.tv/dubslow)
   * [potato_chess](https://twitch.tv/potato_chess)
+  * [WutangRZA](https://www.twitch.tv/thewutangrza)
 * [See competition games against other engines](http://legacy-tcec.chessdom.com/archive.php) 
   * Lc0 played against other strong engines in [[TCEC]] future seasons will likely feature Leela again, and can be viewed live at the [TCEC website](https://tcec.chessdom.com/) and on [Twitch](https://www.twitch.tv/tcec_chess_tv).
   * Lc0 also played at [[CCCC]] (https://www.chess.com/computer-chess-championship)
