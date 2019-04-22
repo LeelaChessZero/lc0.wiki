@@ -1,12 +1,17 @@
 * See also our [blog](https://blog.lczero.org)
 * [Discord chat](https://discord.gg/pKujYxD) #announcements and #dev-log have the most detailed updates.
 
+## T52
+* Same as T51, plus:
+* mask_legal_moves: Don't require the NN to output zeros for illegal moves.
+* DTZ policy boost off from the start.
 ## T51
 * Same as T50, plus:
 * Improved settings for self-Elo matches
 * Batch renorm from the start (and practice tuning hyperparams)
 * FPU Reduction 0.5, 0 at root instead of -1 absolute
 * DTZ policy boost (try to reduce endgame trolling)
+  * Disabled later in the run due to complications interacting with KLD.
 ## T50
 * 10x128 SE net
 * Policy head: two 3x3 80 channel CNN (same as AZ)
