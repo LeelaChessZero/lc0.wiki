@@ -1,5 +1,6 @@
 Outside the official training nets on http://lczero.org/networks, some people are downloading the game data and training their own nets.
 
+* jhorthos's T40 experiment net: http://hforsten.com/leelaz/JH.T6.532.pb.gz
 * jjosh's Leelenstein: https://www.patreon.com/jjosh
 * sergiovieri's nets: https://github.com/sergiovieri/lc0-training/tree/master/networks
 * scs-ben's nets: http://webphactory.net/lczero
