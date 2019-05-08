@@ -14,26 +14,25 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 * First [download a copy of the latest notebook](https://cdn.discordapp.com/attachments/427066771627966466/508693534547771441/lc0_v6.ipynb)
 (Here are the old [v5](https://cdn.discordapp.com/attachments/427066771627966466/501185896511438860/lc0_v5.ipynb) and [v4](https://cdn.discordapp.com/attachments/425419999096733706/474576119996219402/lc0_v4.ipynb) notebooks).
 * Sign in to your Google account and [open Google Colab](https://colab.research.google.com/notebooks/welcome.ipynb).
-
-  ![Screenshot of a previous version of the Notebook](https://i.imgur.com/WFpn2FO.jpg)
 * In the menu, choose **File** -> **Upload notebook…** and upload the notebook.
+  ![Screenshot of the lc0_v6 notebook](https://i.imgur.com/5rLpKYP.png)
 * **Optional**: When the notebook has opened, scroll down to the second last cell and there replace ...
 
-  `!cd lc0/build && ./client_linux --user 'Google Colab' --password googlecolab >/dev/null`
+  `!cd lc0/build && ./client_linux **--user 'Google Colab' --password googlecolab** >/dev/null`
 
   ... with ...
 
-  `!cd lc0/build && ./client_linux --user 'yournick' --password yourpassword >/dev/null`
+  `!cd lc0/build && ./client_linux **--user 'yournick' --password yourpassword** >/dev/null`
 
   Here `yournick` and `yourpassword` can be freely chosen. Your nick will then be listed on http://lczero.org/ and you can click on it and replay all games you contributed. You dont need to change the nick and password. If you keep it as it is the games will be appended to [The Google Colab User on lczero.org](http://lczero.org/user/Google%20Colab). Changing the password is just helpful the first time, to test if your games are actually relayed.
   
-* **Optional**: If you want to see the complete output, remove the `> /dev/null` at the end. It will then log each ponder line. **Notice that this will cause a lot internet traffic - around 20 GB per month if you let it run nonstop.**
+* **Optional**: If you want to see the complete output, remove the `> /dev/null` at the end. It will then log each ponder line. **Notice that this will cause a lot internet traffic - around 20 GB per month if you would let it run nonstop.**
 
 * Finally, click **Runtime** -> **Run All**, which will run each of the cells in order. This will take around 10 minutes to complete.
 
 If everything has gone well, you should see similar output as shown in the image below (it may take a minute or two until you see the first line):
 
-![Screenshot of running games](https://i.imgur.com/CvIm0zj.jpg)
+![Screenshot of the cell running the games](https://i.imgur.com/JXQugAR.png)
 
 Note: Google offers **unlimited access to its GPUs**, but each session will **stop running after 12 hours of use and need to be restarted**. The animated spinning "stop" symbol will turn into a static red "play" symbol when the cell has stopped. You can restart with **Runtime** -> **Restart Runtime** followed by **Runtime** -> **Run All**. A simple macro would work to automate the restarting process. 
 
