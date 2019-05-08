@@ -18,11 +18,11 @@ Each session will **stop running after 12 hours of use and needs to be restarted
   ![Screenshot of the lc0_v6 notebook](https://i.imgur.com/5rLpKYP.png)
 * **Optional**: When the notebook has opened, scroll down to the second last cell and there replace ...
 
-  `!cd lc0/build && ./client_linux **--user 'Google Colab' --password googlecolab** >/dev/null`
+  `!cd lc0/build && ./client_linux --user 'Google Colab' --password googlecolab >/dev/null`
 
   ... with ...
 
-  `!cd lc0/build && ./client_linux **--user 'yournick' --password yourpassword** >/dev/null`
+  `!cd lc0/build && ./client_linux --user 'yournick' --password yourpassword >/dev/null`
 
   Here `yournick` and `yourpassword` can be freely chosen. Your nick will then be listed on http://lczero.org/ and you can click on it and replay all games you contributed. You dont need to change the nick and password. If you keep it as it is the games will be appended to [The Google Colab User on lczero.org](http://lczero.org/user/Google%20Colab). Changing the password is just helpful the first time, to test if your games are actually relayed.
   
