@@ -31,7 +31,7 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 
 If everything has gone well, you should see similar output as shown in the image below (it may take a minute or two until you see the first line):
 
-![Screenshot of the cell running the games](https://i.imgur.com/JXQugAR.png)
+![Screenshot of the cell running the games](https://i.imgur.com/JScyZEh.png)
 
 Note: Google offers **unlimited access to its GPUs**, but each session will **stop running after 12 hours of use and need to be restarted**. The animated spinning "stop" symbol will turn into a static red "play" symbol when the cell has stopped. You can restart with **Runtime** -> **Restart Runtime** followed by **Runtime** -> **Run All**. A simple macro would work to automate the restarting process. 
 
@@ -49,7 +49,7 @@ A session will also stop if you close the browser tab running Colab (about ~1.5 
 
   ... or **"failed to assign a backend"** popup ...
 
-  ![No GPUs](https://i.imgur.com/UI63IrA.png)
+  ![No GPUs](https://i.imgur.com/n3RQOga.png)
 
   ... then this means there are no GPUs available on Google Colab. Try **Runtime** -> **Restart Runtime** and running again, or **kill the entire VM** with `!kill -9 -1` and try again (VM may take 5 minutes to restart after being killed). **As Google Colab has a limited number of free GPUs, you may just have to try again another time.**
 
