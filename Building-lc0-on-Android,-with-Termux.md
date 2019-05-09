@@ -1,6 +1,9 @@
 
 # Building lc0 on Android, with Termux
 
+*Warning*: This document is almost certainly about to change, as more Android build integration enters the main repository. That would simplify the instructions given here and maybe even render them useless.
+{: .alert .alert-warning} 
+
 This is a quick way of compiling lc0 on Android by using Termux, it might not be the best way to do it but it works now. First, install Termux from Google Play:
 
 [https://play.google.com/store/apps/details?id=com.termux](https://play.google.com/store/apps/details?id=com.termux)
@@ -33,18 +36,25 @@ cd lc0
 git submodule update --init --recursive
 ```
 
-## Tweak some params and build
+## Tweak some parameters and build
 
-Now you should open the file meson.build, find and comment or delete the following line, this is needed because the clang used does not recognize "native" as a valid architecture
+Now you should open the file `meson.build`, find and comment or delete the following line, this is needed because the clang used does not recognize "native" as a valid architecture
 
 ```
 # add_project_arguments('-march=native', language : 'cpp')
 ```
 
-Also you must pass a flag for enabling the log library for Android:
+Also you need to enable the log library for Android. Just find the following two lines inside the same file `meson.build`:
 
 ```
-export LDFLAGS=-llog
+# Third party files.
+ includes += include_directories('third_party', is_system: true)
+```
+
+you should keep them, and add this one line below:
+
+```
+add_global_link_arguments('-llog', language:'cpp')
 ```
 
 Now you can start the build process, it will take a long time depending on your phone.
@@ -63,6 +73,28 @@ You can test the binary right away from Termux. It just needs a weights file, le
 lc0/build/release/lc0 benchmark -w /sdcard/11258-48x5-se.pb.gz
 ```
 
+## Building the OpenCL back-end
+
+This step is optional and requires a little more knowledge of your Android system, also a phone that supports OpenCL. First get these three things:
+
+* Locate the library libOpenCL.so and remember its path, usually it's on `/system/vendor/lib64`
+* Locate the library liblzma.so and remember its path, usually `/system/lib64/`
+* Get the OpenCL headers from here [https://github.com/KhronosGroup/OpenCL-Headers](https://github.com/KhronosGroup/OpenCL-Headers) expand & copy them let's say on the parent folder of your lc0 source. Remember its relative path, for example `../include/`
+
+Now get back to editing `meson.build` file, find the line reading `# Third party files.` you edited on a previous step and add this new line below:
+
+```
+add_project_link_arguments('/system/lib64/liblzma.so', language:'cpp')
+```
+
+but you should replace the path with the exact one you've got for the libzma library. Now there is a longer command for performing the build:
+
+```
+CC=clang CXX=clang++ ./build.sh -Ddefault_library=static -Dopencl_include=../include/ -Dopencl_libdirs=/system/vendor/lib64
+```
+
+replacing the two paths for the include and lib dirs. That's it, if the build succeeds you'll have the OpenCL back-end as the default one.
+
 ## Issues
 
 The generated binary is dynamically linked. Most chess GUIs will fail when loading it because they'll be missing the libraries it has in the Termux environment. Even when you copy the libraries along with the binary, the GUIs won't search the libraries on the current path. In my phone the dependencies are the following:
@@ -79,7 +111,7 @@ libdl.so
 
 The solution is to make a static-linked binary. I tried passing -static on LDFLAGS but then more errors appeared.
 
-## Furure work
+## Future work
 
 The ideal outcome of this is to generate an installable package that's compatible with Android chess GUIs, for example by implementing the Open Exchange Protocol for engines [https://github.com/garawaa/chessenginesupport-androidlib/](https://github.com/garawaa/chessenginesupport-androidlib/)
 
