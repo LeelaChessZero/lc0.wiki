@@ -5,6 +5,7 @@
 * Same as T51, plus:
 * mask_legal_moves: Don't require the NN to output zeros for illegal moves.
 * DTZ policy boost off from the start.
+* [Q_ratio](https://blog.lczero.org/2018/10/understanding-training-against-q-as.html) where the training target becomes q_ratio • q + (1-q_ratio) • z
 ## T51
 * Same as T50, plus:
 * Improved settings for self-Elo matches
