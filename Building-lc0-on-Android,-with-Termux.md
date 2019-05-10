@@ -1,6 +1,4 @@
 
-# Building lc0 on Android, with Termux
-
 *Warning: This document is almost certainly about to change as more Android build integration enters the main repository, see [https://github.com/LeelaChessZero/lc0/pull/848](https://github.com/LeelaChessZero/lc0/pull/848)). That would simplify the instructions given here and maybe even render them useless.*
 
 This is a quick way of compiling lc0 on Android by using Termux, it might not be the best way to do it but it works now. First, install Termux from Google Play:
