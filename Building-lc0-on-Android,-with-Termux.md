@@ -1,8 +1,7 @@
 
 # Building lc0 on Android, with Termux
 
-*Warning*: This document is almost certainly about to change, as more Android build integration enters the main repository. That would simplify the instructions given here and maybe even render them useless.
-{: .alert .alert-warning} 
+*Warning: This document is almost certainly about to change, as more Android build integration enters the main repository. That would simplify the instructions given here and maybe even render them useless.*
 
 This is a quick way of compiling lc0 on Android by using Termux, it might not be the best way to do it but it works now. First, install Termux from Google Play:
 
@@ -87,13 +86,13 @@ Now get back to editing `meson.build` file, find the line reading `# Third party
 add_project_link_arguments('/system/lib64/liblzma.so', language:'cpp')
 ```
 
-but you should replace the path with the exact one you've got for the libzma library. Now there is a longer command for performing the build:
+but you should replace the path with the exact one you've got for the `libzma` library. Now there is a longer command for performing the build:
 
 ```
 CC=clang CXX=clang++ ./build.sh -Ddefault_library=static -Dopencl_include=../include/ -Dopencl_libdirs=/system/vendor/lib64
 ```
 
-replacing the two paths for the include and lib dirs. That's it, if the build succeeds you'll have the OpenCL back-end as the default one.
+replacing the two paths for the include and lib dirs with your own. That's it, if you got all the paths right there's a good chance the build will succeed and you'll have a working OpenCL back-end.
 
 ## Issues
 
