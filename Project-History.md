@@ -2,7 +2,7 @@
 * [Discord chat](https://discord.gg/pKujYxD) #announcements and #dev-log have the most detailed updates.
 
 ## T53
-* Same as T52, plus:
+Same as T52, plus:
 * Endgame temperature 0
 ## T52
 * Same as T51, plus:
