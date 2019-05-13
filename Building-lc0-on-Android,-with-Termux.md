@@ -1,7 +1,14 @@
+<div align="middle">
+<img src="https://user-images.githubusercontent.com/12534727/57578012-ec787100-7451-11e9-9afe-eaf2b7b6d3e8.jpg" width="250" alt="DroidFish running Lc0" />
+</div>
 
-*Warning: This document is almost certainly about to change as more Android build integration enters the main repository, see [https://github.com/LeelaChessZero/lc0/pull/848](https://github.com/LeelaChessZero/lc0/pull/848)). That would simplify the instructions given here and maybe even render them useless.*
+This is a quick way of compiling lc0 on Android by using Termux, it might not be the best way to do it but it works now. **Important**: Follow the PR below to stay up to date with the latest developments.
 
-This is a quick way of compiling lc0 on Android by using Termux, it might not be the best way to do it but it works now. First, install Termux from Google Play:
+[https://github.com/LeelaChessZero/lc0/pull/848](https://github.com/LeelaChessZero/lc0/pull/848)
+
+## Start Here
+
+First, install Termux from Google Play:
 
 [https://play.google.com/store/apps/details?id=com.termux](https://play.google.com/store/apps/details?id=com.termux)
 
@@ -113,3 +120,9 @@ The solution is to make a static-linked binary. I tried passing -static on LDFLA
 The ideal outcome of this is to generate an installable package that's compatible with Android chess GUIs, for example by implementing the Open Exchange Protocol for engines [https://github.com/garawaa/chessenginesupport-androidlib/](https://github.com/garawaa/chessenginesupport-androidlib/)
 
 It's really a very straightforward implementation. Libraries and dependent files remain something to be tested.
+
+## DroidFish
+
+Here's a quick fork of DroidFish that you could use to test Lc0 on Android:
+
+[https://github.com/lealgo/droidfish/tree/load-libs](https://github.com/lealgo/droidfish/tree/load-libs)
