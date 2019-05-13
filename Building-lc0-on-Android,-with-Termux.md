@@ -126,3 +126,12 @@ It's really a very straightforward implementation. Libraries and dependent files
 Here's a quick fork of DroidFish that you could use to test Lc0 on Android:
 
 [https://github.com/lealgo/droidfish/tree/load-libs](https://github.com/lealgo/droidfish/tree/load-libs)
+
+I made a beta release of the app for those who can't setup Eclipse/Android Studio. Grab the apk from [https://github.com/lealgo/droidfish/releases/tag/1.74-lc0](https://github.com/lealgo/droidfish/releases/tag/1.74-lc0) and follow this:
+
+* side-load the provided apk to your phone as usual, enabling the install from unknown sources, if you don't trust this apk you'll have to build it from source.
+* put lc0's binary in your phone storage, the path is DroidFish/uci as for other engines
+* put its libraries (see the wiki above) and the weights file in DroidFish/lib, create the lib folder if it doesn't exist.
+* open DroidFish and select the lc0 engine.
+
+That should work. Use a small network for higher, workable nps!
