@@ -144,7 +144,7 @@ cp /data/data/com.termux/files/usr/lib/libandroid-support.so .
 cp /data/data/com.termux/files/usr/lib/libgfortran.so.5 .
 cp /data/data/com.termux/files/usr/lib/libc++_shared.so .
 ```
-* Copy the network weights file to DroidFish/lib. Use a small network like 48x5 for higher nps!
+* Copy the network weights file to DroidFish/lib. Use a small network like 48x5 from [https://github.com/dkappe/leela-chess-weights/wiki/Distilled-Networks](here) for higher nps!
 
 Now open DroidFish and select the lc0 engine. That should work.
 
