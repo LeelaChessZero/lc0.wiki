@@ -132,7 +132,8 @@ I made a beta release of the app for those who can't setup Eclipse/Android Studi
 * Side-load the provided apk to your phone as usual, enabling the install from unknown sources, if you don't trust this apk you'll have to build it from source.
 * Put lc0's binary in your phone storage, the path is DroidFish/uci as for other engines. From Termux:
 ```
-cp build/release/lc0 /sdcard/DroidFish/uci
+cd
+cp lc0/build/release/lc0 /sdcard/DroidFish/uci
 ```
 * Copy its dependent libraries and into DroidFish/lib, create the lib folder if it doesn't exist:
 ```
