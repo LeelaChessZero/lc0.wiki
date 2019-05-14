@@ -129,7 +129,7 @@ Here's a quick fork of DroidFish that you could use to test Lc0 on Android:
 
 I made a beta release of the app for those who can't setup Eclipse/Android Studio. Grab the apk from [https://github.com/lealgo/droidfish/releases/tag/1.74-lc0](https://github.com/lealgo/droidfish/releases/tag/1.74-lc0) and follow this:
 
-* Side-load the provided apk to your phone as usual, enabling the install from unknown sources and deactivate "Play Protect" before installing the apk, according to @kiudee. If you don't trust this apk you'll have to build it from source.
+* Side-load the provided apk to your phone, enabling the install from unknown sources (also deactivate "Play Protect" before installing the apk, according to @kiudee who tested). If you don't trust this apk you'll have to build from source.
 * Put lc0's binary in your phone storage, the path is DroidFish/uci as for other engines. From Termux:
 ```
 cd
