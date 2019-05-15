@@ -85,20 +85,20 @@ Most of the options should be left default. Here are some common ones you might 
 TBD: If you have multiple GPUs, you can use these with e.g. `--backend=?? --backend-opts=??`
 
 ## How does Lc0 calculate the cp eval?
-Lc0 uses an average expected score _Q_ in the range [-1,1]. This expected score is converted to a traditional centi-pawn (cp) eval using this formula: `cp = 290.680623072 * tan(1.548090806 * _Q_)`. 
+Lc0 uses an average expected score _Q_ in the range [-1,1]. This expected score is converted to a traditional centi-pawn (cp) eval using this formula: `cp = 111.714640912 * tan(1.5620688421 * Q)`. 
 
-| (Q+1)/2 |cp|
+| (Q+1)/2 | cp/100 |
 | - | - |
-|0.50|0.00|
-|0.55|0.45|
-|0.60|0.93|
-|0.65|1.46|
-|0.70|2.07|
-|0.75|2.84|
-|0.80|3.89|
-|0.85|5.49|
-|0.90|8.42|
-|0.95|16.20|
-|1.00|128.00|
+| 0.50 | 0.00 |
+| 0.55 | 0.18 |
+| 0.60 | 0.36 |
+| 0.65 | 0.57 |
+| 0.70 | 0.81 |
+| 0.75 | 1.11 |
+| 0.80 | 1.52 |
+| 0.85 | 2.16 |
+| 0.90 | 3.36 |
+| 0.95 | 6.71 |
+| 1.00 | 128.00 |
 
 ***
