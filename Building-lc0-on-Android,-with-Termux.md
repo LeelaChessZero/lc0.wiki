@@ -79,7 +79,7 @@ lc0/build/release/lc0 benchmark -w /sdcard/11258-48x5-se.pb.gz
 
 ## Building the OpenCL back-end
 
-This step is optional and requires a little more knowledge of your Android system, also a phone that supports OpenCL. First get these three things:
+This step is **optional** and requires a little more knowledge of your Android system, also a phone that supports OpenCL. First get these three things:
 
 * Locate the library libOpenCL.so and remember its path, usually it's on `/system/vendor/lib64`
 * Locate the library liblzma.so and remember its path, usually `/system/lib64/`
