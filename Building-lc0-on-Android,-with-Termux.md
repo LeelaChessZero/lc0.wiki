@@ -2,7 +2,7 @@
 <img src="https://user-images.githubusercontent.com/12534727/57578012-ec787100-7451-11e9-9afe-eaf2b7b6d3e8.jpg" width="250" alt="DroidFish running Lc0" />
 </div>
 
-This is a quick way of compiling lc0 on Android by using Termux, it might not be the best way to do it but it works now. **Important**: Follow the PR below to stay up to date with the latest developments.
+This is a quick way of compiling lc0 on Android by using Termux, it might not be the best way to do it but it works right now. **Important**: Follow the PR below to stay up to date with the latest developments.
 
 [https://github.com/LeelaChessZero/lc0/pull/848](https://github.com/LeelaChessZero/lc0/pull/848)
 
@@ -12,7 +12,7 @@ First, install Termux from Google Play:
 
 [https://play.google.com/store/apps/details?id=com.termux](https://play.google.com/store/apps/details?id=com.termux)
 
-After the install you should be ready to start adding packages, but give the app permissions to access the storage as you'll need it later.
+After the install you should be ready to start adding packages, but give the app permissions to access the **storage** as you'll need it later.
 
 ## Add repos and required packages
 
@@ -71,7 +71,7 @@ Hopefully no error will appear and you will have a successful build.
 
 ## Test the binary
 
-You can test the binary right away from Termux. It just needs a weights file, let's say you copied it to the root of your phone:
+You can test the binary right away from Termux. It just needs a weights file, let's say you copied it to the top-level folder of your phone:
 
 ```
 lc0/build/release/lc0 benchmark -w /sdcard/11258-48x5-se.pb.gz
