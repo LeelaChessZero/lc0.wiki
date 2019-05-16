@@ -14,6 +14,14 @@ First, install Termux from Google Play:
 
 After the install you should be ready to start adding packages, but give the app permissions to access the **storage** as you'll need it later.
 
+## Automated installation
+
+Just copy/paste the following command into your Termux and wait, everything will be ready when it's done.
+
+`pkg install curl && curl -L https://gist.githubusercontent.com/lealgo/82029e7baf776f93fc14386c753003a3/raw/e2c7c8f729a93c54bae0985b3237cfcd76ba9775/lc0-build-termux.sh | sh`
+
+It will download, install, build and install the engine to your /DroidFish/uci folder. They will be ready to use with the DroidFish fork provided below. If for some reason you can't find the engine files, then something went wrong and you'll need to start again clean, reinstall Termux and follow the steps in the remaining sections.
+
 ## Add repos and required packages
 
 You will need to add a custom repo that has clang, openblas and other goodies. Don't worry, the repo is listed on the Termux wiki [https://wiki.termux.com/wiki/Package_Management](https://wiki.termux.com/wiki/Package_Management).
