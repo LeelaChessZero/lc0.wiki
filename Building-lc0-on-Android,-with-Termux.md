@@ -12,7 +12,7 @@ First, install Termux from Google Play:
 
 [https://play.google.com/store/apps/details?id=com.termux](https://play.google.com/store/apps/details?id=com.termux)
 
-After the install you should be ready to start adding packages.
+After the install you should be ready to start adding packages, but give the app permissions to access the storage as you'll need it later.
 
 ## Add repos and required packages
 
