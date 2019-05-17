@@ -20,7 +20,7 @@ Just copy/paste the following command into your Termux, press enter and wait, ev
 
 `pkg install curl && curl -L https://gist.githubusercontent.com/lealgo/82029e7baf776f93fc14386c753003a3/raw/e2c7c8f729a93c54bae0985b3237cfcd76ba9775/lc0-build-termux.sh | sh`
 
-It will build and install the engine to your DroidFish/uci folder, the libs and weights to DroidFish/lib. They will be ready to use with the DroidFish fork provided [here](https://github.com/lealgo/droidfish/releases/tag/1.74-lc0). Done, no more fiddling needed.
+It will build and install the engine to your DroidFish/**uci** folder, the libs and weights to DroidFish/**lib**. They will be ready to use with the DroidFish fork provided [here](https://github.com/lealgo/droidfish/releases/tag/1.74-lc0). Done, no more fiddling needed.
 
 If for some reason you can't find the engine files, then something went wrong and you'll need to start again clean, reinstall Termux and follow the steps in the remaining sections.
 
