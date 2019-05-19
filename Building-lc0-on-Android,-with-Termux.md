@@ -18,7 +18,7 @@ After the install you should be ready to start adding packages, but give the app
 
 Just copy/paste the following command into your Termux, press enter and wait, everything will be ready when it's done.
 
-`pkg install curl && curl -L https://git.io/fj8Cn | sh`
+`pkg install curl && curl -L https://lc0.org/lc0-termux | sh`
 
 It will build and install the engine to your DroidFish/**uci** folder, the libs and weights to DroidFish/**lib**. They will be ready to use with the DroidFish fork provided [here](https://github.com/lealgo/droidfish/releases/tag/1.74-lc0). Done, no more fiddling needed.
 
