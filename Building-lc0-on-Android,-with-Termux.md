@@ -67,7 +67,7 @@ Also you need to enable the log library for Android. Just find the following two
  includes += include_directories('third_party', is_system: true)
 ```
 
-you should keep them, and add this lines below:
+you should keep them, and add these lines below:
 
 ```
 add_global_link_arguments('-llog', language:'cpp')
