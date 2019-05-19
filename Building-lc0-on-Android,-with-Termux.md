@@ -67,10 +67,11 @@ Also you need to enable the log library for Android. Just find the following two
  includes += include_directories('third_party', is_system: true)
 ```
 
-you should keep them, and add this one line below:
+you should keep them, and add this lines below:
 
 ```
 add_global_link_arguments('-llog', language:'cpp')
+add_global_link_arguments('-latomic', language:'cpp')
 ```
 
 Now you can start the build process, it will take a long time depending on your phone.
@@ -93,8 +94,8 @@ lc0/build/release/lc0 benchmark -w /sdcard/11258-48x5-se.pb.gz
 
 This step is **optional** and requires a little more knowledge of your Android system, also a phone that supports OpenCL. First get these three things:
 
-* Locate the library libOpenCL.so and remember its path, usually it's on `/system/vendor/lib64`
-* Locate the library liblzma.so and remember its path, usually `/system/lib64/`
+* Locate the library libOpenCL.so and remember its path, usually it's on `/system/vendor/lib64` or `/system/lib`
+* Locate the library liblzma.so and remember its path, usually `/system/lib64` or `/system/lib`
 * Get the OpenCL headers from here [https://github.com/KhronosGroup/OpenCL-Headers](https://github.com/KhronosGroup/OpenCL-Headers) expand & copy them let's say on the parent folder of your lc0 source. Remember its relative path, for example `../include/`
 
 Now get back to editing `meson.build` file, find the line reading `# Third party files.` you edited on a previous step and add this new line below:
