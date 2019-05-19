@@ -125,8 +125,6 @@ libm.so
 libdl.so
 ```
 
-The solution is to make a static-linked binary. I tried passing -static on LDFLAGS but then more errors appeared.
-
 ## Future work
 
 The ideal outcome of this is to generate an installable package that's compatible with Android chess GUIs, for example by implementing the Open Exchange Protocol for engines [https://github.com/garawaa/chessenginesupport-androidlib/](https://github.com/garawaa/chessenginesupport-androidlib/)
