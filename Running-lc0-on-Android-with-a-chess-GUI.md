@@ -1,4 +1,6 @@
-Follow these simple steps and you'll be running lc0 on your Android device. No root needed. Just the right engine, a weights file and a chess GUI.
+Follow these simple steps and you'll be running lc0 on your Android device. No root needed. Just the right engine, a weights file and a chess GUI. Here's a small video of the steps just in case you need to see it in action:
+
+https://streamable.com/fozkg
 
 ## Get lc0 for Android
 
