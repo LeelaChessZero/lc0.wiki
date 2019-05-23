@@ -10,7 +10,7 @@ If your device supports 64 bits then choose this one:
 
 https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip
 
-For more information about the above builds, checkout this PR: https://github.com/LeelaChessZero/lc0/pull/848
+If you want to read more information about the above builds, browse this PR: https://github.com/LeelaChessZero/lc0/pull/848
 
 ## Select a network weights file
 
