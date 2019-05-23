@@ -1,0 +1,43 @@
+Follow these simple steps and you'll be running lc0 on your Android device. No root needed. Just the right engine, a weights file and a chess GUI.
+
+## Get lc0 for Android
+
+Android builds are not official yet, but there are some that you could try. First lookup the architecture of your Android device and if it's 32 bits, choose this first build:
+
+https://github.com/LeelaChessZero/lc0/files/3198046/lc0-blas-armv7.zip
+
+If your device supports 64 bits then choose this one:
+
+https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip
+
+For more information about the above builds, checkout this PR: https://github.com/LeelaChessZero/lc0/pull/848
+
+## Select a network weights file
+
+The regular nets will work just fine, get one from the usual place:
+
+http://lczero.org/networks
+
+But you could choose a small network like these ones, that will be faster:
+
+https://github.com/dkappe/leela-chess-weights/wiki/Distilled-Networks
+
+## Choose a GUI
+
+Any GUI that supports setting the UCI Options should do. There are not too many that fully supports that, but I've tried with DroidFish and it works quite good:
+
+https://play.google.com/store/apps/details?id=org.petero.droidfish
+
+## Install the GUI and copy the engine
+
+You'll need to install DroidFish and give it access to the storage. Then unzip the lc0 engine downloaded in the first step and copy it to the DroidFish/uci folder on your Android device. After that, just open DroidFish and select the engine lc0. But don't start analysis/play yet as you'll have to configure it first.
+
+## Configure the engine
+
+The auto-discover feature for the weights file won't work on Android. That's why it's compulsory to provide the engine with the path to the weights file. I advise you to use a file manager app that allows copying the full path of a file. Like this one:
+
+https://play.google.com/store/apps/details?id=com.mi.android.globalFileexplorer
+
+Navigate to the weights file you downloaded and copy its full path. Then paste it to the engine options, it's the first one.
+
+If you followed until now then you should have an engine working. Start analysis and watch.
