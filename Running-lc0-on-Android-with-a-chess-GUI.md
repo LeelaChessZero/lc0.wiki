@@ -20,9 +20,9 @@ If you need more options, check out the following table with the test builds pos
 | aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3195564/lc0-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3217283/lc0-eigen-aarch64.zip)    |
 | cortex a57  |   [link](https://github.com/LeelaChessZero/lc0/files/3218890/lc0-opencl-cortexa57.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3217261/lc0-blas-cortexa57.zip)         |   [link](https://github.com/LeelaChessZero/lc0/files/3218822/lc0-eigen-cortexa57.zip)   |
 
-It's better to try first the BLAS and Eigen links, as the OpenCL ones are a little more heavy and they have some extra requirements:
-* Device with OpenCL (linked to version 2.0)
-* Long delay on first start of the engine because of the OpenCL tuner.
+It's better to try first the BLAS and Eigen links, as the OpenCL ones are heavier and they also have some extra requirements:
+* Device with OpenCL support (builds are linked to OpenCL version 2.0)
+* Expect a very long delay on the first start of the engine and when a different network size is tried. This happens because the OpenCL tuner needs to optimize its parameters to your device.
 
 For more information about the above builds, please browse this PR: https://github.com/LeelaChessZero/lc0/pull/848
 
