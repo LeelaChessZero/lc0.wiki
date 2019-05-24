@@ -20,7 +20,7 @@ If you need more options, check out the following table with the test builds pos
 | aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3195564/lc0-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3217283/lc0-eigen-aarch64.zip)    |
 | cortex a57  |   [soon]  |  [link](https://github.com/LeelaChessZero/lc0/files/3217261/lc0-blas-cortexa57.zip)         |   [link](https://github.com/LeelaChessZero/lc0/files/3218822/lc0-eigen-cortexa57.zip)   |
 
-For more information about the above builds, browse this PR: https://github.com/LeelaChessZero/lc0/pull/848
+For more information about the above builds, please browse this PR: https://github.com/LeelaChessZero/lc0/pull/848
 
 ## Select a network weights file
 
