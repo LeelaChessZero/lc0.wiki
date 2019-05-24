@@ -12,7 +12,15 @@ If your device supports 64 bits then choose this one:
 
 https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip
 
-If you want to read more information about the above builds, browse this PR: https://github.com/LeelaChessZero/lc0/pull/848
+If you need more options, check out the following table with the test builds posted so far by architecture and back-end:
+
+|             |   OpenCL  | OpenBLAS  |   Eigen   |
+|:------------|:---------:|:---------:|:---------:|
+| armv7-a     |           |  [link](https://github.com/LeelaChessZero/lc0/files/3198046/lc0-blas-armv7.zip)   |           |
+| aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3195564/lc0-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip)   |   [soon]    |
+| cortex a57  |   [soon]  |           |           |
+
+For more information about the above builds, browse this PR: https://github.com/LeelaChessZero/lc0/pull/848
 
 ## Select a network weights file
 
