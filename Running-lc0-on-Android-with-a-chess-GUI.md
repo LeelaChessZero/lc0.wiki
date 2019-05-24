@@ -38,6 +38,12 @@ Any GUI that supports setting the UCI Options should do. There are not too many 
 
 https://play.google.com/store/apps/details?id=org.petero.droidfish
 
+There are other well-known GUIs like *Chess for Android* that are reported to work:
+
+https://play.google.com/store/apps/details?id=com.google.android.chess
+
+You'll need to employ a little trick though. After importing the engine, import the weights file too as if it were another engine. This way the weights file will be copied to the same destination as the engine and the auto-discover will work.
+
 ## Install the GUI and copy the engine
 
 You'll need to install DroidFish and give it access to the storage. Then unzip the lc0 engine downloaded in the first step and copy it to the DroidFish/uci folder on your Android device. After that, just open DroidFish and select the engine lc0. But don't start analysis/play yet as you'll have to configure it first.
