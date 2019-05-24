@@ -38,11 +38,11 @@ Any GUI that supports setting the UCI Options should do. There are not too many 
 
 https://play.google.com/store/apps/details?id=org.petero.droidfish
 
-There are other well-known GUIs like *Chess for Android* that are reported to work:
+There is another well known GUI *Chess for Android* that is reported to work:
 
 https://play.google.com/store/apps/details?id=com.google.android.chess
 
-You'll need to employ a little trick though. After importing the engine, import the weights file too as if it were another engine. This way the weights file will be copied to the same destination as the engine and the auto-discover will work.
+You'll need to employ a little trick though. After installing the engine to the GUI, install the weights file too as if it were another engine. This way the weights file will be copied to the same destination as the engine and the auto-discover will work.
 
 ## Install the GUI and copy the engine
 
