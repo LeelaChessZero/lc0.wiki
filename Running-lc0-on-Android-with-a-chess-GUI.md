@@ -38,11 +38,11 @@ https://github.com/dkappe/leela-chess-weights/wiki/Distilled-Networks
 
 ## Choose a GUI
 
-Any GUI that supports setting the UCI Options should do. There are not too many that fully supports that, but I've tried with DroidFish and it works quite good:
+Any chess GUI that supports setting the UCI Options should do. DroidFish works quite good:
 
 https://play.google.com/store/apps/details?id=org.petero.droidfish
 
-There is another well known GUI, *Chess for Android*, that is reported to work:
+There is another well-known GUI, *Chess for Android* that is reported to work too:
 
 https://play.google.com/store/apps/details?id=com.google.android.chess
 
