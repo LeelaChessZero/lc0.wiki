@@ -4,11 +4,11 @@ https://streamable.com/fozkg
 
 ## Get lc0 for Android
 
-Android builds are not official yet, but there are some that you could try. First lookup the architecture of your Android device and if it's 32 bits, choose this first build:
+Android builds are not official yet, but there are some that you could try. First [lookup the architecture](https://play.google.com/store/apps/details?id=com.inkwired.droidinfo) of your Android device, and if it's 32 bits choose this first build:
 
 https://github.com/LeelaChessZero/lc0/files/3198046/lc0-blas-armv7.zip
 
-If your device supports 64 bits then choose this one:
+If your device supports 64 bits then choose this *faster* one:
 
 https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip
 
