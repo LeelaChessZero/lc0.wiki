@@ -12,7 +12,7 @@ If your device supports 64 bits then choose this *faster* one:
 
 https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip
 
-If you need more options, check out the following table with the test builds posted so far by architecture and back-end:
+For more options, check out the following table with the test builds posted so far by architecture and back-end:
 
 |             |   OpenCL  | OpenBLAS  |   Eigen   |
 |:------------|:---------:|:---------:|:---------:|
