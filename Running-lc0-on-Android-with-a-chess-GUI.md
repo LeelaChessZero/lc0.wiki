@@ -12,6 +12,16 @@ If your device supports 64 bits then choose this *faster* one:
 
 https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip
 
+**New**: There are two special test builds for those who couldn't or wouldn't fiddle with UCI Options and full paths, or maybe those using a GUI without that capability. These builds contain a small 48x5 weights file embedded into the engine itself. You'll still be able to use other weights with them, but the embedded weights will load when you didn't specify one. Get them here:
+
+32 bits:
+
+https://github.com/LeelaChessZero/lc0/files/3228339/lc0-blas-armv7a-48x5.zip
+
+64 bits:
+
+https://github.com/LeelaChessZero/lc0/files/3223915/lc0-blas-aarch64-48x5.zip
+
 For more options, check out the following table with the test builds posted so far by architecture and back-end:
 
 |             |   OpenCL  | OpenBLAS  |   Eigen   |
