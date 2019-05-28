@@ -11,7 +11,7 @@ Android builds are not official yet, but there are some that you could try alrea
 | 32 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3198046/lc0-blas-armv7.zip)   |
 | 64 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip)   |
 
-**Notice**: The current builds are compiled using the latest Android NDK targeting the API Level 28 (equivalent to Android 9 Pie). But they're tested and run on Android 8 & 9. So older Android versions may not work. The plan is to build them for API Level 21 (Android 5.0 Lollipop) so they support a wider range of devices.
+**Notice**: The current builds are compiled using the latest Android NDK targeting the API Level 28 (equivalent to Android 9 Pie). But they're tested and run on Android 8 & 9. So older Android versions may not work. The plan is to build them for API Level 21 (Android 5.0 Lollipop and up) so they support a wider range of devices.
 
 ## Special builds with embedded weights
 
