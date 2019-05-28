@@ -4,27 +4,27 @@ https://streamable.com/fozkg
 
 ## Get lc0 for Android
 
-Android builds are not official yet, but there are some that you could try. First [lookup the architecture](https://play.google.com/store/apps/details?id=com.inkwired.droidinfo) of your Android device, and if it's 32 bits choose this first build:
+Android builds are not official yet, but there are some that you could try already. First [lookup the architecture](https://play.google.com/store/apps/details?id=com.inkwired.droidinfo) of your Android device. In general older devices are 32 bits in which case you must choose the first build. But recent devices are 64 bits so you should choose the second and *faster* one:
 
-https://github.com/LeelaChessZero/lc0/files/3198046/lc0-blas-armv7.zip
+| Architecture      |          Engine Download  |
+|:------------------|:-------------------------:|
+| 32 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3198046/lc0-blas-armv7.zip)   |
+| 64 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip)   |
 
-If your device supports 64 bits then choose this *faster* one:
+**Notice**: The current builds are compiled using the latest Android NDK targeting the API Level 28 (equivalent to Android 9 Pie). But they're tested and run on Android 8 & 9. So older Android versions may not work. The plan is to build them for API Level 21 (Android 5.0 Lollipop) so they support a wider range of devices.
 
-https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip
+## Special builds with embedded weights
 
-**New**: There are two special test builds for those who couldn't or wouldn't fiddle with UCI Options and full paths, or maybe those using a GUI without that capability. These builds contain a small 48x5 weights file embedded into the engine itself. You'll still be able to use other weights with them, but the embedded weights will load when you didn't specify one. Get them here:
+There are two special test builds for those who couldn't or wouldn't fiddle with UCI Options and full paths, or maybe those using a GUI without that capability. These builds contain a small 48x5 weights file embedded into the engine itself. You'll still be able to use other weights with them, but the embedded weights will load when you didn't specify one. Get them here:
 
-32 bits:
-
-https://github.com/LeelaChessZero/lc0/files/3228339/lc0-blas-armv7a-48x5.zip
-
-64 bits:
-
-https://github.com/LeelaChessZero/lc0/files/3223915/lc0-blas-aarch64-48x5.zip
+| Architecture  |  Engine with embedded 48x5   |
+|:------------------|:-------------------------:|
+| 32 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3228339/lc0-blas-armv7a-48x5.zip)   |
+| 64 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3223915/lc0-blas-aarch64-48x5.zip)   |
 
 For more options, check out the following table with the test builds posted so far by architecture and back-end:
 
-|             |   OpenCL  | OpenBLAS  |   Eigen   |
+|  Architecture           |   OpenCL  | OpenBLAS  |   Eigen   |
 |:------------|:---------:|:---------:|:---------:|
 | armv7-a     |           |  [link](https://github.com/LeelaChessZero/lc0/files/3198046/lc0-blas-armv7.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3218821/lc0-eigen-armv7a.zip)   |
 | aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3195564/lc0-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3217283/lc0-eigen-aarch64.zip)    |
