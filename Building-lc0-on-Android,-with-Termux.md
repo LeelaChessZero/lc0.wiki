@@ -2,9 +2,15 @@
 <img src="https://user-images.githubusercontent.com/12534727/57578012-ec787100-7451-11e9-9afe-eaf2b7b6d3e8.jpg" width="250" alt="DroidFish running Lc0" />
 </div>
 
-This is a quick way of compiling lc0 on Android by using Termux, it might not be the best way to do it but it works right now. **Important**: Follow the PR below to stay up to date with the latest developments.
+**Important**: The steps described here are no longer needed as there's an easier way to run lc0 without having to build it your own. Check it out:
 
-[https://github.com/LeelaChessZero/lc0/pull/848](https://github.com/LeelaChessZero/lc0/pull/848)
+[Running lc0 on Android with a chess GUI](https://github.com/LeelaChessZero/lc0/wiki/Running-lc0-on-Android-with-a-chess-GUI)
+
+The old instructions are left here just for reference.
+
+---
+
+This is a quick way of compiling lc0 on Android by using Termux, it might not be the best way to do it but it works right now. 
 
 ## Start Here
 
