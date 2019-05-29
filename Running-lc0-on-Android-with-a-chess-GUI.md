@@ -8,10 +8,10 @@ Android builds are not official yet, but there are some that you could try alrea
 
 | Architecture      |          Engine Download  |
 |:------------------|:-------------------------:|
-| 32 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3198046/lc0-blas-armv7.zip)   |
-| 64 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip)   |
+| 32 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3232982/lc0-blas-armv7a-api16.zip)   |
+| 64 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3232977/lc0-blas-aarch64-api21.zip)   |
 
-**Notice**: The current builds are compiled using the latest Android NDK targeting the API Level 28 (equivalent to Android 9 Pie). But they're tested and run on Android 8 & 9. So older Android versions may not work. The plan is to build them for API Level 21 (Android 5.0 Lollipop and up) so they support a wider range of devices.
+**Notice**: The 64 bit builds are compiled targeting the API Level 21 (equivalent to Android 5.0 Lollipop). The 32 bit ones target the API Level 16 (Android 4.1 Jelly Bean). Older Android versions may not work.
 
 ## Special builds with embedded weights
 
@@ -19,16 +19,15 @@ There are two special test builds for those who couldn't or wouldn't fiddle with
 
 | Architecture  |  Engine with embedded 48x5   |
 |:------------------|:-------------------------:|
-| 32 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3228339/lc0-blas-armv7a-48x5.zip)   |
-| 64 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3223915/lc0-blas-aarch64-48x5.zip)   |
+| 32 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3232984/lc0-blas-armv7a-api16-48x5.zip)   |
+| 64 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3232978/lc0-blas-aarch64-api21-48x5.zip)   |
 
 For more options, check out the following table with the test builds posted so far by architecture and back-end:
 
 |  Architecture           |   OpenCL  | OpenBLAS  |   Eigen   |
 |:------------|:---------:|:---------:|:---------:|
-| armv7-a     |           |  [link](https://github.com/LeelaChessZero/lc0/files/3198046/lc0-blas-armv7.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3218821/lc0-eigen-armv7a.zip)   |
-| aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3195564/lc0-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3198047/lc0-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3217283/lc0-eigen-aarch64.zip)    |
-| cortex a57  |   [link](https://github.com/LeelaChessZero/lc0/files/3218890/lc0-opencl-cortexa57.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3217261/lc0-blas-cortexa57.zip)         |   [link](https://github.com/LeelaChessZero/lc0/files/3218822/lc0-eigen-cortexa57.zip)   |
+| armv7-a     |           |  [link](https://github.com/LeelaChessZero/lc0/files/3232982/lc0-blas-armv7a-api16.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3232988/lc0-eigen-armv7a-api16.zip)   |
+| aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3232990/lc0-opencl-aarch64-api21.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3232977/lc0-blas-aarch64-api21.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3232986/lc0-eigen-aarch64-api21.zip)    |
 
 It's better to try first the BLAS and Eigen links, as the OpenCL ones are heavier and they also have some extra requirements:
 * Device with OpenCL support (builds are linked to OpenCL version 2.0)
