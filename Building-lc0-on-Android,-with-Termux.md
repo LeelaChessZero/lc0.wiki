@@ -2,9 +2,13 @@
 <img src="https://user-images.githubusercontent.com/12534727/57578012-ec787100-7451-11e9-9afe-eaf2b7b6d3e8.jpg" width="250" alt="DroidFish running Lc0" />
 </div>
 
-**Important**: The steps described here are no longer needed as there's an easier way to run lc0 without having to build it your own. Check it out:
+**Important**: If you just want to run lc0 on your Android device then the steps described here are no longer needed. Now there's an easier way to run lc0 without having to build it your own. Check it out:
 
 [Running lc0 on Android with a chess GUI](https://github.com/LeelaChessZero/lc0/wiki/Running-lc0-on-Android-with-a-chess-GUI)
+
+But for building lc0 there's now a better way too:
+
+[Android build with Cross Compilation for BLAS and OpenCL back-ends](https://github.com/LeelaChessZero/lc0/pull/848)
 
 The old instructions are left here just for reference.
 
