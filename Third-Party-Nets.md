@@ -10,4 +10,4 @@ Outside the official training nets on http://lczero.org/networks, some people ar
   * Protobuf edition:
 http://webphactory.net/lczero/kb3-256x20-748000.txt.pb
 * dkappe’s Ender nets —- specialist endgame networks: https://github.com/dkappe/leela-chess-weights/wiki/Endgame-Net
-* 40x256 nets bootstrapped on T40 data: 157.230.189.191:8080/networks/
+* 40x256 nets bootstrapped on T40 data: http://157.230.189.191:8080/networks/
