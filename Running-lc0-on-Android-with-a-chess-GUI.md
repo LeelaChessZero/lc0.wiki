@@ -8,8 +8,8 @@ Android builds are not official yet, but there are some that you could try alrea
 
 | Architecture      |          Engine Download  |
 |:------------------|:-------------------------:|
-| 32 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3232982/lc0-blas-armv7a-api16.zip)   |
-| 64 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3232977/lc0-blas-aarch64-api21.zip)   |
+| 32 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3370130/lc0-blas-armv7a.zip)   |
+| 64 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3370129/lc0-blas-aarch64.zip)   |
 
 **Notice**: All the 64 bit builds are compiled targeting the API Level 21 (equivalent to Android 5.0 Lollipop). The 32 bit ones target the API Level 16 (Android 4.1 Jelly Bean). Older Android versions may not work.
 
@@ -26,8 +26,8 @@ For more options, check out the following table with the test builds posted so f
 
 |  Architecture           |   OpenCL  | OpenBLAS  |   Eigen   |
 |:------------|:---------:|:---------:|:---------:|
-| armv7-a     |           |  [link](https://github.com/LeelaChessZero/lc0/files/3232982/lc0-blas-armv7a-api16.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3232988/lc0-eigen-armv7a-api16.zip)   |
-| aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3232990/lc0-opencl-aarch64-api21.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3232977/lc0-blas-aarch64-api21.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3232986/lc0-eigen-aarch64-api21.zip)    |
+| armv7-a     |           |  [link](https://github.com/LeelaChessZero/lc0/files/3370130/lc0-blas-armv7a.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3370132/lc0-eigen-armv7a.zip)   |
+| aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3370133/lc0-opencl-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3370129/lc0-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3370131/lc0-eigen-aarch64.zip)    |
 
 It's better to try first the BLAS and Eigen links, as the OpenCL ones are heavier and they also have some extra requirements:
 * Device with OpenCL support (builds are linked to OpenCL version 2.0)
