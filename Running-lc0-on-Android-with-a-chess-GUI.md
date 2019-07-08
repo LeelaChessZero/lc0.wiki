@@ -8,7 +8,7 @@ Android builds are not official yet, but there are some that you could try alrea
 
 **Notice**: All the 64 bit builds are compiled targeting the API Level 21 (equivalent to Android 5.0 Lollipop). The 32 bit ones target the API Level 16 (Android 4.1 Jelly Bean). Older Android versions may not work.
 
-| Architecture      |          Engine Download  |  Embedded 48x5 weights*   |
+| Architecture      |          Engine Download  |  With Embedded weights*   |
 |:------------------|:-------------------------:|:----------------------------:|
 | 32 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3370130/lc0-blas-armv7a.zip)   | [link](https://github.com/LeelaChessZero/lc0/files/3232984/lc0-blas-armv7a-api16-48x5.zip) |
 | 64 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3370129/lc0-blas-aarch64.zip)   | [link](https://github.com/LeelaChessZero/lc0/files/3232978/lc0-blas-aarch64-api21-48x5.zip) |
