@@ -13,6 +13,9 @@ Android builds are not official yet, but there are some that you could try alrea
 |  Architecture           |  Eigen   | OpenBLAS  |   OpenCL   |
 |:------------|:---------:|:---------:|:---------:|
 | aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3489385/lc0-0.22-eigen-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3489384/lc0-0.22-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3489386/lc0-0.22-opencl-aarch64.zip)    |
+| armv7-a | | | |
+
+* The 32-bit builds are currently failing for some odd reason, nothing to do with lc0.
 
 ### Previous development builds
 
