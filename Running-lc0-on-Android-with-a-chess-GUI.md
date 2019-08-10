@@ -8,6 +8,14 @@ Android builds are not official yet, but there are some that you could try alrea
 
 **Notice**: All the 64 bit builds are compiled targeting the API Level 21 (equivalent to Android 5.0 Lollipop). The 32 bit ones target the API Level 16 (Android 4.1 Jelly Bean). Older Android versions may not work.
 
+### New builds for release 0.22
+
+|  Architecture           |   OpenCL  | OpenBLAS  |   Eigen   |
+|:------------|:---------:|:---------:|:---------:|
+| aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3489386/lc0-0.22-opencl-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3489384/lc0-0.22-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3489385/lc0-0.22-eigen-aarch64.zip)    |
+
+### Previous development builds
+
 | Architecture      |          Engine Download  |  With Embedded weights*   |
 |:------------------|:-------------------------:|:----------------------------:|
 | 32 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3370130/lc0-blas-armv7a.zip)   | [link](https://github.com/LeelaChessZero/lc0/files/3232984/lc0-blas-armv7a-api16-48x5.zip) |
