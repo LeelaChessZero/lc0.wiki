@@ -13,29 +13,28 @@ Android builds are not official yet, but there are some that you could try alrea
 |  Architecture           |  Eigen   | OpenBLAS  |   OpenCL   |
 |:------------|:---------:|:---------:|:---------:|
 | aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3489385/lc0-0.22-eigen-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3489384/lc0-0.22-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3489386/lc0-0.22-opencl-aarch64.zip)    |
+| aarch64 with **Little Demon 2** | [link](https://github.com/LeelaChessZero/lc0/files/3490552/lc0-0.22-LD2-eigen-aarch64.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3490551/lc0-0.22-LD2-blas-aarch64.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3490553/lc0-0.22-LD2-opencl-aarch64.zip) |
 | armv7-a | | | |
 
+* Little Demon 2 is a strong 128x10 network from aart.
 * The 32-bit builds are currently failing for some odd reason, nothing to do with lc0.
-
-### Previous development builds
-
-| Architecture      |          Engine Download  |  With Embedded weights*   |
-|:------------------|:-------------------------:|:----------------------------:|
-| 32 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3370130/lc0-blas-armv7a.zip)   | [link](https://github.com/LeelaChessZero/lc0/files/3232984/lc0-blas-armv7a-api16-48x5.zip) |
-| 64 bits           |   [link](https://github.com/LeelaChessZero/lc0/files/3370129/lc0-blas-aarch64.zip)   | [link](https://github.com/LeelaChessZero/lc0/files/3232978/lc0-blas-aarch64-api21-48x5.zip) |
 
 ### Special builds with embedded weights
 
 There are two special test builds for those who couldn't or wouldn't fiddle with UCI Options and full paths, or maybe those using a GUI without that capability. These builds contain a small 48x5 weights file embedded into the engine itself. You'll still be able to use other weights with them, but the embedded weights will load when you didn't specify one.
 
-### More back-ends
-
-For more options, check out the following table with the test builds posted so far by architecture and back-end:
+### Previous development builds
 
 |  Architecture           |   Eigen   | OpenBLAS  |   OpenCL   |
 |:------------|:---------:|:---------:|:---------:|
 | armv7-a     |  [link](https://github.com/LeelaChessZero/lc0/files/3370132/lc0-eigen-armv7a.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3370130/lc0-blas-armv7a.zip)   |      |
+| armv7-a with **48x5**     |  |  [link](https://github.com/LeelaChessZero/lc0/files/3232984/lc0-blas-armv7a-api16-48x5.zip)   |      |
 | aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3370131/lc0-eigen-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3370129/lc0-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3370133/lc0-opencl-aarch64.zip)    |
+| aarch64 with **48x5**     |  |  [link](https://github.com/LeelaChessZero/lc0/files/3232978/lc0-blas-aarch64-api21-48x5.zip)   |      |
+
+* The 48x5 network is a distilled network from dkappe (https://github.com/dkappe/leela-chess-weights/releases/tag/11258-48x5-se).
+
+### Which back-end to choose?
 
 It's better to try first the BLAS and Eigen links, as the OpenCL ones are heavier and they also have some extra requirements:
 * Device with OpenCL support (builds are linked to OpenCL version 2.0)
