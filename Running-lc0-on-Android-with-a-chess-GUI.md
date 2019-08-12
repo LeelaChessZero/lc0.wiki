@@ -4,7 +4,15 @@ https://streamable.com/fozkg
 
 ## Get lc0 for Android
 
-Android builds are not official yet, but there are some that you could try already. First you have to [lookup the architecture](https://play.google.com/store/apps/details?id=com.inkwired.droidinfo) of your Android device. In general older devices are 32 bits in which case you must download the *armv7-a* builds. But the more recent devices are 64 bits so you should get the *aarch64* builds that are much *faster*.
+Android builds are not official yet, but there are already some that you could try.
+
+### Supported Devices
+
+There are currently two architectures supported: *armv7-a* and *aarch64*. In general older devices are 32-bit in which case you must download the *armv7-a* builds. The more recent devices are 64-bit so if you have one you should get the *aarch64* builds that are much *faster*. If you are not sure which architecture to choose you, could use this app to [lookup the architecture](https://play.google.com/store/apps/details?id=com.inkwired.droidinfo) of your Android device. 
+
+### Supported Android versions
+
+All the 64-bit builds on this page are compiled targeting the API Level 21 (equivalent to Android 5.0 Lollipop). The 32-bit ones target the API Level 16 (Android 4.1 Jelly Bean). Older Android versions may not work. There
 
 ### Which back-end to choose?
 
@@ -21,8 +29,6 @@ It's better to try the Eigen and OpenBLAS links first as they're easier to use a
 | armv7-a | soon | soon | |
 
 * Little Demon 2 is a strong 128x10 network from aart (https://lc0.org/ld2).
-
-**Notice**: All the 64 bit builds are compiled targeting the API Level 21 (equivalent to Android 5.0 Lollipop). The 32 bit ones target the API Level 16 (Android 4.1 Jelly Bean). Older Android versions may not work.
 
 ### Special builds with embedded weights
 
