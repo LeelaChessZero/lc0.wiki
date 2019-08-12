@@ -25,6 +25,7 @@ It's better to try the Eigen and OpenBLAS links first as they're easier to use a
 |  Architecture           |  Eigen   | OpenBLAS  |   OpenCL   |
 |:------------|:---------:|:---------:|:---------:|
 | armv7-a | soon | soon | |
+| armv7-a with **Little Demon 2** | soon | soon | |
 | aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3489385/lc0-0.22-eigen-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3489384/lc0-0.22-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3489386/lc0-0.22-opencl-aarch64.zip)    |
 | aarch64 with **Little Demon 2** | [link](https://github.com/LeelaChessZero/lc0/files/3490552/lc0-0.22-LD2-eigen-aarch64.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3490551/lc0-0.22-LD2-blas-aarch64.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3490553/lc0-0.22-LD2-opencl-aarch64.zip) |
 
