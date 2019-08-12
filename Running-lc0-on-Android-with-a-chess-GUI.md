@@ -4,7 +4,13 @@ https://streamable.com/fozkg
 
 ## Get lc0 for Android
 
-Android builds are not official yet, but there are some that you could try already. First [lookup the architecture](https://play.google.com/store/apps/details?id=com.inkwired.droidinfo) of your Android device. In general older devices are 32 bits in which case you must choose the first build. But recent devices are 64 bits so you should choose the second and *faster* one.
+Android builds are not official yet, but there are some that you could try already. First you have to [lookup the architecture](https://play.google.com/store/apps/details?id=com.inkwired.droidinfo) of your Android device. In general older devices are 32 bits in which case you must download the *armv7-a* builds. But the more recent devices are 64 bits so you should get the *aarch64* builds that are much *faster*.
+
+### Which back-end to choose?
+
+It's better to try first the BLAS and Eigen links, as the OpenCL ones are heavier and they also have some extra requirements:
+* Device with OpenCL support (builds are linked to OpenCL version 2.0)
+* Expect a very long delay on the first start of the engine and when a different network size is tried. This happens because the OpenCL tuner needs to optimize its parameters to your device.
 
 **Notice**: All the 64 bit builds are compiled targeting the API Level 21 (equivalent to Android 5.0 Lollipop). The 32 bit ones target the API Level 16 (Android 4.1 Jelly Bean). Older Android versions may not work.
 
@@ -32,12 +38,6 @@ These are special builds for those who couldn't or wouldn't fiddle with UCI Opti
 | aarch64 with **48x5**     |  |  [link](https://github.com/LeelaChessZero/lc0/files/3232978/lc0-blas-aarch64-api21-48x5.zip)   |      |
 
 * The 48x5 network is a distilled network from dkappe (https://github.com/dkappe/leela-chess-weights/releases/tag/11258-48x5-se).
-
-### Which back-end to choose?
-
-It's better to try first the BLAS and Eigen links, as the OpenCL ones are heavier and they also have some extra requirements:
-* Device with OpenCL support (builds are linked to OpenCL version 2.0)
-* Expect a very long delay on the first start of the engine and when a different network size is tried. This happens because the OpenCL tuner needs to optimize its parameters to your device.
 
 For more information about the above builds, please browse this PR: https://github.com/LeelaChessZero/lc0/pull/848
 
