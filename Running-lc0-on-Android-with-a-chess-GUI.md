@@ -14,10 +14,9 @@ Android builds are not official yet, but there are some that you could try alrea
 |:------------|:---------:|:---------:|:---------:|
 | aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3489385/lc0-0.22-eigen-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3489384/lc0-0.22-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3489386/lc0-0.22-opencl-aarch64.zip)    |
 | aarch64 with **Little Demon 2** | [link](https://github.com/LeelaChessZero/lc0/files/3490552/lc0-0.22-LD2-eigen-aarch64.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3490551/lc0-0.22-LD2-blas-aarch64.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3490553/lc0-0.22-LD2-opencl-aarch64.zip) |
-| armv7-a | | | |
+| armv7-a | soon | soon | |
 
 * Little Demon 2 is a strong 128x10 network from aart (https://lc0.org/ld2).
-* The 32-bit builds are currently failing for some odd reason, nothing to do with lc0.
 
 ### Special builds with embedded weights
 
