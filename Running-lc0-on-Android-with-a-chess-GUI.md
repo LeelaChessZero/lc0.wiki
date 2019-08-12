@@ -8,7 +8,7 @@ Android builds are not official yet, but there are some that you could try alrea
 
 ### Which back-end to choose?
 
-It's better to try first the BLAS and Eigen links, as the OpenCL ones are heavier and they also have some extra requirements:
+It's better to try the Eigen and OpenBLAS links first as they're easier to use and they should be faster too. As for the OpenCL ones, they are heavier and have some extra requirements:
 * Device with OpenCL support (builds are linked to OpenCL version 2.0)
 * Expect a very long delay on the first start of the engine and when a different network size is tried. This happens because the OpenCL tuner needs to optimize its parameters to your device.
 
