@@ -4,7 +4,7 @@ https://streamable.com/fozkg
 
 ## Get lc0 for Android
 
-Android builds aren't official yet, but there are already some that you could try out.
+Android builds aren't official yet, but there are already some you can try out.
 
 ### Supported Devices
 
