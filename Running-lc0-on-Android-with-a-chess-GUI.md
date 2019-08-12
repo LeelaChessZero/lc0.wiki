@@ -8,7 +8,7 @@ Android builds are not official yet, but there are already some that you could t
 
 ### Supported Devices
 
-There are currently two architectures supported: *armv7-a* and *aarch64*. In general older devices are 32-bit in which case you must download the *armv7-a* builds. The more recent devices are 64-bit so if you have one you should get the *aarch64* builds that are much *faster*. If you are not sure which architecture to choose, use this app to [lookup the architecture](https://play.google.com/store/apps/details?id=com.inkwired.droidinfo) of your Android device.
+There are currently two architectures supported: *armv7-a* and *aarch64*. In general older devices are 32-bit in which case you must download the *armv7-a* builds. The more recent devices are 64-bit so if you have one you should get the *aarch64* builds that are much *faster*. If you are not sure which architecture to choose, use [this app](https://play.google.com/store/apps/details?id=com.inkwired.droidinfo) to lookup the architecture of your Android device.
 
 ### Supported Android versions
 
