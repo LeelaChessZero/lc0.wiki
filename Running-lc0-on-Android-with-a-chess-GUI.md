@@ -25,11 +25,11 @@ It's better to try the Eigen and OpenBLAS links first as they're easier to use a
 |  Architecture           |  Eigen   | OpenBLAS  |   OpenCL   |
 |:------------------------|:---------:|:---------:|:---------:|
 | armv7-a | [link](https://github.com/LeelaChessZero/lc0/files/3494665/lc0-0.22-eigen-armv7a.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3494666/lc0-0.22-blas-armv7a.zip) | |
-| armv7-a with **Little Demon 2** | [link](https://github.com/LeelaChessZero/lc0/files/3494669/lc0-0.22-LD2-eigen-armv7a.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3494667/lc0-0.22-LD2-blas-armv7a.zip) | |
+| armv7-a with **LD2** | [link](https://github.com/LeelaChessZero/lc0/files/3494669/lc0-0.22-LD2-eigen-armv7a.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3494667/lc0-0.22-LD2-blas-armv7a.zip) | |
 | aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3494676/lc0-0.22-eigen-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3494674/lc0-0.22-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3494675/lc0-0.22-opencl-aarch64.zip)    |
-| aarch64 with **Little Demon 2** | [link](https://github.com/LeelaChessZero/lc0/files/3494671/lc0-0.22-LD2-eigen-aarch64.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3494673/lc0-0.22-LD2-blas-aarch64.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3494670/lc0-0.22-LD2-opencl-aarch64.zip) |
+| aarch64 with **LD2** | [link](https://github.com/LeelaChessZero/lc0/files/3494671/lc0-0.22-LD2-eigen-aarch64.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3494673/lc0-0.22-LD2-blas-aarch64.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3494670/lc0-0.22-LD2-opencl-aarch64.zip) |
 
-* Little Demon 2 is a strong 128x10 network from aart (https://lc0.org/ld2).
+* **LD2**: Little Demon 2 is a strong 128x10 network from aart (https://lc0.org/ld2).
 
 ### Special builds with embedded weights
 
