@@ -12,8 +12,6 @@ It's better to try first the BLAS and Eigen links, as the OpenCL ones are heavie
 * Device with OpenCL support (builds are linked to OpenCL version 2.0)
 * Expect a very long delay on the first start of the engine and when a different network size is tried. This happens because the OpenCL tuner needs to optimize its parameters to your device.
 
-**Notice**: All the 64 bit builds are compiled targeting the API Level 21 (equivalent to Android 5.0 Lollipop). The 32 bit ones target the API Level 16 (Android 4.1 Jelly Bean). Older Android versions may not work.
-
 ### New builds for release 0.22
 
 |  Architecture           |  Eigen   | OpenBLAS  |   OpenCL   |
@@ -23,6 +21,8 @@ It's better to try first the BLAS and Eigen links, as the OpenCL ones are heavie
 | armv7-a | soon | soon | |
 
 * Little Demon 2 is a strong 128x10 network from aart (https://lc0.org/ld2).
+
+**Notice**: All the 64 bit builds are compiled targeting the API Level 21 (equivalent to Android 5.0 Lollipop). The 32 bit ones target the API Level 16 (Android 4.1 Jelly Bean). Older Android versions may not work.
 
 ### Special builds with embedded weights
 
