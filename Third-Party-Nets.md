@@ -1,4 +1,4 @@
-Outside the official training nets on http://lczero.org/networks, some people are downloading the game data and training their own nets.
+Outside the official training nets on http://lczero.org/networks, some people are downloading the game data and training their own nets. See also: http://data.lczero.org/files/networks-contrib/
 
 * jhorthos's T40 experiment nets: https://docs.google.com/spreadsheets/d/1-KAIfcaq5gwT90AlFNlqAWsmOehrCks86A88V47LDO0/edit#gid=1342481515
 * jhorthos's T40 experiment net T40.T8.610: https://www.dropbox.com/s/rmcf0lf1hes10gi/256x20.T8-swa-610000?dl=0 
