@@ -32,7 +32,7 @@ You first need to download the [[https://github.com/fohristiwhirl/nibbler/releas
 
 Then Nibbler will need two thing:
 - The [[https://github.com/LeelaChessZero/lc0/releases][LCZero]] chess engine. CUDA only works on NVIDIA GPUs. If you do not have one, you can try OpenCL which works on most GPUs but is slower. The BLAS version does not need a GPU but uses the CPU so it will be much more slower.
-- A neural network: they can be find [[http://lczero.org/networks/][herO]]. The '[[https://github.com/LeelaChessZero/lc0/wiki/FAQ#which-is-the-best-net-][best ones]]' can be find [[https://github.com/LeelaChessZero/lc0/wiki/Training-runs][here]].
+- A neural network: they can be find [[http://lczero.org/networks/][here]]. The '[[https://github.com/LeelaChessZero/lc0/wiki/FAQ#which-is-the-best-net-][best ones]]' can be find [[https://github.com/LeelaChessZero/lc0/wiki/Training-runs][here]].
 
 *** Instruction for Windows:
  - Execute the nibbler.exe file.
