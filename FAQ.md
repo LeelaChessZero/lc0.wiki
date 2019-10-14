@@ -17,7 +17,15 @@
 * The different points are calculated from self-play matches. Self-play tends to exaggerate gains in Elo compared to gains when playing other chess engines.
 
 ## Where can I find Lc0's current Elo?
-Many people are keeping their own rating lists, here are some examples:
+Many people test the strength of Lc0 nets but the main exchange of results is now the test-results channel of the Lc0 chat on twitch. Most web pages are no longer or only occasionally updated. Status as of 2019-10-14:
+
+### Regularly updated
+* [lc0 Elo Ratings -- ID Progression](https://docs.google.com/spreadsheets/d/1QxAG6XVTvvTAGlZ-kpSSvv0VuMGh7RkJjgKqgT37vMU/edit?ts=5bf04640#gid=0) (!sheet4 on Discord)
+
+### Occasionally updated
+* [Lc0 test30 Elo estimates](https://docs.google.com/spreadsheets/d/19UL5a9I3M_TjIYwTpJQKdCi2RJHpxDD9YHnRogrwTnc/edit#gid=0) (!sheet3 on Discord)
+
+### Long time no update seen
 * [Aggregated list](https://docs.google.com/document/d/1vdmi1TJgPtYo_l-i-wDI_Ki6Hh9Ix26UbUP5HBbaquw)
 * [Elo Summary](https://docs.google.com/spreadsheets/d/1Mi2qwPCK4aVNt9B8aC-HecIyLJ0BEAPvp63L59DTrY4/edit) collects from many sources and graphs them all on one page.
 * [LCZ vs Stockfish](https://docs.google.com/spreadsheets/d/18UWR4FVhPi0vNwwPreu_avd9ycujGQ5ayR2LzJOWP4s) (!zz on Discord)
@@ -27,8 +35,6 @@ Many people are keeping their own rating lists, here are some examples:
 * [LCZ Basic Checkmates](https://docs.google.com/spreadsheets/d/1uY7fplZzeXi8H52LK0L6Do2oYgF1v5VW3K_AjNS8l0M)
 * [LCZ vs SF Time Handicap](https://docs.google.com/spreadsheets/d/1zcXqNzLNBT8RjTHO_AppL6WN0j8TGmOIh6osLPmaB6E) (!sheet on Discord)
 * [Reinfeld's Win at Chess](https://docs.google.com/spreadsheets/d/1CZTRoxn3kEpXzOvj12wvWoJFz4SIbfCcuqcAJlLuRiM/edit#gid=1971603993)
-* [Lc0 test30 Elo estimates](https://docs.google.com/spreadsheets/d/19UL5a9I3M_TjIYwTpJQKdCi2RJHpxDD9YHnRogrwTnc/edit#gid=0) (!sheet3 on Discord)
-* [lc0 Elo Ratings -- ID Progression](https://docs.google.com/spreadsheets/d/1QxAG6XVTvvTAGlZ-kpSSvv0VuMGh7RkJjgKqgT37vMU/edit?ts=5bf04640#gid=0) (!sheet4 on Discord)
 
 ## Which is the best net ?
 
