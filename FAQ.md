@@ -17,11 +17,11 @@
 * The different points are calculated from self-play matches. Self-play tends to exaggerate gains in Elo compared to gains when playing other chess engines.
 
 ## Where can I find Lc0's current Elo?
-Many people test the strength of Lc0 nets but the main exchange of results is now the test-results channel of the Lc0 chat on twitch. Most web pages are no longer or only occasionally updated. Status as of 2019-10-14:
+Many people test the strength of Lc0 nets but the main exchange of results is now the test-results channel of the Lc0 chat on discord. Most web pages are no longer or only occasionally updated. Status as of 2019-10-14:
 
 ### Regularly updated
 * [lc0 Elo Ratings -- ID Progression](https://docs.google.com/spreadsheets/d/1QxAG6XVTvvTAGlZ-kpSSvv0VuMGh7RkJjgKqgT37vMU/edit?ts=5bf04640#gid=0) (!sheet4 on Discord)
-
+* [Position tester](https://docs.google.com/spreadsheets/d/1MeCqY05v41ojhnejrqSy2cUSfVhjYEAFbfNCn13cyH8/edit#gid=401642408)
 ### Occasionally updated
 * [Lc0 test30 Elo estimates](https://docs.google.com/spreadsheets/d/19UL5a9I3M_TjIYwTpJQKdCi2RJHpxDD9YHnRogrwTnc/edit#gid=0) (!sheet3 on Discord)
 
