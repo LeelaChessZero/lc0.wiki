@@ -29,7 +29,7 @@ It's better to try either Eigen or OpenBLAS links first as they're easier to use
 |  Architecture           |  Eigen +  OpenCL   |
 |:------------------------|:------------------:|
 |  armv7-a           |  [link](https://github.com/LeelaChessZero/lc0/files/3878018/lc0-eigen-opencl-armv7a.zip)   |
-|  armv7-a           |  [link](https://github.com/LeelaChessZero/lc0/files/3878016/lc0-eigen-opencl-aarch64.zip)   |
+|  aarch64           |  [link](https://github.com/LeelaChessZero/lc0/files/3878016/lc0-eigen-opencl-aarch64.zip)   |
 
 Notice they differ from previous builds in that they now have both the Eigen and OpenCL back-ends compiled into the same binary, defaulting to the Eigen one.
 
