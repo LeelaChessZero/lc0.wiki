@@ -18,4 +18,3 @@
 ## [[CLOP tuning]]
 
 # [[Third Party Nets]]
-# [[Whom to notify]]
