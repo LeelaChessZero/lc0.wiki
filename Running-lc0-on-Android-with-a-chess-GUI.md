@@ -24,16 +24,14 @@ It's better to try either Eigen or OpenBLAS links first as they're easier to use
 * Device with OpenCL support (builds are linked to OpenCL version 2.0)
 * Expect a very long delay on the first start of the engine and when a different network size is tried. This happens because the OpenCL tuner needs to optimize its parameters to your device.
 
-### New Builds for release candidate 0.23-rc1
+### Builds for the new release 0.23
 
-|  Architecture           |  Eigen +  OpenCL   |
-|:------------------------|:------------------:|
-|  armv7-a           |  [link](https://github.com/LeelaChessZero/lc0/files/3878018/lc0-eigen-opencl-armv7a.zip)   |
-|  aarch64           |  [link](https://github.com/LeelaChessZero/lc0/files/3878016/lc0-eigen-opencl-aarch64.zip)   |
+|  Architecture   |  Eigen   | OpenBLAS  |   OpenCL   |
+|:----------------|:---------:|:---------:|:---------:|
+| armv7-a     |   [link](https://github.com/LeelaChessZero/lc0/files/3909474/lc0-0.23-eigen-armv7.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3909472/lc0-0.23-blas-armv7.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3909475/lc0-0.23-opencl-armv7.zip)    |
+| aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3909470/lc0-0.23-eigen-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3909467/lc0-0.23-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3909471/lc0-0.23-opencl-aarch64.zip)    |
 
-Notice they differ from previous builds in that they now have both the Eigen and OpenCL back-ends compiled into the same binary, defaulting to the Eigen one.
-
-### Builds for release 0.22
+### Builds for the previous release 0.22
 
 |  Architecture           |  Eigen   | OpenBLAS  |   OpenCL   |
 |:------------------------|:---------:|:---------:|:---------:|
