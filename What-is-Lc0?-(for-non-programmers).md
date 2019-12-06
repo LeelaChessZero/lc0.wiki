@@ -21,7 +21,7 @@ T nets are the main Lc0 networks.
 The T nets are created entirely by playing against themselves for some number of games at a time and then learning from those games.
 After finishing a set of those games, a new network is created by adjusting the previous network based on what worked and what didn't in the games.
 
-There are different generations of T nets. 
+There are different generations of T nets. Each generation starts from scratch, and so the newest generation will be significantly weaker than previous generations until they are trained up.
 
 The current (Dec 6, '19) generation that is being trained is called **T60**.
 
