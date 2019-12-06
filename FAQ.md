@@ -3,6 +3,7 @@
 * To just run the engine locally, see [[Getting Started]] and follow the instructions for running the engine. See also [[Running Leela Chess Zero in a Chess GUI]] for instruction on various popular GUIs.
 
 # How does Leela Chess Zero work? 
+* For non-programmers, there is [a simplified explanation of Leela Chess Zero here](https://github.com/LeelaChessZero/lc0/wiki/What-is-Lc0%3F-(for-non-programmers)).
 * A nice [[Technical Explanation of Leela Chess Zero]] and glossary of technical terms is available.
 * The self-play games your client creates are used by the central server to improve the neural net. See [[Neural Net Training]] for more details. You can also see a summary of the [[Training runs]]
 
