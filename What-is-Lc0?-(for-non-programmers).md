@@ -54,7 +54,7 @@ There are many J nets, each of different sizes and different parameters. (This i
 
 ## Other Nets
 
-**Leelenstein** is [a net](https://www.patreon.com/jjosh) that is trained on a myriad of chess game databases with a myraid of training methods.
+**Leelenstein** is [a net](https://www.patreon.com/jjosh) that is trained on a myriad of chess game databases with a myraid of training methods, focused mostly on high level play. It also runs on a modified version of Lc0.
 
 **Dark Queen** is a net that is trained on the available Lichess games database.
 
