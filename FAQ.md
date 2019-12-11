@@ -53,6 +53,7 @@ Despite all this, some of the best nets are listed [here](https://github.com/Lee
 * Several people run Lc0 on lichess:
   * https://lichess.org/@/LeelaChess/tv
 * Some people stream test matches against other engines or itself frequently, notable streams include:
+  * [navratil25](https://m.twitch.tv/navratil25)
   * [CMCanavessi](https://twitch.tv/ccls)
   * [jjosh](https://www.twitch.tv/jjoshua2)
   * [y_Sensei](https://www.twitch.tv/y_sensei)
@@ -88,5 +89,4 @@ LC0 network ID:  247 GPU v8 W/ TB
 Opponent:        Houdini 6.03
 ```
 Download link:https://lichess.org/BHgy4azy
-
 
