@@ -60,6 +60,10 @@ There are many J nets, each of different sizes and different parameters. (This i
 
 You can find more nets [here](https://github.com/LeelaChessZero/lc0/wiki/Third-Party-Nets).
 
+**SV or Sergio**
+
+Nets by Sergiovieri, [found here](https://github.com/sergiovieri/lc0-training/tree/master/networks).
+
 ## What is the BEST net?
 
 That depends on what you're using the net for and the system that you are running it on. You can find [a good list here](https://github.com/AlexisOlson/lc0/wiki/Best-Lc0-Nets).
