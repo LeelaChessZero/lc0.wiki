@@ -15,7 +15,7 @@ There is no single "best net" for Leela but there a few worth recommending for v
 |--------|------------------|-----------------------------------|------------------|
 | 5b x 48f   | Good Gyal 5      | [GitHub: dkappe Bad Gyal](https://github.com/dkappe/leela-chess-weights/wiki/Bad-Gyal) | Other sizes also here |
 | 9b x 112f  | ID11258-112x9-se | [GitHub: dkappe Distilled Networks](https://github.com/dkappe/leela-chess-weights/wiki/Distilled-Networks) | Other sizes also here |
-| 10b x 128f | T58: #58588  | [lczero.org run 2 networks](https://lczero.org/networks/2) | Prior test run |
+| 10b x 128f | T58: #58613  | [lczero.org run 2 networks](https://lczero.org/networks/2) | Last T58 net |
 | 10b x 128f | Little Demon 2 | [data.lczero.org repository](http://data.lczero.org/files/networks-contrib/) (LD2) | JH nets also here |
 | 16b x 192f | J20-460          | [GitHub: jhorthos Leela Training](https://github.com/jhorthos/lczero-training/wiki/Leela-Training) | Trained on T40 data |
 | 20b x 256f | Leelenstein 12.1 | [Patreon: jjosh](https://www.patreon.com/posts/ls-12-1-32002737) | Not yet public |
