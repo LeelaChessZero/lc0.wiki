@@ -18,7 +18,7 @@ There is no single "best net" for Leela but there a few worth recommending for v
 | 10b x 128f | T58: #58613  | [lczero.org run 2 networks](https://lczero.org/networks/2) | Last T58 net |
 | 10b x 128f | Little Demon 2 | [data.lczero.org repository](http://data.lczero.org/files/networks-contrib/) (LD2) | JH nets also here |
 | 16b x 192f | J20-460          | [GitHub: jhorthos Leela Training](https://github.com/jhorthos/lczero-training/wiki/Leela-Training) | Trained on T40 data |
-| 20b x 256f | Leelenstein 12.1 | [Patreon: jjosh](https://www.patreon.com/posts/ls-12-1-32002737) | Not yet public |
+| 20b x 256f | Leelenstein 12.2 | [Patreon: jjosh](https://www.patreon.com/posts/ls-12-2-32449539) | Not yet public |
 | 20b x 256f | T40.B4-160       | [GitHub: jhorthos Leela Training](https://github.com/jhorthos/lczero-training/wiki/Leela-Training) | Trained on T40 data |
 | 20b x 256f | T40: #42850   | [lczero.org run 1 networks](https://lczero.org/networks/1) | Last T40 net |
 | 24b x 320f | J13B.2-136       | [GitHub: jhorthos Leela Training](https://github.com/jhorthos/lczero-training/wiki/Leela-Training) | "Terminator 2" Net |
