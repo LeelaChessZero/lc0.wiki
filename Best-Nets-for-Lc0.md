@@ -21,6 +21,7 @@ There is no single "best net" for Leela but there a few worth recommending for v
 | 20b x 256f | Leelenstein 12.2 | [Patreon: jjosh](https://www.patreon.com/posts/ls-12-2-32449539) | Not yet public |
 | 20b x 256f | T40.B4-160       | [GitHub: jhorthos Leela Training](https://github.com/jhorthos/lczero-training/wiki/Leela-Training) | Trained on T40 data |
 | 20b x 256f | T40: #42850   | [lczero.org run 1 networks](https://lczero.org/networks/1) | Last T40 net |
+| 20b x 256f | Leelenstein 11.1 | [Patreon: jjosh](https://www.patreon.com/posts/ls-11-1-30567135) | No patreon required |
 | 24b x 320f | J13B.2-136       | [GitHub: jhorthos Leela Training](https://github.com/jhorthos/lczero-training/wiki/Leela-Training) | "Terminator 2" Net |
 | 24b x 320f | Latest T60       | [lczero.org run 1 networks](https://lczero.org/networks/1) | Current main run |
 | 30b x 384f | SV-t40-1207      | [Sergio-V repository](https://www.comp.nus.edu.sg/~sergio-v/t40/384x30/) | Trained on T40 data |
