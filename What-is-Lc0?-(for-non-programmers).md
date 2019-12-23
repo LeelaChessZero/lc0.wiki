@@ -1,4 +1,4 @@
-Lc0 is often referred to as a chess engine, however, Lc0 is more like a chess engine *shell* than an actual chess engine.
+Lc0 is often referred to as a chess engine, however, Lc0 is more like a chess engine *shell* than an actual chess engine. This is often called "the binary".
 Lc0 needs a *neural network* in order to play, just as a car requires a driver, or a mech requires a pilot.
 
 In other words, Lc0 is a robot body with eyes to see the pieces and hands to move them, and the neural network is the brain of the robot that chooses the best move.
