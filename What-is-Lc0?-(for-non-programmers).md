@@ -11,6 +11,8 @@ With a weak network, Lc0 can play as poorly as a toddler, and with a strong netw
 
 And so, if you wish to use Lc0, you need to download both Lc0 *and* a network to drive it. To get started, you can follow [the instructions found here](https://github.com/LeelaChessZero/lc0/wiki/Getting-Started).
 
+There are also different network sizes. The bigger networks are smarter but slower, and the smaller networks are dumber but much faster. So if Lc0 is playing a bullet game, then you might want to use a smaller net which can think faster. However if you are using Lc0 to analyze a position, and don't really care about the time it takes to analyze it, then you'll want a bigger and smarter network.
+
 ---
 
 So what networks are available, and what are the differences between them?
