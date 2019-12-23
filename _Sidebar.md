@@ -18,3 +18,4 @@
 ## [[CLOP tuning]]
 
 # [[Third Party Nets]]
+# [[What is Lc0? (for non programmers)]]
