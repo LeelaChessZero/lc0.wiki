@@ -64,7 +64,7 @@ You can find more nets [here](https://github.com/LeelaChessZero/lc0/wiki/Third-P
 
 **SV or Sergio**
 
-Nets by Sergiovieri, [found here](https://github.com/sergiovieri/lc0-training/tree/master/networks).
+Nets by Sergiovieri, [found here](https://www.comp.nus.edu.sg/~sergio-v/t40/).
 
 ## What is the BEST net?
 
