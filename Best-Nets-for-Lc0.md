@@ -3,11 +3,11 @@ There is no single "best net" for Leela but there a few worth recommending for v
 ---
 
 ### Size versus Recommended Purpose
-* Smaller than 10b: Recommended for sparring vs humans
+* <10b: Recommended for sparring vs humans
 * 10b: Recommended for running on CPU
 * 20b: Recommended for running on non-RTX cards or TC on the order of seconds (with RTX)
-* 24b: Recommended for running long analysis or TC > 1 minute per move with an RTX card
-* Bigger than 24b: Mostly just for testing and research at this point
+* 24b: Recommended for TC > 1 minute per move with an RTX card
+* \>24b: Recommended for long analysis or when speed isn't a major factor
 
 ### Network List
 
@@ -31,6 +31,5 @@ For nets of the same size, the first net listed is likely the strongest.
 Note: The Sergio-V nets are also available on [data.lczero.org](http://data.lczero.org/files/networks-contrib/sergio-v/) in some cases.
 
 ---
-Last edited: 12/28/2019
 
 If this page hasn't been updated recently, check the [Discord](https://discordapp.com/channels/425419482568196106/425419483016855563) channels for a recommendation. Be sure to specify your hardware and use case so the helpful regulars know what to recommend.
