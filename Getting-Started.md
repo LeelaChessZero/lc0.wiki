@@ -27,13 +27,12 @@ Can be downloaded from https://github.com/LeelaChessZero/lczero-client/releases
   * Other GPU cases: lc0--<version>-windows-opencl.zip
 * [[Changelog|https://github.com/LeelaChessZero/lc0/blob/master/changelog.txt]] between different versions
 ### Network
-Download a network from http://lczero.org/networks
+Download a network from http://lczero.org/networks or see [best nets](https://github.com/LeelaChessZero/lc0/wiki/Best-Nets-for-Lc0) for an overview of the best nets for your conditions. 
   * The name will be some long hash string, for example: b82f0b34b96c8f38f68ee97703b4149ab976122ca9bed6120f9dea88d733d266
   * Rename to "weights" (for convenience).
   * Place in the same directory with the lc0 application. On a Mac this is /Users/[username]/lc0/build/release/.
   * The file will be found automatically after opening lc0 in the command line.
 
-Note that the latest network is not always the strongest. To find a strong network for your conditions see: [best nets](https://github.com/LeelaChessZero/lc0/wiki/Best-Nets-for-Lc0).
 ## Get started analyzing positions
 * Open the lc0 application. 
 * Enter the command "go nodes 100" in the terminal. 
