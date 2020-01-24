@@ -33,7 +33,7 @@ Download a network from http://lczero.org/networks
   * Place in the same directory with the lc0 application. On a Mac this is /Users/[username]/lc0/build/release/.
   * The file will be found automatically after opening lc0 in the command line.
 
-Note that the latest network is not always the strongest. To find a strong network ID, check the "Test30" tab in [this Google Doc](https://docs.google.com/spreadsheets/d/1XSJiCcQpCLv0fNwrUn7jXjdkZFU63YFEWpdXv6dSSg0/).
+Note that the latest network is not always the strongest. To find a strong network for your conditions see: [best nets](https://github.com/LeelaChessZero/lc0/wiki/Best-Nets-for-Lc0).
 ## Get started analyzing positions
 * Open the lc0 application. 
 * Enter the command "go nodes 100" in the terminal. 
