@@ -4,7 +4,7 @@ Lc0 has three main parts:
 | NAME         | FILE     | Function                              | Needed for Contributing | Needed for Playing    |                                                                                                                   
 | ------------ | -------- | --------------------------------------| ----------------------- | --------------------- | 
 |**Engine**    | **lc0.exe**  | Does the tree search and calls the NN to get evaluations | **YES**       | **YES**   |
-|**Network (NN)**|Varies e.g. **weights_run2_32930.pb.gz**| Stores the Neural Net's evaluation function | **NO**   | **YES**|
+|**Network (NN)**|Varies e.g. **weights_run1_62114.pb.gz**| Stores the Neural Net's evaluation function | **NO**   | **YES**|
 |**Client**    | **client.exe**| Gets the latest network from the server, generates self-play games, and uploads the training data to the server | **YES** | **NO**|
 
 * To **help the project** by donating GPU time, you need all three of these, and you should run **client.exe**. The client will automatically run lc0.exe, download the network for training, and ask the server what to do. 
