@@ -13,4 +13,6 @@ The **Lc0 engine** sees the board and makes the moves, and the **neural net** te
 
 Go to [Download]() to get the engine and find a network.
 
-Lc0 runs best with a powerful GPU, unlike other traditional engines that run on CPU, so keep that in mind. It is also best if you get a chess GUI, so that you can see the board and the suggestions that Leela is making. A great GUI designed specifically for Lc0 is [Nibbler](https://github.com/fohristiwhirl/nibbler).
+Lc0 runs best with a powerful GPU, unlike other traditional engines that run on CPU, so keep that in mind. 
+
+It is also best if you get a chess GUI, so that you can see the board and the suggestions that Leela is making. A great GUI designed specifically for Lc0 is [Nibbler](https://github.com/fohristiwhirl/nibbler).
