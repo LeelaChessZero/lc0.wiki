@@ -7,7 +7,7 @@ Lc0 (Leela Chess Zero) is a chess engine that uses a trained neural network to p
 1. **The Lc0 Engine** (also called **"the binary"**)
 2. **A Neural Network** (also called **"the net"**)
 
-The **Lc0 engine** sees the board and makes the moves, and the **neural net** tells the engine which moves are good. A bad network will cause Lc0 to play poorly. A good network will allow her to defeat even the strongest of chess engines.
+The **Lc0 engine** sees the board and makes the moves, and the **neural net** tells the engine which moves are good. _Lc0 is only as good as the network that it uses._
 
 ***You will need to download BOTH parts if you want to use Lc0.***
 
