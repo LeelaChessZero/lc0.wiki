@@ -1,4 +1,4 @@
-Follow these simple steps and you'll be running lc0 on your Android device. No root needed. Just the right engine, a weights file and a chess GUI.
+Follow these simple steps and you'll be running lc0 on your Android device. No root needed. Just the right engine, a weights file and the right Chess App.
 
 ## Video Tutorial
 
@@ -45,7 +45,7 @@ It's better to try either Eigen or OpenBLAS links first as they're easier to use
 
 ### Unofficial and older builds with embedded weights
 
-These are special builds for those who couldn't or wouldn't fiddle with UCI Options and full paths, or maybe those using a GUI without that capability. These builds contain a small weights file embedded into the engine itself. You'll still be able to use other weights with them, but the embedded weights will load when you didn't specify one.
+These are special builds for those who couldn't or wouldn't fiddle with UCI Options and full paths, or maybe those using an App without that capability. These builds contain a small weights file embedded into the engine itself. You'll still be able to use other weights with them, but the embedded weights will load when you didn't specify one.
 
 |  Architecture           |  Eigen   | OpenBLAS  |   OpenCL   |
 |:------------------------|:---------:|:---------:|:---------:|
@@ -76,13 +76,13 @@ https://play.google.com/store/apps/details?id=org.petero.droidfish
 
 https://play.google.com/store/apps/details?id=com.google.android.chess
 
-## Install the GUI and copy the engine
+## Install the Chess App and copy the engine
 
 You'll need to install DroidFish and give it access to the storage. Then unzip the lc0 engine downloaded in the first step and copy it to the DroidFish/uci folder on your Android device. After that, just open DroidFish and select the engine lc0. But don't start analysis/play yet as you'll have to configure it first.
 
 ## Configure the engine
 
-The auto-discover feature for the weights file won't work on Android, since some GUIs import the engine to a private directory. That's why you need to provide the engine with the full path to the weights file. You could use a file manager app that allows copying the full path of a file. Like this one:
+The auto-discover feature for the weights file won't work on Android, since some Chess Apps import the engine to a private directory. That's why you need to provide the engine with the full path to the weights file. You could use a file manager app that allows copying the full path of a file. Like this one:
 
 https://play.google.com/store/apps/details?id=com.mi.android.globalFileexplorer
 
