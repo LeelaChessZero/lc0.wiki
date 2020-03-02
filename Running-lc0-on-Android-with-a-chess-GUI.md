@@ -54,7 +54,7 @@ It's better to try either Eigen or OpenBLAS links first as they're easier to use
 
 These are special builds for those who couldn't or wouldn't fiddle with UCI Options and full paths, or maybe those using a GUI without that capability. These builds contain a small weights file embedded into the engine itself. You'll still be able to use other weights with them, but the embedded weights will load when you didn't specify one.
 
-### Previous development builds
+### Unofficial and older development builds
 
 |  Architecture           |   Eigen   | OpenBLAS  |   OpenCL   |
 |:------------|:---------:|:---------:|:---------:|
