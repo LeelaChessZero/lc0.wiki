@@ -43,7 +43,7 @@ It's better to try either Eigen or OpenBLAS links first as they're easier to use
 | armv7-a | [link](https://github.com/LeelaChessZero/lc0/files/3494665/lc0-0.22-eigen-armv7a.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3494666/lc0-0.22-blas-armv7a.zip) | |
 | aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3494676/lc0-0.22-eigen-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3494674/lc0-0.22-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3494675/lc0-0.22-opencl-aarch64.zip)    |
 
-### Unofficial builds with embedded weights
+### Unofficial and older builds with embedded weights
 
 These are special builds for those who couldn't or wouldn't fiddle with UCI Options and full paths, or maybe those using a GUI without that capability. These builds contain a small weights file embedded into the engine itself. You'll still be able to use other weights with them, but the embedded weights will load when you didn't specify one.
 
@@ -52,10 +52,6 @@ These are special builds for those who couldn't or wouldn't fiddle with UCI Opti
 | armv7-a with **LD2** | [link](https://github.com/LeelaChessZero/lc0/files/3494669/lc0-0.22-LD2-eigen-armv7a.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3494667/lc0-0.22-LD2-blas-armv7a.zip) | |
 | aarch64 with **LD2** | [link](https://github.com/LeelaChessZero/lc0/files/3494671/lc0-0.22-LD2-eigen-aarch64.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3494673/lc0-0.22-LD2-blas-aarch64.zip) | [link](https://github.com/LeelaChessZero/lc0/files/3494670/lc0-0.22-LD2-opencl-aarch64.zip) |
 
-* **LD2**: Little Demon 2 is a strong 128x10 network from aart (https://lc0.org/ld2).
-
-### Unofficial and older development builds
-
 |  Architecture           |   Eigen   | OpenBLAS  |   OpenCL   |
 |:------------|:---------:|:---------:|:---------:|
 | armv7-a     |  [link](https://github.com/LeelaChessZero/lc0/files/3370132/lc0-eigen-armv7a.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3370130/lc0-blas-armv7a.zip)   |      |
@@ -63,9 +59,8 @@ These are special builds for those who couldn't or wouldn't fiddle with UCI Opti
 | aarch64     |   [link](https://github.com/LeelaChessZero/lc0/files/3370131/lc0-eigen-aarch64.zip)  |  [link](https://github.com/LeelaChessZero/lc0/files/3370129/lc0-blas-aarch64.zip)   |   [link](https://github.com/LeelaChessZero/lc0/files/3370133/lc0-opencl-aarch64.zip)    |
 | aarch64 with **48x5**     |  |  [link](https://github.com/LeelaChessZero/lc0/files/3232978/lc0-blas-aarch64-api21-48x5.zip)   |      |
 
+* **LD2**: Little Demon 2 is a strong 128x10 network from aart (https://lc0.org/ld2).
 * The 48x5 network is a distilled network from dkappe (https://github.com/dkappe/leela-chess-weights/releases/tag/11258-48x5-se).
-
-For more information about the above builds, please browse this PR: https://github.com/LeelaChessZero/lc0/pull/848
 
 ## Select a network weights file
 
