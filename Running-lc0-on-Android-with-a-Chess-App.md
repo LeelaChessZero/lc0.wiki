@@ -8,7 +8,7 @@ Follow these simple steps and you'll be running lc0 on your Android device. No r
 
 Here's a small video showing the steps described below, just in case you need to see it in action:
 
-[Click here to watch the video](https://streamable.com/fozkg)
+[To watch the video, click here ](https://streamable.com/fozkg)
 
 ## Get lc0 for Android
 
