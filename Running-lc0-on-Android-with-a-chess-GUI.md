@@ -69,13 +69,9 @@ For more information about the above builds, please browse this PR: https://gith
 
 ## Select a network weights file
 
-The regular nets will work just fine, get one from the usual place:
+The regular nets will work just fine. Get one from the usual place:
 
-http://lczero.org/networks
-
-But you could choose a small network like these ones, that will be faster:
-
-https://github.com/dkappe/leela-chess-weights/wiki/Distilled-Networks
+http://lczero.org/play/bestnets/
 
 ## Choose a Chess App
 
