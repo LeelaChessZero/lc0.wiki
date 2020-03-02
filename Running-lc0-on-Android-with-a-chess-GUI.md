@@ -77,17 +77,13 @@ But you could choose a small network like these ones, that will be faster:
 
 https://github.com/dkappe/leela-chess-weights/wiki/Distilled-Networks
 
-## Choose a GUI
+## Choose a Chess App
 
-Any chess GUI that supports setting the UCI Options should do. DroidFish works quite good:
+Any Chess App that supports external engines and setting the UCI Options should do. DroidFish and *Chess for Android* work quite well. Here you are the links:
 
 https://play.google.com/store/apps/details?id=org.petero.droidfish
 
-There is another well-known GUI, *Chess for Android* that is reported to work too:
-
 https://play.google.com/store/apps/details?id=com.google.android.chess
-
-With *Chess for Android* you'll need to employ a little trick though. After installing the engine to the GUI, install the weights file too as if it were another engine. This way the weights file will be copied to the same destination as the engine and the auto-discover will work.
 
 ## Install the GUI and copy the engine
 
