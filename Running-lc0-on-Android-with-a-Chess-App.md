@@ -1,8 +1,16 @@
+<div align="middle">
+<img src="https://user-images.githubusercontent.com/12534727/57578012-ec787100-7451-11e9-9afe-eaf2b7b6d3e8.jpg" width="250" alt="DroidFish running Lc0" />
+</div>
+
 Follow these simple steps and you'll be running lc0 on your Android device. No root needed. Just the right engine, a weights file and the right Chess App.
 
 ## Video Tutorial
 
 Here's a small video showing the steps described below, just in case you need to see it in action:
+
+<div align="middle">
+<img src="https://user-images.githubusercontent.com/12534727/57578012-ec787100-7451-11e9-9afe-eaf2b7b6d3e8.jpg" width="250" alt="DroidFish running Lc0" />
+</div>
 
 https://streamable.com/fozkg
 
