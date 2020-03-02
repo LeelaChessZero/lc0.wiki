@@ -33,6 +33,8 @@ It's better to try either Eigen or OpenBLAS links first as they're easier to use
 | armv7-a     |   -  |  [link](https://github.com/LeelaChessZero/lc0/releases/download/v0.24.0-rc2/lc0-android-armv7a)   |   -   |
 | aarch64     |   -  |  [link](https://github.com/LeelaChessZero/lc0/releases/download/v0.24.0-rc2/lc0-android-aarch64)   |   -   |
 
+More back-ends will be added as they are available.
+
 ### Unofficial builds for version 0.23
 
 Now that the Android builds are official there is no need to use other ones. The following builds are left here just for reference.
