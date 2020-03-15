@@ -4,7 +4,7 @@
 
 # Official support
 
-Since version 0.24 lc0 officially supports the Android platform. Get the APK from here:
+Since version 0.24, Leela Chess Zero has official support for Android. Get the APK from here:
 
 ### Installable package for the latest release
 
