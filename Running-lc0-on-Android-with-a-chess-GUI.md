@@ -44,7 +44,7 @@ It's better to try either Eigen or OpenBLAS links first as they're easier to use
 
 ## Download the right engine
 
-### Official builds for the release candidate 0.24
+### Official builds for version 0.24
 
 |  Architecture   |  Eigen   | OpenBLAS  |   OpenCL   |
 |:----------------|:---------:|:---------:|:---------:|
