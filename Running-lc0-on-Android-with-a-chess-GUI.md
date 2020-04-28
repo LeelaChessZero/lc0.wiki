@@ -21,10 +21,10 @@ Once you are in the chess app you can choose the Leela Chess Zero engine. This s
 
 ### Plain engine binaries for the latest release
 
-|  Architecture   |  Eigen   | OpenBLAS  |   OpenCL   |
-|:----------------|:---------:|:---------:|:---------:|
-| armv7-a     |   -  |  [link](https://ci.appveyor.com/api/buildjobs/3q12nsw61se53w9u/artifacts/armeabi-v7a/lc0)   |   -   |
-| aarch64     |   -  |  [link](https://ci.appveyor.com/api/buildjobs/3q12nsw61se53w9u/artifacts/arm64-v8a/lc0)   |   -   |
+|  Architecture   |  OpenBLAS/Eigen  |   OpenCL   |
+|:----------------|:---------:|:---------:|
+| armv7-a     |  [link](https://ci.appveyor.com/api/buildjobs/3q12nsw61se53w9u/artifacts/armeabi-v7a/lc0)   |   -   |
+| aarch64     |  [link](https://ci.appveyor.com/api/buildjobs/3q12nsw61se53w9u/artifacts/arm64-v8a/lc0)   |   -   |
 
 More back-ends will be added as soon as they are available.
 
