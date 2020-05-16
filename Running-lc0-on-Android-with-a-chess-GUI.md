@@ -28,7 +28,9 @@ More back-ends will be added as soon as they are available.
 
 # Unofficial builds
 
-## Experimental build for x86 devices
+## Experimental builds for x86 devices
+
+These add support to Asus ZenPad tablets and other devices with Intel SoC.
 
 |  Architecture   |  OpenBLAS   |   Eigen   |
 |:----------------|:-----------:|:---------:|
