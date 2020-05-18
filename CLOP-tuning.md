@@ -1,3 +1,5 @@
+CLOP Tuning is a tool used for figuring out what differentiable constants, functions, or other things should gain lc0 the most Elo/improve performance. 
+
 CLOP Tuner:
 
 https://github.com/kiudee/bayes-skopt
