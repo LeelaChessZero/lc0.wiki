@@ -1,5 +1,3 @@
-### Wiki Overview
-
 * [FAQ](https://github.com/LeelaChessZero/lc0/wiki/FAQ)
 * [Getting started](https://github.com/LeelaChessZero/lc0/wiki/Getting-Started)
 * [Best Networks](https://github.com/LeelaChessZero/lc0/wiki/Best-Nets-for-Lc0)
