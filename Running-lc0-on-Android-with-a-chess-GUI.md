@@ -17,7 +17,7 @@ After installing the APK you will need a chess app that supports the Open Exchan
 
 Once you are in the chess app you can choose the Leela Chess Zero engine. This should be enough as the engine is ready to use with a built-in weights file. For those willing to use the plain engine binaries, get them here:
 
-### Plain engine binaries for the latest release (0.26.2)
+### Plain engine binaries for the v0.26.2 release.
 
 |  Architecture   |  OpenBLAS/Eigen  |   OpenCL   |
 |:----------------|:----------------:|:----------:|
