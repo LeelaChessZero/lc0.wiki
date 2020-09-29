@@ -10,7 +10,7 @@ TCEC (Top Chess Engine Championship) is a computer chess tournament organized an
 * Non-default parameters:
   * MoveOverheadMs=1000
   * Backend=demux
-  * BackendOptions=backend=cudnn-fp16,custom_winograd=true,res_block_fusing=true,(gpu=0),(gpu=1),(gpu=2),(gpu=3)
+  * BackendOptions=backend=cudnn-fp16,custom_winograd=true,(gpu=0),(gpu=1),(gpu=2),(gpu=3)
   * NNCacheSize=20000000
   * MinibatchSize=320
   * MaxPrefetch=160
@@ -22,6 +22,7 @@ TCEC (Top Chess Engine Championship) is a computer chess tournament organized an
   * MovesLeftThreshold=0.862976
   * MovesLeftSlope=0.0004
 * Added/Changed for SuFi:
+  * BackendOptions=backend=cudnn-fp16,custom_winograd=true,res_block_fusing=true,(gpu=0),(gpu=1),(gpu=2),(gpu=3)
   * MovesLeftThreshold=0.0
   * MovesLeftSlope=0.004
   * MovesLeftQuadraticFactor=0.0
