@@ -6,7 +6,7 @@
 * [Project History](https://github.com/LeelaChessZero/lc0/wiki/Project-History)
 * Tournament History:
   * [TCEC](https://github.com/LeelaChessZero/lc0/wiki/TCEC)
-  * [CCCC](https://github.com/LeelaChessZero/lc0/wiki/CCC)
+  * [CCCC](https://github.com/LeelaChessZero/lc0/wiki/CCCC)
 * Knowledge Base:
   * [Technical Explanation of Leela Chess Zero](https://github.com/LeelaChessZero/lc0/wiki/Technical-Explanation-of-Leela-Chess-Zero)
   * [What is LC0?](https://github.com/LeelaChessZero/lc0/wiki/What-is-Lc0%3F)
