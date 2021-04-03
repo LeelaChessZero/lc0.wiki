@@ -28,7 +28,7 @@ In each section, the nets are listed (roughly) in descending order of strength. 
 | Name             | Source for Download               | Notes            |
 |------------------|-----------------------------------|------------------|
 | T60 after 66512  | [lczero.org run 1 networks](http://training.lczero.org/networks/1) | Current main run |
-| J94-100 | [GitHub: jhorthos Leela Training](http://storage.lczero.org/files/networks-contrib/) | Based on Sergio-V networks, trained on T60 data + value repair method. TCEC22 DivP+SuFi net |
+| J94-100 | [Contributed networks on Lc0 data](http://storage.lczero.org/files/networks-contrib/) | Based on Sergio-V networks, trained on T60 data + value repair method. TCEC22 DivP+SuFi net |
 | Latest 30b SV net (outdated) | [Sergio-V repository](https://www.comp.nus.edu.sg/~sergio-v/t60/384x30/) | Trained on T60 data |
 | SV-3972+jio-20k (outdated) | removed | Submitted for TCEC 18 Superfinal |
 | 384x30-t60-3010 (outdated) | [Sergio-V repository](https://www.comp.nus.edu.sg/~sergio-v/t60/384x30/) | Won CCC13 and TCEC 17 |
