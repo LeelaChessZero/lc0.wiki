@@ -36,7 +36,7 @@ In the source code, the search algorithm is described as follows:
 This section aims to go into the details of each step.
 
 1. Initialize internal structures
-Here, the global object minibatch_ is cleared. The `minibatch_` is a vector of class `NodeToProcess`, which in turn has the following fields (and others, but these are of particular interest if you want the change the search algorithm)
+Here, the global object `minibatch_` is cleared. The `minibatch_` is a vector of class `NodeToProcess`, which in turn has the following fields (and others, but these are of particular interest if you want the change the search algorithm)
 
 ```
     int multivisit = 0;
