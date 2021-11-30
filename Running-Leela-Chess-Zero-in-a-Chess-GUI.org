@@ -10,7 +10,7 @@ An *updated guide* is published in the *[[http://blog.lczero.org/2018/09/guide-s
 
 Leela Chess Zero (LCZero) utilizes the UCI (Universal Chess Interface) protocol, and hence can be run in any Chess GUI that supports that protocol. 
 
-Windows users can download everything needed to run the engine from the [[https://linkify.me/ZceWRfC][releases]] page. The following versions are available
+Windows users can download everything needed to run the engine from the [[https://github.com/LeelaChessZero/lc0/releases][releases]] page. The following versions are available
 
  * lc0-windows-cuda.zip for PCs with recent NVIDIA GPUs,
  * lc0-windows-opencl.zip for AMD and older NVIDIA GPUs, 
