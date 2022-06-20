@@ -38,6 +38,7 @@
 ## T77
 * Start date: 2021-11-21
 * Network size: 15 residual blocks, 192 filters
+* Input format 4
   * 770041: KLD set to 40 micronats (down from 60)
   * 770252: Learning rate drop to 0.04, reg term weight set to 0.5
   * 770559: Learning rate drop to 0.004, reg term weight set to 0.15
