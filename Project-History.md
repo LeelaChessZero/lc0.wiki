@@ -83,7 +83,7 @@
 * Start date:
 
 ## T70
-* Start date: 2021-11-21
+* Start date: 2020-02-17
 * Network size: 10 residual blocks, 128 filters
 * Purpose: 
   * 700002: KLD set to 30 micronats (up from 20)
