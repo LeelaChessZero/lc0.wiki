@@ -10,7 +10,7 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 
 **Do not use multiple accounts for training.** Google has notified us they will block users for this.
 ## Running the GPU client
-* First [download a copy of the latest notebook](https://drive.google.com/drive/folders/1pYxlA3Ky1L7wPgLkkWIlOfHOTkVItFMr?usp=sharing) V11b, two scripts are the same, except name and localhost name, they should be used in two tabs with same colab account - google will allocate two gpus! All parameters, login and password should be entered only at the top of the script.
+* First [download a copy of the latest notebooks](https://drive.google.com/drive/folders/1pYxlA3Ky1L7wPgLkkWIlOfHOTkVItFMr?usp=sharing) v11b, two scripts are the same, except name and localhost name, they should be used in two tabs with same colab account - google will allocate two gpus! All parameters, login and password should be entered only at the top of the script.
 * Sign in to your Google account and [open Google Colab](https://colab.research.google.com/notebooks/welcome.ipynb).
 * In the menu, choose **File** -> **Upload notebook…** and upload the notebook.
 * **Optional**: When the notebook has opened, scroll down to the second last cell and there replace ...
