@@ -6,24 +6,18 @@ Using Colab requires **no installation and runs in your browser. It will not use
 
 This example shows how to run an **LCZero client on Colab to contribute training games**. You can expect to contribute 1000 to 1500 games per day. At approximately 1000 nodes per second (nps), a single Colab client is faster than a speedy 16-CPU server.
 
-Each session will **stop running after 12 hours of use and needs to be restarted**. You must also keep the browser tab open. Colab pro+ session length is 24 hours, using same account two sessions can run offline (tab can be closed and it will continue to run). More details are below.
+Each session will **stop running after a few hours of use and needs to be restarted**. You must also keep the browser tab open. Colab pro+ session length is 24 hours, using same account two sessions can run offline (tab can be closed and it will continue to run). More details are below.
 
 **Do not use multiple accounts for training.** Google has notified us they will block users for this.
 ## Running the GPU client
-* First [download a copy of the latest notebooks](https://drive.google.com/drive/folders/1pYxlA3Ky1L7wPgLkkWIlOfHOTkVItFMr?usp=sharing) v11b, two scripts are the same, except name and localhost name, they should be used in two tabs with same colab account - google will allocate two gpus! All parameters, login and password should be entered only at the top of the script.
+* First download and unzip a copy of the latest notebook [lc0_v12.zip](https://github.com/LeelaChessZero/lc0/files/11302413/lc0_v12.zip).
 * Sign in to your Google account and [open Google Colab](https://colab.research.google.com/notebooks/welcome.ipynb).
 * In the menu, choose **File** -> **Upload notebook…** and upload the notebook.
-* **Optional**: When the notebook has opened, scroll down to the second last cell and there replace ...
+* **Optional**: When the notebook has opened, you can select run to contribute or change your User name and Password
 
-  `!cd lc0/build && ./client_linux --user 'Google Colab' --password googlecolab >/dev/null`
-
-  ... with ...
-
-  `!cd lc0/build && ./client_linux --user 'yournick' --password yourpassword >/dev/null`
-
-  Here `yournickname` and `yourpassword` can be freely chosen. Your nick will then be listed on http://lczero.org/ and you can click on it and replay all games you contributed. You dont need to change the nick and password. If you keep it as it is the games will be appended to [The Google Colab User on lczero.org](https://training.lczero.org/user/Google%20Colab). Changing the password is just helpful the first time, to test if your games are actually relayed.
+  Here user name and password can be freely chosen. Your user name will then be listed on http://lczero.org/ and you can click on it and replay all games you contributed. If you keep the defaults, the games will be appended to [The Google Colab User on lczero.org](https://training.lczero.org/user/Google%20Colab). Changing the password is just helpful the first time, to test if your games are actually relayed.
   
-* **Optional**: If you want to see the complete output, remove the `> /dev/null` at the end. It will then log each ponder line. **Notice that this will cause a lot internet traffic - around 20 GB per month if you would let it run nonstop.**
+* **Optional**: If you want to see less output (e.g. to reduce network traffic), you can select `Hide_output` in he second options box.
 
 * Finally, click **Runtime** -> **Run All**, which will run each of the cells in order. This will take around 10 minutes to complete.
 
