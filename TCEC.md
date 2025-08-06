@@ -1,5 +1,42 @@
 TCEC (Top Chess Engine Championship) is a computer chess tournament organized and maintained by Chessdom at https://tcec-chess.com/. This page documents Leela configuration in each of the "seasons" of this tournament.
 
+<!-- more -->
+
+# Season 27
+| Division     |   Executable       |   Network   |  Placement |   Result   |                                                                                                              
+| ------------ | ------------------ | ----------- | ---------- | ---------- | 
+| Superfinal   | v0.31-dag-f7fb268  | BT4-6147500-it332 |     2/2    |  41.5/100  |
+| DivP         | v0.31-dag-4167c1e  | BT4-6147500-it332 |     2/8    |  34/56   |
+
+### LC0 hardware and settings (Superfinal):
+* Hardware: 2x A100-PCIE-40GB + 2x Xeon 6230R (52 cores/104 threads)
+* Parameter settings:
+  * MoveOverheadMs=1000
+  * StrictTiming=true
+  * Backend=demux
+  * BackendOptions=backend=cuda-fp16,(gpu=0),(gpu=1)
+  * MinibatchSize=160
+  * CPuct=2.897
+  * CPuctFactor=3.973
+  * CPuctBase=45669
+  * FpuValue=0.98416
+  * PolicyTemperature=1.4
+  * SmartPruningFactor=2
+  * SmartPruningMinimumBatches=300
+  * MovesLeftSlope=0.0027
+  * MovesLeftThreshold=0.8
+  * TimeManager=legacy(book-ply-bonus=0.4,first-move-bonus=3.5)
+  * Contempt=Stockfish=0
+  * ContemptMaxValue=600
+  * WDLDrawRateReference=0.64
+  * WDLContemptAttenuation=0.55
+  * WDLEvalObjectivity=0
+  * WDLCalibrationElo=3600
+  * MoveRuleBucketing=true
+  * TaskWorkers=3
+  * RamLimitMb=94500
+  * ScoreType=WDL_mu
+
 # Season 26
 | Division     |   Executable       |   Network   |  Placement |   Result   |                                                                                                              
 | ------------ | ------------------ | ----------- | ---------- | ---------- | 
