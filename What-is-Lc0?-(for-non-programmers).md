@@ -17,6 +17,10 @@ There are also different network sizes. The bigger networks are smarter but slow
 
 So what networks are available, and what are the differences between them?
 
+## BT nets
+Latest series of neural networks based on the transformer architecture, often seen in LLMs. These have become the main nets in recent years. They are trained on T80 data and are much bigger than all other nets. There are different generations of BT networks, featuring slightly different architectures. **BT4** is the best one currently released. **BT5** is the latest one but it turned out to be weaker than **BT4*.
+
+
 ## T Nets
 
 T nets are the main Lc0 networks.
@@ -24,17 +28,11 @@ T nets are the main Lc0 networks.
 The T nets are created entirely by playing against themselves for some number of games at a time and then learning from those games.
 After finishing a set of those games, a new network is created by adjusting the previous network based on what worked and what didn't in the games.
 
-There are different generations of T nets. Each generation starts from scratch, and so the newest generation will be significantly weaker than previous generations until they are trained up.
+Just like BT nets, There are different generations of T nets. Each generation starts from scratch, and so the newest generation will be significantly weaker than previous generations until they are trained up.
 
-The current (Dec 6, '19) generation that is being trained is called **T60**.
+The current generation that is being trained is called **T80**.
 
-The previous generation, that is no longer being trained, is called **T40**.
-
-You may ask, "Where is T50?"
-
-**T50** is a set of small, lightweight nets that are used to test different training methods before applying those training methods to T60.
-
-All of the main networks can be downloaded from [lczero.org](https://training.lczero.org/networks/)
+All of the main networks can be downloaded from [training.lczero.org](https://training.lczero.org/networks/)
 
 ## J Nets
 
@@ -68,4 +66,4 @@ Nets by Sergiovieri, [found here](https://www.comp.nus.edu.sg/~sergio-v/t40/).
 
 ## What is the BEST net?
 
-That depends on what you're using the net for and the system that you are running it on. You can find [a good list here](https://github.com/LeelaChessZero/lc0/wiki/Best-Nets-for-Lc0).
+That depends on what you're using the net for and the system that you are running it on. You can find [a good list here](https://lczero.org/play/networks/bestnets/).
