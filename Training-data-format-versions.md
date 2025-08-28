@@ -188,7 +188,7 @@ struct V6TrainingData {
   float played_q;
   float played_d;
   float played_m;
-  // The folowing may be NaN if not found in cache.
+  // The following may be NaN if not found in cache.
   float orig_q;      // For value repair.
   float orig_d;
   float orig_m;
