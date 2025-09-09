@@ -1,6 +1,7 @@
 # Lc0 methods and input/output terms
 
-A nice pictorial [overview](https://adsp.ai/articles/alphago-zero-cheat-sheet/)
+A nice pictorial [overview](https://adspassets.blob.core.windows.net/website/content/alpha_go_zero_cheat_sheet.png)
+
 
 ## Basics
 
